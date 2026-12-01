@@ -1,0 +1,1306 @@
+{
+  "chapterNumber": 11,
+  "title": "The Northern Kings and the Land’s Rest",
+  "summary": "The LORD gives Israel victory over Hazor’s northern alliance; a review of the conquest recalls Gibeon’s peace, explains the others’ resistance, and ends with rest from war.",
+  "historicalContext": "Israel has crossed the Jordan, taken Jericho and Ai, made peace with Gibeon, and defeated an alliance of southern kings. News of these events reaches Hazor, the leading city among the northern kingdoms. Canaan was divided among many local rulers, who could join forces against a common threat. Jabin’s allies come from the hill country, the Jordan valley, the western lowland, and the region around Hermon, and they bring many horses and chariots. Several sites, including the waters of Merom, remain uncertain. Excavations show that ancient Hazor was a major city and that fire destroyed parts of it. The date and cause of its burning are still debated, and the remains alone can neither prove nor disprove the biblical account. The events fall within the conquest that began about 1405 B.C. Caleb’s age suggests that it lasted six or seven years, much longer than these brief reports might imply.",
+  "literaryContext": "This chapter parallels chapter 10. In both, a leading king hears about Israel and gathers allies, the LORD tells Joshua not to fear, and a sudden attack leads to the capture of cities. The northern account is shorter, although its enemy army is described on a larger scale. Verses 12–15 summarize the campaign and emphasize Joshua’s obedience to the instructions given through Moses. Verses 16–23 then review the conquest as a whole. They describe its geography, length, and spiritual meaning before turning to the Anakims, whose presence had frightened Israel in Numbers 13–14. Verses 16 and 23 both say that Joshua took the land. The last verse moves from conquest to inheritance and prepares for the division of Canaan. Chapter 12 lists the defeated kings, and chapter 13 begins by naming areas still to be possessed. The closing words about rest return in 14:15, and Hebrews 4 explains that Joshua’s rest was not final.",
+  "themes": [
+    "Courage that rests on God’s promise",
+    "Security beyond horses and chariots",
+    "Faithfulness to God’s whole command",
+    "Judgment after long patience",
+    "Peace open to Gibeon",
+    "A real but unfinished rest"
+  ],
+  "outline": [
+    {
+      "range": "11:1-5",
+      "title": "The Northern Kings Gather",
+      "summary": "Jabin of Hazor brings together a large army with horses and chariots at the waters of Merom."
+    },
+    {
+      "range": "11:6-9",
+      "title": "The LORD Gives the Victory",
+      "summary": "Joshua trusts God’s promise, attacks without warning, and disables the enemy’s horses and chariots as commanded."
+    },
+    {
+      "range": "11:10-15",
+      "title": "Hazor and Its Allies Fall",
+      "summary": "Israel burns only Hazor, executes judgment in the allied cities, and takes their spoil; Joshua completes what Moses commanded."
+    },
+    {
+      "range": "11:16-20",
+      "title": "The Conquest in Review",
+      "summary": "The land and the long war are summarized, with Gibeon’s peace set beside the hardening of those who resisted."
+    },
+    {
+      "range": "11:21-23",
+      "title": "The Anakims and Rest",
+      "summary": "Joshua defeats the Anakims, gives Israel its inheritance, and the land rests from war while some enemies remain."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Joshua 11:1",
+      "bibleText": "And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:1-5",
+        "Joshua 2:10-11",
+        "Joshua 9:3-6",
+        "Judges 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "News of the southern campaign reaches Jabin at Hazor, and he answers it by summoning other rulers. The opening resembles the response of the southern kings in chapter 10, but this time the appeal starts from the dominant northern city. Jabin sends to Jobab of Madon and the rulers of Shimron and Achshaph before the call spreads across wider districts. The text gives no exact site for Madon, so the significance lies in the coalition’s reach rather than a precise map of its first three partners. Hazor’s position as a regional center will be stated in verse 10.\n\nThe king has heard what Israel has done, yet he gathers armed resistance rather than seeking the God whose power the reports disclose. Hearing alone does not determine a faithful response. Rahab heard of Israel’s earlier victories and confessed the LORD’s rule over heaven and earth; the Gibeonites sought terms when they heard the same history. Jabin’s summons begins another struggle in which the character of the response matters as much as the size of the army.\n\nLater, a ruler named Jabin appears at Hazor in the days of Deborah and Barak. The recurrence of the name need not make these two accounts one event. Here the northern coalition belongs to Joshua’s campaign, after the fall of the southern kings; the later narrative describes a renewed oppression generations afterward. A victory in one generation does not spare the next from answering God in its own day.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָצוֹר (Chatsor) — Hazor",
+          "explanation": "Hazor names the city from which Jabin gathers the northern rulers. Verse 10 calls it the head of these kingdoms, explaining its prominence in the story. The later Jabin of Hazor belongs to the distinct conflict recorded in Judges.",
+          "scriptureReferences": [
+            "Joshua 11:10",
+            "Judges 4:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:2",
+      "bibleText": "And to the kings that were on the north of the mountains, and of the plains south of Chinneroth, and in the valley, and in the borders of Dor on the west,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 12:20-23",
+        "Joshua 19:35",
+        "Numbers 34:11",
+        "Joshua 17:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summons widens from named kings to rulers across contrasting parts of the north. Hill country, the Arabah south of Chinneroth, western lowland, and the heights associated with Dor form a sweep from inland heights toward the coast. The list does not supply a count of cities. Its accumulation lets the reader feel how much territory has joined the opposition to Israel.\n\nChinneroth is associated with the northern lake later called the Sea of Galilee. Dor belongs to the western coastal region. Between them lie different kinds of country, each with its own paths and settlements. Joshua’s army must now face a force assembled from more than one terrain or city-state. This breadth explains why the warning against fear in verse 6 is necessary. Israel’s earlier success has increased the rulers’ urgency, and their cooperation threatens to turn local defense into a regional war.\n\nThe phrase translated “north of the mountains” in the KJV is difficult to pin to a single ridge. Its role here is directional, not an invitation to draw a boundary more exact than the account provides. The land promised by God was never an empty abstraction; its hills, valley, and coastal approaches were inhabited and contested. Israel must receive the promise through trust and obedience in an actual landscape.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲרָבָה (aravah) — plains",
+          "explanation": "The word can designate the long valley system connected with the Jordan. Here it marks the northern stretch south of Chinneroth. In Joshua 12 the same geographical term helps describe territory east of the river, so its precise extent depends on the passage.",
+          "scriptureReferences": [
+            "Joshua 12:1",
+            "Joshua 12:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:3",
+      "bibleText": "And to the Canaanite on the east and on the west, and to the Amorite, and the Hittite, and the Perizzite, and the Jebusite in the mountains, and to the Hivite under Hermon in the land of Mizpeh.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:7",
+        "Joshua 11:19",
+        "Genesis 15:16",
+        "Deuteronomy 7:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 3 turns from regions to peoples. Canaanites on both sides, Amorites, Hittites, Perizzites, Jebusites, and Hivites are named in a familiar biblical way of describing the land’s inhabitants. The list does not suggest that each group had one king or one united homeland. It shows how Jabin’s appeal crossed the ordinary divisions between towns and peoples. Their common decision is to meet Israel in battle.\n\nThe Hivites “under Hermon” are placed by the northern mountain, in the land of Mizpeh. This distinguishes them from the Hivites of Gibeon, who had made peace with Israel in chapter 9. Shared ancestry or designation did not force the same answer to Israel’s arrival. The narrative will return to that distinction in verse 19, where Gibeon stands as the lone city group that sought peace.\n\nThe many names also resist reducing the campaign to a simple conflict between two uniform peoples. Scripture describes particular communities, leaders, and responses. The LORD had told Abraham that the descendants’ return would wait until the Amorites’ iniquity was full. The long delay sets this conflict within divine patience and judgment, while Rahab and Gibeon show that mercy was open to those who turned toward Israel’s God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חִוִּי (Chivvi) — Hivite",
+          "explanation": "The designation is used here for people near Hermon and earlier for the inhabitants of Gibeon. Joshua distinguishes their places and their choices; the northern group joins the coalition, while Gibeon seeks a covenant of peace.",
+          "scriptureReferences": [
+            "Joshua 9:7",
+            "Joshua 11:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:4",
+      "bibleText": "And they went out, they and all their hosts with them, much people, even as the sand that is upon the sea shore in multitude, with horses and chariots very many.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 22:17",
+        "Judges 7:12",
+        "Deuteronomy 17:16",
+        "Psalm 20:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The united kings bring armies compared with sand on the seashore, an image of abundance rather than a census. The same verse singles out horses and chariots. These were formidable tools of war, especially in ground where wheeled vehicles could move. Israel has met fortified towns and southern kings, but the northern alliance adds a large force of horses and chariots. The human grounds for fear are laid before God speaks in verse 6.\n\nThe comparison with sand recalls the promise to Abraham that his descendants would become numerous. Here the image is attached to Israel’s enemies, an arresting reversal. Numbers by themselves do not identify the side God favors. Joshua must attend to the LORD’s word rather than read the battlefield as a contest settled in advance by visible resources.\n\nIsrael had been forbidden to build its security on multiplying horses. The command in verse 6 to disable these animals and burn the chariots will make that principle concrete after victory. The chapter never denies the tactical value of equipment; it refuses to make equipment the source of deliverance. A people led by God can prepare and act with courage while recognizing that numerical strength cannot establish the rightness or outcome of their cause.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּחוֹל אֲשֶׁר עַל־שְׂפַת־הַיָּם (kachol asher al sefat hayyam) — as the sand that is upon the sea shore",
+          "explanation": "The expression conveys a multitude too large to count in ordinary speech. It does not give an exact troop total. Genesis uses similar imagery for Abraham’s descendants, while Judges applies it to another threatening host.",
+          "scriptureReferences": [
+            "Genesis 22:17",
+            "Judges 7:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:5",
+      "bibleText": "And when all these kings were met together, they came and pitched together at the waters of Merom, to fight against Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:5",
+        "Joshua 11:6-7",
+        "Joshua 11:19",
+        "Psalm 2:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The kings do more than exchange messages. They meet, camp together at the waters of Merom, and prepare to fight Israel. Their assembled camp makes the threat immediate. A regional coalition now has a common staging place, and Joshua must answer an army that has chosen to confront him. The account does not specify precisely where the waters lay; proposed identifications differ. Its narrative importance is that the enemy has gathered there and can be approached in a single encounter.\n\nThe emphasis on gathering recalls the southern kings’ assembly against Gibeon, but this coalition directs its challenge against Israel itself. Its size and chariots suggest confidence in its own ability to determine the struggle. The next verse will interrupt that confidence with the LORD’s promise. Before Joshua moves, the reader hears that the battle’s decisive factor is neither the chosen camp nor the kings’ agreement.\n\nIsrael’s history warns against treating an alliance as proof of truth. The nations can unite in resistance, just as God’s people can unite in obedience. What matters is the word that governs the assembly. This gathering has chosen war after news of the LORD’s works; Gibeon’s contrasting choice will remain visible when the narrator reviews the campaign.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֵי מֵרוֹם (me Merom) — waters of Merom",
+          "explanation": "The phrase identifies the coalition’s meeting place, though the exact watercourse or basin remains uncertain. The same waters locate Joshua’s sudden attack in verse 7; the narrative does not require a modern site identification to explain the encounter.",
+          "scriptureReferences": [
+            "Joshua 11:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:6",
+      "bibleText": "And the LORD said unto Joshua, Be not afraid because of them: for to morrow about this time will I deliver them up all slain before Israel: thou shalt hough their horses, and burn their chariots with fire.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:8",
+        "Exodus 14:23-28",
+        "Deuteronomy 17:16",
+        "Psalm 20:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD speaks directly into the fear raised by the coalition’s numbers and equipment: “Be not afraid because of them.” He promises that by the following day the assembled enemies will be given over to Israel. The time marker makes the assurance immediate and testable. Joshua is neither invited to wait indefinitely nor told to rely on a general memory of past victories. He receives a word for the danger now in front of him.\n\nThe command also names what Israel is to do with captured horses and chariots. Hamstringing removes the horses from military service, and burning destroys the chariots. The order prevents the victors from turning the enemy’s chief strength into their own future source of confidence. Israel was to trust the LORD who delivers, even while its soldiers marched and fought. The promise makes their action possible; it does not replace it.\n\nThe command belongs to this specific war under God’s direct rule over Israel. It cannot be lifted into a standing rule for dealing with enemies or animals. Its enduring lesson concerns where a covenant people place their security. Centuries later the psalmist will contrast trust in chariots and horses with remembrance of the LORD’s name. The same God who had brought Israel through the sea despite Egypt’s chariots now tells Joshua that the northern chariots will not decide the future.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּעַקֵּר (te‘aqqer) — shalt thou hough",
+          "explanation": "The KJV verb means to hamstring, disabling a horse for chariot warfare. The instruction is paired with burning the chariots, so its context is the removal of the coalition’s military capacity rather than an ordinary treatment of livestock.",
+          "scriptureReferences": [
+            "Joshua 11:9",
+            "2 Samuel 8:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:7",
+      "bibleText": "So Joshua came, and all the people of war with him, against them by the waters of Merom suddenly; and they fell upon them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 11:6",
+        "Joshua 10:9",
+        "Joshua 1:9",
+        "Proverbs 21:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and “all the people of war” reach the waters of Merom and fall upon the coalition suddenly. The narrative passes quickly from the LORD’s promise to Israel’s action. Nothing in the verse suggests that Joshua waited for the enemy to dictate the time or that divine assurance made planning unnecessary. Surprise was a real part of the victory.\n\nThe location now matters as the scene of action, though its exact modern identification remains uncertain. The enemy had assembled there to use its combined strength; Joshua struck it at its own camp. Chapter 10 also described a sudden arrival against the southern kings. In both scenes the leader responds promptly after hearing the LORD’s word.\n\nCourage here is disciplined obedience rather than confidence in Joshua’s temperament. He takes the whole fighting force into a dangerous engagement because God has spoken. This does not make every bold human initiative equivalent to Joshua’s command. His act belongs to the particular commission God gave Israel. The broader pattern is that faith can move decisively when duty is clear, without demanding that every visible disadvantage vanish first.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּתְאֹם (pit’om) — suddenly",
+          "explanation": "The adverb marks the unexpected arrival of Joshua’s force at the coalition’s camp. It describes the manner of the attack, while verse 8 explicitly names the LORD as the giver of victory.",
+          "scriptureReferences": [
+            "Joshua 10:9",
+            "Joshua 11:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:8",
+      "bibleText": "And the LORD delivered them into the hand of Israel, who smote them, and chased them unto great Zidon, and unto Misrephoth-maim, and unto the valley of Mizpeh eastward; and they smote them, until they left them none remaining.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 11:6",
+        "Joshua 13:1-6",
+        "Genesis 15:16",
+        "Matthew 5:44"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator first credits the LORD with giving the coalition into Israel’s hand. Israel then strikes and pursues its fleeing enemies. The sequence holds divine action and human action together: God’s promise in verse 6 is fulfilled through the army’s advance and pursuit. The battle is not described as a spectacle that Israel merely watches.\n\nThe routes of flight scatter toward great Zidon, Misrephoth-maim, and the valley of Mizpeh to the east. These markers show how widely the defeated forces were driven from the meeting place. The exact position of Misrephoth-maim is uncertain, and the text does not require a detailed reconstruction of every movement. Its point is the collapse of the allied army across the northern approaches.\n\n“None remaining” belongs to the account of this pursued force. Later chapters still name Canaanite populations and territories Israel had to address, so the statement should be read within the reported encounter. Chapter 13, for example, lists the Sidonians among those still to be driven out (13:6). The words nevertheless describe deadly and extensive judgment, not an easy or bloodless triumph. The LORD had given Canaan long probation before this hour, and the story of Rahab shows that a person who turned to him could find mercy. Israel’s victory under Joshua cannot authorize violence toward those who oppose the church today; Christ calls his followers to bear witness and love their enemies.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתְּנֵם (vayyittenem) — delivered them",
+          "explanation": "The verb assigns the decisive giving of the enemy to the LORD. Israel still fights and pursues, but the narrator places the result under God’s stated promise rather than crediting superior weapons or sheer numbers.",
+          "scriptureReferences": [
+            "Joshua 11:6",
+            "Joshua 10:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:9",
+      "bibleText": "And Joshua did unto them as the LORD bade him: he houghed their horses, and burnt their chariots with fire.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 11:6",
+        "Deuteronomy 17:16",
+        "Psalm 20:7",
+        "Joshua 11:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the pursuit Joshua returns to the specific instruction about horses and chariots. He disables the captured horses for war and burns the chariots “as the LORD bade him.” The narrative could have ended with the coalition’s defeat, yet it records this action because obeying the command after success matters. Victory had given Israel access to equipment that seemed useful; Joshua did not treat the spoils of war as permission to revise God’s direction.\n\nHorses and chariots had made the northern alliance appear especially formidable. Removing them ensures that the next generation will not inherit this campaign’s machines as the foundation of its confidence. Deuteronomy warns Israel’s king against multiplying horses, and the psalmist later places trust in the LORD over trust in chariots. The issue is the power to which people look for rescue.\n\nThe verse also prepares the contrast in verse 14, where ordinary cattle and other spoil are taken. The treatment of warhorses is therefore tied to their military use, not a general refusal of animals or material goods. God’s detailed command is obeyed in its own setting. Faithfulness includes what a leader does with the apparent advantages that arrive after the central struggle is over.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַרְכְּבֹתֵיהֶם (markevoteihem) — their chariots",
+          "explanation": "The word names wheeled war vehicles drawn by horses. In this account they are a defining strength of the coalition, then are burned at the LORD’s command. Scripture often uses chariots as a visible measure of military power.",
+          "scriptureReferences": [
+            "Exodus 15:4",
+            "Psalm 20:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:10",
+      "bibleText": "And Joshua at that time turned back, and took Hazor, and smote the king thereof with the sword: for Hazor beforetime was the head of all those kingdoms.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 11:1",
+        "Joshua 11:8",
+        "Joshua 11:11",
+        "Judges 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua turns back from the pursuit to Hazor, captures the city, and strikes its king. The movement from open battle to the leading city is deliberate. Jabin had called the northern rulers together; with his army broken, the center of that alliance must now be faced. The verse explains Hazor’s prominence by saying that it had been the head of all these kingdoms.\n\nThe account gives this city more attention than the others. It names the king’s earlier initiative, notes Hazor’s standing, and then reports its burning. Archaeological remains show that Hazor was a substantial ancient city and suffered destruction by fire, though the evidence cannot by itself settle the date or agents of the biblical event. The text’s own claim is clear: Joshua captured the coalition’s chief city in this campaign.\n\nThe fall of a powerful capital reverses the opening of the chapter. What began as Hazor’s attempt to organize the north against Israel ends with its ruler defeated. Human authority can gather armies, yet it cannot make itself ultimate. This is not a triumph of Israelite greatness detached from God; verse 8 has already named the LORD as the one who gave the enemy into their hand.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹאשׁ (rosh) — head",
+          "explanation": "Here the word describes Hazor’s leading position among the northern kingdoms. It explains why Joshua returns to this city after the field battle and why its fate receives separate attention in the account.",
+          "scriptureReferences": [
+            "Joshua 11:1",
+            "Isaiah 7:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:11",
+      "bibleText": "And they smote all the souls that were therein with the edge of the sword, utterly destroying them: there was not any left to breathe: and he burnt Hazor with fire.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Deuteronomy 20:16-18",
+        "Joshua 6:25",
+        "Matthew 5:44",
+        "Joshua 11:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Hazor’s capture ends in the killing of its inhabitants and the burning of the city. The wording refuses to let the reader mistake the fall of a political center for a bloodless change of government. Those within the city die, and its buildings are consumed by fire. The Hebrew verbs move from the army, “they smote,” to one man, “he burnt.” Verse 13 names that man as Joshua, so the burning is presented as the commander’s deliberate act. The command to devote the Canaanite cities to destruction had come through Moses in the setting of Israel’s unique covenant rule and God’s judgment upon entrenched evil. Genesis had already spoken of a long delay before the Amorites’ iniquity reached its fullness.\n\nThe destruction is severe, and the narrative does not ask us to take pleasure in it. Rahab’s rescue and Gibeon’s survival show that mercy was possible for those who turned to Israel and its God instead of persisting in resistance. Hazor’s king chose to summon a vast war against Israel. The report places the city’s fate after that decision and after the coalition’s defeat; it does not turn ethnicity into a permanent ground for violence.\n\nThis judgment was executed under a direct divine commission in a particular theocratic moment. It gives no license for violence, conquest, or hatred today. Jesus sends his people to proclaim the gospel and to love enemies, leaving final judgment with God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַחֲרֵם (hacharem) — utterly destroying",
+          "explanation": "The verb describes devoting something to God’s ban, here to destruction in a judicial war. Its use cannot be transferred to ordinary human hostility. The surrounding narrative places Hazor’s fate within a commanded conquest and distinguishes it from the mercy shown to Rahab.",
+          "scriptureReferences": [
+            "Joshua 6:17",
+            "Joshua 6:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:12",
+      "bibleText": "And all the cities of those kings, and all the kings of them, did Joshua take, and smote them with the edge of the sword, and he utterly destroyed them, as Moses the servant of the LORD commanded.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:1-2",
+        "Deuteronomy 20:16-18",
+        "Joshua 11:13-15",
+        "Joshua 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The focus widens from Hazor to the cities belonging to the defeated kings. Joshua takes those cities and their rulers, and the account describes the execution of the ban against their populations. Rather than narrate a separate siege for each place, the writer gathers the remaining northern operations into a compact report. Hazor was singled out because it led the alliance and was burned; this verse brings the other allied cities within the same campaign.\n\nThe closing words refer to what Moses, the servant of the LORD, had commanded. Joshua’s authority does not originate in a new personal policy of expansion. He acts under the instruction given to Israel before crossing the Jordan. That link matters particularly in a difficult account of judgment: the text attributes the campaign to a limited divine commission, not to a license for rulers to claim God’s name for whatever wars they choose.\n\nVerse 13 will distinguish the treatment of buildings from that of people, and verse 14 will distinguish ordinary spoil from the ban on persons. These differences should be kept in view rather than collapsed into a single description of every city. The repetition of command and obedience anticipates verse 15, where the whole northern operation is measured against the word entrusted to Moses.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֹשֶׁה עֶבֶד־יְהוָה (Mosheh eved YHWH) — Moses the servant of the LORD",
+          "explanation": "The title identifies Moses as the recipient and transmitter of God’s commands. Joshua is measured by fidelity to that instruction rather than by independent royal ambition. The book opens with the same designation for Moses.",
+          "scriptureReferences": [
+            "Joshua 1:1",
+            "Joshua 11:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:13",
+      "bibleText": "But as for the cities that stood still in their strength, Israel burned none of them, save Hazor only; that did Joshua burn.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 6:10-12",
+        "Joshua 24:13",
+        "Joshua 6:24",
+        "Joshua 8:28",
+        "1 Corinthians 4:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the sweep of verse 12, “But as for” introduces a limit. The captured towns of the allied kings kept their buildings; only Hazor went up in flames. Where the KJV says these cities “stood still in their strength,” the Hebrew speaks of cities standing on their mound. A long-settled town was commonly rebuilt over the remains of earlier ones, so its site rose higher with each age. The phrase suggests old, established places left standing on their raised sites.\n\nMoses had explained why such places should survive. The LORD intended to give Israel “great and goodly cities, which thou buildedst not,” along with houses, wells, vineyards, and olive trees prepared by other hands (Deuteronomy 6:10–11). Burning every town would have destroyed part of the promised gift. At Shechem, speaking through Joshua, God will remind the tribes that they live in cities built by others (24:13).\n\nFire was the exception across the whole conquest. Jericho, Ai, and Hazor are the only cities the book reports burned in these campaigns. Jericho was the first city attacked west of the Jordan, and Hazor led the last great alliance described. No reason is given here for Hazor’s different treatment, although verse 10 has stressed its leadership over the other kingdoms.\n\nSparing the towns brought its own danger. Straight after promising ready-made houses, Moses warned Israel not to forget the LORD who had brought it out of Egypt. Families would soon wake under roofs they had not raised and drink from wells they had not dug. Every such comfort could teach gratitude, or it could come to feel like something earned. A home or savings can have the same effect today, and the remedy is still to remember whose gift they are.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַל־תִּלָּם (al-tillam) — on their mound",
+          "explanation": "The noun tel means a mound or heap, especially one that marks an inhabited or ruined site. It describes Ai after its burning and the raised place on which Jeremiah says a city will be rebuilt. Here it fits towns still standing on their established sites. The KJV’s “in their strength” gives the sense of secure, elevated places.",
+          "scriptureReferences": [
+            "Joshua 8:28",
+            "Jeremiah 30:18",
+            "Deuteronomy 13:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:14",
+      "bibleText": "And all the spoil of these cities, and the cattle, the children of Israel took for a prey unto themselves; but every man they smote with the edge of the sword, until they had destroyed them, neither left they any to breathe.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:2",
+        "Joshua 6:18-19",
+        "Deuteronomy 20:14-18",
+        "Leviticus 18:24-28",
+        "2 Corinthians 5:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Goods and livestock become Israel’s property, while the people of these cities are put to death. The KJV’s “every man” translates a Hebrew expression for human beings, and “neither left they any to breathe” closes off a milder reading. The narrator sets plunder and death side by side without comment. Anyone who feels the horror of that sentence has read it rightly and should not hurry past it.\n\nThe permission to keep spoil had a history. At Jericho the metals were reserved for the LORD’s treasury and the rest was burned, and Achan’s theft brought defeat on the whole camp. Before the second attack on Ai, God allowed Israel to take that city’s cattle and goods. The spoil of the northern towns is treated as Ai’s was. An act that had been a crime at Jericho was lawful here because the LORD, who owns all things, permitted it. No soldier had the right to settle the question by appetite.\n\nSpoil was never the reason for the war. Moses distinguished distant cities, where captives might be taken, from the cities of Canaan, whose people were under God’s sentence (Deuteronomy 20:14–18). Left in place, their worship would teach Israel to copy abominations practiced for their gods. Leviticus 18 warns against such practices, including giving children to Molech, and pictures the land itself vomiting out its inhabitants. Generations had passed since God told Abraham that the iniquity of the Amorites was not yet full. Israel heard the same warning: if it adopted those sins, the land would cast it out too.\n\nThe judgment carried out here was God’s own. He confined it to these nations at this stage of Israel’s history under his direct rule. No army, church, or individual may borrow it to justify bloodshed. Vengeance belongs to him, and Christ’s ambassadors plead with people to be reconciled to God while there is time.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשָׁמָה (neshamah) — breath",
+          "explanation": "The word means breath, and it can stand for a living, breathing creature. Genesis uses it for the “breath of life” that God gave Adam, after which he became a living soul. Here, as in the law concerning Canaan’s cities, it stands for the people who were to be put to death. It names the life that comes from the Creator and does not describe a conscious part of a person that lives on after death.",
+          "scriptureReferences": [
+            "Genesis 2:7",
+            "Deuteronomy 20:16"
+          ]
+        },
+        {
+          "term": "שָׁלָל (shalal) — spoil",
+          "explanation": "This is the ordinary word for goods taken in war. It names what Israel was permitted to keep at Ai and what Achan coveted at Jericho. God’s instruction for each city decided whether taking such goods was obedience or theft.",
+          "scriptureReferences": [
+            "Joshua 8:2",
+            "Joshua 7:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:15",
+      "bibleText": "As the LORD commanded Moses his servant, so did Moses command Joshua, and so did Joshua; he left nothing undone of all that the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:7-8",
+        "Joshua 4:10",
+        "Numbers 27:22-23",
+        "James 4:17",
+        "John 17:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The northern campaign ends by tracing a command from its source to its completion. It passes from the LORD to Moses, from Moses to Joshua, and from Joshua into action. Joshua had received direct messages of his own, including the promise and orders of verse 6. The narrator nevertheless measures him by the instruction Moses handed on. Fresh guidance never released him from what God had already said, and success gave him no authority to amend it.\n\n“He left nothing undone” reaches back to his first commission. There he was told to “turn not” from the law to the right or left (1:7). The Hebrew here uses another form of the same verb, so that Joshua removed nothing from what had been commanded. Together with the close of verse 12, the sentence encloses the report of the northern cities with references to obedience. Earlier, at the Jordan, the crossing was also completed in keeping with Moses’ command to Joshua (4:10). The entry into the land and the last major campaign are joined by that testimony.\n\nThis praise concerns Joshua’s commission. It makes no claim that he was sinless, and it leaves room for work still ahead. Chapter 9 showed Israel’s leaders, with Joshua among them, making a treaty without seeking the LORD’s counsel. Chapter 13 will open with much land yet to be possessed. His obedience did not purchase that land either. God had sworn it to the fathers and promised Joshua his presence before the army took a step, and those promises made faithful service possible.\n\nSome of these duties may well have been painful to a man of noble heart; the text leaves his feelings unspoken. It records what he did when the command was clear. James warns that failing to do a known good is also sin, so obedience reaches beyond avoiding open wrong to the neglected task, the unpaid debt, or the delayed apology. Joshua’s faithful service points ahead to the greater faithfulness of Jesus, who could say to his Father, “I have finished the work which thou gavest me to do” (John 17:4). That completed obedience is the sinner’s hope, and Christ gives his people strength for the duty before them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־הֵסִיר דָּבָר (lo-hesir davar) — he left nothing undone",
+          "explanation": "The words say literally that Joshua did not remove a thing. The verb sur means to turn aside, and the form used here means to take away or set aside. Its simple form appears in the charge to turn neither right nor left, which Joshua later repeats to Israel’s leaders. He had kept the instruction he would one day pass on.",
+          "scriptureReferences": [
+            "Joshua 1:7",
+            "Joshua 23:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:16",
+      "bibleText": "So Joshua took all that land, the hills, and all the south country, and all the land of Goshen, and the valley, and the plain, and the mountain of Israel, and the valley of the same;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:40-41",
+        "Joshua 15:51",
+        "Joshua 13:1-6",
+        "Deuteronomy 11:10-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The view now widens from the northern battles to the country west of the Jordan. The list moves by kinds of land: the southern highlands, the dry south country or Negev, the district of Goshen, the western foothills, and the plain of the Jordan valley. “The mountain of Israel” refers to the highlands farther north, with a lowland of its own. Several names repeat the southern summary in 10:40–41, which stopped near Gibeon. A town called Goshen later appears in the hill country allotted to Judah (15:51), although its exact relation to this district is not explained.\n\nMost of the coast is absent. Chapter 13 places Philistine territory and land around Lebanon among the regions still to be possessed, so “all that land” applies to the areas listed here. The inheritance included steep hills, thinly watered country, and fertile lowland. Families receiving such different ground would depend on the same Giver for rain, harvest, and safety.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁפֵלָה (shefelah) — valley",
+          "explanation": "From a word for being low, this noun commonly names the foothills between Judah’s highlands and the coastal plain. The KJV often translates it “vale” or “valley.” This verse uses it twice, first for the familiar lowland and then for the lowland belonging to the mountain of Israel.",
+          "scriptureReferences": [
+            "Joshua 10:40",
+            "Joshua 15:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:17",
+      "bibleText": "Even from the mount Halak, that goeth up to Seir, even unto Baal-gad in the valley of Lebanon under mount Hermon: and all their kings he took, and smote them, and slew them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 12:7",
+        "Deuteronomy 2:5",
+        "Joshua 13:5",
+        "Deuteronomy 7:24",
+        "Joshua 12:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two landmarks set the limits of the conquest. In the south, mount Halak rises toward Seir, the country of Edom. In the north, Baal-gad lies in the valley of Lebanon below mount Hermon. Its precise site is disputed, but the mountain and valley show its general region. Seir is an important southern marker because God had given it to Esau’s descendants and forbidden Israel to take even a foot of it (Deuteronomy 2:5). The God who assigned Canaan to Israel also protected Edom’s portion. At the other end, 13:5 uses Baal-gad to mark where unconquered Lebanon begins, and the full promise in 1:4 reached as far as the Euphrates.\n\nThe second half of the verse turns from places to rulers. Moses had promised that God would deliver the kings of these nations into Israel’s hand (Deuteronomy 7:24). Chapter 12 will list thirty-one whom Joshua defeated west of the Jordan. Their deaths broke the power that had gathered armies against Israel, even where local people remained to be faced.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָהָר הֶחָלָק (hahar hechalaq) — the mount Halak",
+          "explanation": "Halak is related to a word for “smooth,” so the name may describe a bare or smooth ridge. This verse and Joshua 12:7 both place it on the ascent toward Seir. That direction identifies the southern limit more securely than the possible meaning of its name.",
+          "scriptureReferences": [
+            "Joshua 12:7",
+            "Genesis 27:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:18",
+      "bibleText": "Joshua made war a long time with all those kings.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 14:7-10",
+        "Deuteronomy 2:14",
+        "Exodus 23:29-30",
+        "Judges 3:1-4",
+        "Galatians 6:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After such rapid reports, “a long time” comes as a surprise. The attack at Merom takes one verse, and the defeat of many towns is told in a sentence. Behind that brevity lay years of fighting that the book does not describe. Even “at one time” in 10:42 belongs to the southern phase alone. This brief statement keeps the reader from mistaking a short account for a short war.\n\nCaleb’s age helps measure its length. He was forty when Moses sent him from Kadesh-barnea and eighty-five when he asked for Hebron, forty-five years after God’s promise there (14:7–10). About thirty-eight of those years passed before Israel crossed the brook Zered, near the end of the wilderness journey (Deuteronomy 2:14). The remainder leaves six or seven years for the conquest. This is an inference from several passages, since no total is stated here.\n\nGod had said that the process would be gradual. If Canaan were emptied in one year, the ground would become desolate and wild animals would multiply. He would drive the nations out “by little and little” until Israel had grown enough to occupy the land (Exodus 23:29–30). The delay therefore served his care for the people. The long struggle may also have strengthened a generation whose parents had refused to trust him at Kadesh. Later, the nations that remained would test whether Israel would obey the LORD.\n\nJericho’s walls had fallen on the seventh day, but most of the conquest followed no such pattern. The promise was just as sure in the years when no wall collapsed. Paul encourages believers not to grow weary in doing good, because the harvest comes “in due season” (Galatians 6:9). Faith may be tested less by one great crisis than by the next ordinary year of service.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָמִים רַבִּים (yamim rabbim) — a long time",
+          "explanation": "Literally “many days,” this expression can cover a period of any considerable length, including years. It does not state how long the war lasted. The estimate comes from Caleb’s age. The same two words, with a short prefix, appear in Joshua 23:1, near the end of Joshua’s life, for the period after God gave Israel rest.",
+          "scriptureReferences": [
+            "Joshua 14:10",
+            "Joshua 23:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:19",
+      "bibleText": "There was not a city that made peace with the children of Israel, save the Hivites the inhabitants of Gibeon: all other they took in battle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15-17",
+        "Joshua 9:24-27",
+        "Hebrews 11:31",
+        "Jeremiah 18:7-8",
+        "Ephesians 2:13-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "One exception interrupts this record of war: the Hivites of Gibeon made peace with Israel. Chapter 9 joined Chephirah, Beeroth, and Kirjath-jearim with Gibeon, and Israel kept its oath even after discovering the deception behind it. The exception matters because it shows that a Canaanite community could live among God’s people. Even a treaty made under false pretenses did not close off that possibility.\n\nThe wording suggests that other cities might also have found peace if they had sought it. Moses’ commands announced judgment on Canaan and set out no terms of surrender for its cities. Rahab’s rescue and Gibeon’s survival nevertheless show that judgment left room for those who turned to Israel and its God. Jeremiah later states a related principle. If a nation under warning turns from its evil, God will turn from the disaster he announced (Jeremiah 18:7–8). The law gave Canaan’s idolatry as a reason for its removal, since that worship would draw Israel into sin. A city that gave up its idols and sincerely joined Israel in serving the LORD would no longer have posed that danger.\n\nGibeon’s knowledge was not unique. Its messengers cited the LORD’s name, his acts in Egypt, and the defeat of Sihon and Og. Rahab also knew about the sea and those two kings, and she said that the inhabitants of the land were losing heart. Other rulers knew enough about Israel’s victories to be alarmed, yet they chose to fight. The Gibeonites feared for their lives, lied, and finally put themselves in Joshua’s hands. He spared them and assigned them to cut wood and draw water for the congregation and the LORD’s altar. Their deceit is no example to follow. Anyone who seeks peace with God can come openly, because Christ preached peace both to those far away and to those nearby (Ephesians 2:17). With Gibeon’s survival in view, the next verse explains why the others went to war.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִשְׁלִימָה (hishlimah) — made peace",
+          "explanation": "This verb, related to shalom, means to make peace or come to terms. Joshua 10 uses it twice for Gibeon’s agreement with Israel, and Deuteronomy 20:12 uses it for a city that refuses peace. In this verse, “city” is the subject, so the wording draws attention to what each community did. It does not tell us how sincerely each Gibeonite believed.",
+          "scriptureReferences": [
+            "Joshua 10:1",
+            "Joshua 10:4",
+            "Deuteronomy 20:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:20",
+      "bibleText": "For it was of the LORD to harden their hearts, that they should come against Israel in battle, that he might destroy them utterly, and that they might have no favour, but that he might destroy them, as the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:32",
+        "Exodus 9:12",
+        "Deuteronomy 2:30",
+        "Romans 1:24-28",
+        "Hebrews 3:7-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The reason given for this resistance is plain and troubling: it “was of the LORD.” He hardened the hearts of these peoples so that they came out to battle and met the judgment announced through Moses. God’s part should not be explained away. Nor does the book describe peaceful or repentant people who were suddenly made hostile. Their kings had heard what was happening and had gathered for war in chapters 9, 10, and 11. Verse 19 has just shown that another response was possible.\n\nExodus helps explain the language. When relief came from the plagues, Pharaoh hardened his own heart (8:15, 32). Later the LORD hardened it (9:12), as he had told Moses he would. Pharaoh’s refusal was his own, and God’s hardening was a judgment upon it. Moses described Sihon in similar terms: the king would not let Israel pass, and God made his heart obstinate in order to deliver him up (Deuteronomy 2:30). Paul also speaks of God giving people over to the desires and thoughts they have chosen (Romans 1:24, 28).\n\nIn Canaan, then, God’s hardening confirmed a settled refusal of mercy; he did not arbitrarily override the human will or force anyone who longed for mercy to reject it. The same kind of news that led Rahab to confess the LORD moved other hearers to fight. He had waited for centuries while the iniquity of the Amorites grew, and ample opportunity to repent had been refused. Here Scripture describes a sentence on nations at the end of that long patience. It does not teach that God creates some people to be lost and denies them any real choice. He takes no pleasure in the death of the wicked and is “not willing that any should perish” (2 Peter 3:9).\n\nThe words “no favour” are severe. They also imply that God would have shown these nations favor if they had repented. Once mercy had been finally refused, judgment remained, and the deaths in this chapter show how terrible it was. The order given to Moses applied to Canaan’s nations in that war. No one now may call a people beyond mercy or claim to carry out God’s sentence against them.\n\nScripture also warns God’s own people against a hard heart. Hebrews repeats the psalm’s plea: “To day if ye will hear his voice, harden not your hearts.” Its example is Israel in the wilderness, so belonging to a believing community is no protection against stubborn unbelief. Those who are troubled by their sin should not conclude that God has shut them out. Their concern is a reason to answer him now, for Jesus promises never to turn away anyone who comes to him (John 6:37).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְחַזֵּק אֶת־לִבָּם (lechazzeq et-libbam) — to harden their hearts",
+          "explanation": "The verb chazaq means to be strong. In the form used here it means to strengthen or make firm, so the phrase describes resolve that has become fixed. Exodus uses the same form when God hardens Pharaoh’s heart. The simple form appears in “Be strong” in Joshua 1:6, where Joshua is to be firm in trusting God. In Hebrew, the heart includes the mind and will as well as the emotions.",
+          "scriptureReferences": [
+            "Exodus 4:21",
+            "Exodus 9:12",
+            "Joshua 1:6"
+          ]
+        },
+        {
+          "term": "תְּחִנָּה (techinnah) — favour",
+          "explanation": "This noun usually means a plea for favor, as in Solomon’s prayer at the temple. It can also mean the favor received. Ezra uses it that way, where the KJV translates it “grace.” Here it describes the mercy that these nations would not receive when judgment came.",
+          "scriptureReferences": [
+            "1 Kings 8:28",
+            "Ezra 9:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:21",
+      "bibleText": "And at that time came Joshua, and cut off the Anakims from the mountains, from Hebron, from Debir, from Anab, and from all the mountains of Judah, and from all the mountains of Israel: Joshua destroyed them utterly with their cities.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:28-33",
+        "Deuteronomy 9:1-5",
+        "Joshua 14:12",
+        "Joshua 15:13-14",
+        "Judges 1:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summary could have ended with verse 20, but one old fear remains to be addressed. The sons of Anak had alarmed the men sent to explore Canaan a generation earlier. Beside them, ten of those men felt like grasshoppers, and their report turned the nation back from the border. Joshua had been one of the two who urged Israel to trust the LORD. He now leads the campaign against the people whose size had seemed to settle the matter.\n\nHebron was where the explorers found Ahiman, Sheshai, and Talmai, three descendants of Anak. Debir had already appeared in the southern campaign. Anab is later listed in Judah’s hill country (15:50), and Scripture says little else about it. The verse then extends the campaign through the highlands of Judah and Israel. “Destroyed them utterly” is the same language of judgment used for Hazor. The Anakims were not condemned for being tall. Moses had said that God was driving out Canaan’s nations for their wickedness and warned Israel not to credit the victory to its own righteousness (Deuteronomy 9:4–5).\n\nLater passages return to these places. Caleb asks for Hebron because God had promised him that country, where the Anakims lived, and he drives out the three sons of Anak. Judges 1 also tells of fighting at Hebron and Debir. “At that time” can refer broadly to the long war. Some survivors may have reoccupied towns after the army moved on. This summary may also credit Joshua, as commander, with victories completed by Caleb. Either explanation allows for real success that still had to be secured.\n\nBefore Israel crossed the Jordan, Moses had recalled a fearful saying: “Who can stand before the children of Anak!” (Deuteronomy 9:2). He answered by promising that the LORD would go ahead of them as a consuming fire. The generation that followed Joshua saw the promise fulfilled. Their parents had compared the Anakims with themselves and lost courage, without reckoning on the God who went with them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲנָקִים (Anaqim) — Anakims",
+          "explanation": "This is the Hebrew plural for the descendants of Anak; the KJV adds an English “s” to a word that is already plural. Numbers associates Anak’s descendants with the giants seen by the explorers, and Deuteronomy calls the Anakims great and tall. Joshua 14:15 names Arba, after whom Hebron was once called Kirjath-arba, as a great man among them.",
+          "scriptureReferences": [
+            "Numbers 13:33",
+            "Deuteronomy 9:2",
+            "Joshua 14:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:22",
+      "bibleText": "There was none of the Anakims left in the land of the children of Israel: only in Gaza, in Gath, and in Ashdod, there remained.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 13:2-3",
+        "1 Samuel 17:4",
+        "2 Samuel 21:22",
+        "1 Samuel 5:1",
+        "Acts 8:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Anakims were gone from the area Israel held, but some survived in Gaza, Gath, and Ashdod. Joshua 13:3 links all three places with the five Philistine lords, whose territory was still to be possessed. “None” therefore applies to the land Israel had taken, and “only” names the places beyond it where Anakims remained.\n\nThose names return in Israel’s history. Goliath came from Gath, and David and his men later killed four warriors descended from a giant there. Goliath may have had Anakim ancestry, although Scripture never says so. The Philistines took the captured ark to Ashdod. In the New Testament, Philip was sent to the road that led to Gaza, where he told an Ethiopian traveler about Jesus. He was next found at Azotus, the Greek name for Ashdod, and preached from town to town. The gospel had come to a region once known for Israel’s enemies.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִשְׁאָרוּ (nish’aru) — there remained",
+          "explanation": "The verb means to be left or remain. Here it refers to the Anakims who survived in three cities. The same verb appears in the first two verses of chapter 13, where God speaks of the land that still remains. A small exception at the end of the campaign prepares for the larger task ahead.",
+          "scriptureReferences": [
+            "Joshua 13:1",
+            "Joshua 13:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 11:23",
+      "bibleText": "So Joshua took the whole land, according to all that the LORD said unto Moses; and Joshua gave it for an inheritance unto Israel according to their divisions by their tribes. And the land rested from war.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 13:1",
+        "Deuteronomy 31:7",
+        "Joshua 14:15",
+        "Hebrews 4:8-11",
+        "1 Peter 1:3-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verses 16 and 23 both say that Joshua took the land, enclosing the summary of the conquest. This final sentence also connects the two main parts of the book. “According to all that the LORD said unto Moses” looks back over chapters 1–11, and “gave it for an inheritance” introduces the division described in chapters 13–21. Moses had charged Joshua to bring Israel into the land and cause the people to inherit it. The first task has reached a decisive point, and the second can begin.\n\nThe book itself explains what “the whole land” means. Only two chapters later, God tells Joshua that “very much land” remains. Both statements are true. The major alliances had been defeated, and their resistance could no longer prevent Israel from dividing its inheritance, although many towns and districts still had to be occupied. God’s word allowed the tribes to receive their portions before every place was under their control. They would have to act on that gift. Joshua later warned that if they turned to other gods, they would perish from the good land (23:15–16).\n\nAn inheritance is a gift, so Israel could not treat Canaan as wages for winning battles. The words “according to their divisions by their tribes” look ahead to the allotments. Joshua accepts his own town only after the tribal division is finished (19:49–50). The leader who gives out the land waits until the people have been served.\n\n“And the land rested from war” brings this long account of fighting to a close. The same sentence returns in 14:15, after Hebron becomes Caleb’s inheritance. In Judges, similar words mark periods of peace that end when Israel again does evil. The calm was real, and God had given it. Yet neither victory nor secure borders could keep the nation’s heart faithful.\n\nHebrews considers the same history and asks whether Joshua’s rest was final. The KJV calls him “Jesus” in Hebrews 4:8 because the Greek form of the two names is the same. Long after the conquest, God still spoke through David of “another day,” which shows that a greater rest remained. Hebrews 4:9 describes it with a Greek word for Sabbath-keeping, after recalling that God rested on the seventh day. The passage neither abolishes the seventh-day Sabbath nor moves it to another day. Those who trust Christ enter God’s rest by faith, and at his visible return they will receive the inheritance that cannot fade. Joshua brought Israel a real but limited peace. Jesus, who bears the same name, brings the rest that Canaan could not give.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁקְטָה (shaqetah) — rested",
+          "explanation": "This verb means to be quiet or undisturbed. Here its subject is the land, which is now free from war. Judges uses the same verb for periods of peace after God raised up deliverers. Joshua 21:44 uses a different verb when it says that the LORD gave Israel rest. Together, the passages describe quiet in the land and security as God’s gift to its people.",
+          "scriptureReferences": [
+            "Judges 3:11",
+            "Joshua 21:44"
+          ]
+        },
+        {
+          "term": "נַחֲלָה (nachalah) — inheritance",
+          "explanation": "The noun refers to a lasting possession or allotted share, often passed down within a family. Numbers uses it when God tells Moses to divide the land among the tribes. A related verb in Joshua 1:6 describes Joshua’s task of giving the people their inheritance, so this verse shows that task beginning to be fulfilled.",
+          "scriptureReferences": [
+            "Numbers 26:53",
+            "Joshua 1:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:16",
+    "Exodus 23:27-30",
+    "Deuteronomy 9:1-5",
+    "Deuteronomy 20:16-18",
+    "Psalm 20:7",
+    "Ezekiel 33:11",
+    "Hebrews 4:8-11"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Joshua 11:6-9",
+      "relatedText": "Psalm 20:7",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 11:19-20",
+      "relatedText": "Ezekiel 33:11",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 11:23",
+      "relatedText": "Hebrews 4:8-11",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When two people hear the same truth about God, why might one seek mercy while the other becomes more resistant?",
+    "mainPoint": "The LORD defeated the northern alliance, judged people who had long resisted him, and gave Israel an inheritance. Gibeon shows that peace was possible, while Canaan’s limited rest points to the greater rest found in Christ.",
+    "keyVerses": [
+      "Joshua 11:6",
+      "Joshua 11:15",
+      "Joshua 11:19-20",
+      "Joshua 11:23"
+    ],
+    "importantTerms": [
+      "Hazor",
+      "hough (hamstring)",
+      "utterly destroy",
+      "harden",
+      "Anakims",
+      "inheritance"
+    ],
+    "discussionQuestions": [
+      "Why would God tell Israel to disable the horses and burn the chariots instead of keeping them?",
+      "What does verse 15 teach about the link between God’s word to Moses and Joshua’s actions?",
+      "How does Gibeon’s peace in verse 19 help us understand the hardening in verse 20?",
+      "Why does the chapter end with the Anakims, and how does this answer Israel’s fear in Numbers 13–14?",
+      "How can verse 23 say that Joshua took the whole land when 13:1 says much land remained?"
+    ],
+    "commonMisunderstandings": [
+      "God’s hardening confirmed a settled refusal of mercy; he did not arbitrarily force people who wanted peace to fight.",
+      "Taking the whole land means that Israel had broken the main resistance and could divide its inheritance. Some places were still unconquered.",
+      "This war was God’s judgment at one time, under his direct rule over Israel. It gives nobody today permission for violence, conquest, or ethnic hatred.",
+      "Rest from war under Joshua was real, but it was not God’s final rest. Hebrews 4 neither abolishes the seventh-day Sabbath nor changes its day."
+    ],
+    "emphasis": "Read verses 19 and 20 together. Speak soberly about the deaths, explain God’s long patience and Gibeon’s peace, and show why verse 23 still leaves a greater rest to come.",
+    "closingAppeal": "If you hear God’s voice today, answer him while your heart can still respond. Trust Christ for mercy, and follow him toward the rest he has promised."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God is patient and desires repentance, yet judgment follows a final refusal of his mercy. Jesus offers peace now and will bring his people into God’s final rest.",
+    "keyBibleTexts": [
+      "Joshua 11:19-20",
+      "Ezekiel 33:11",
+      "Hebrews 3:7-8",
+      "Hebrews 4:8-11"
+    ],
+    "flow": [
+      "Begin with the news that reached Canaan: some rulers prepared for war, while Rahab and Gibeon sought safety with Israel.",
+      "Explain that God had waited for generations before judging Canaan, and that he does not delight in anyone’s death.",
+      "Use Pharaoh’s story to show how God’s hardening confirmed a refusal that people had already made.",
+      "Show that Joshua brought rest from war, while Hebrews points to a greater rest entered through faith in Christ.",
+      "Invite people to respond to God’s voice today and receive the peace Jesus offers."
+    ],
+    "simpleIllustrations": [
+      "Sunlight softens wax but hardens wet clay. In a similar way, the same truth can meet a willing heart or a resistant one, although people, unlike wax and clay, can choose how to respond.",
+      "Someone who keeps silencing an alarm may eventually sleep through it. Each time we ignore a warning, it can become easier to ignore the next one."
+    ],
+    "appealQuestion": "Will you answer God’s voice today and receive the peace and rest that Jesus offers?",
+    "cautions": [
+      "Do not say that God made certain people unable to repent from birth. Explain verse 20 alongside verse 19 and God’s long patience.",
+      "Do not compare any nation or group today with the Canaanites, or describe the killing as something to celebrate.",
+      "Do not tell an anxious person that concern about sin proves the heart is beyond help. Point that person to Christ’s promise in John 6:37."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "What do I rely on for security in the way the northern kings relied on their chariots?",
+    "Is there a clear instruction from God that I have left undone?",
+    "When God’s word corrects me, do I listen, or do I keep putting off my response?",
+    "Where do I need patience because God’s promise is being fulfilled little by little?",
+    "How can I enjoy the peace God gives now while still looking for the rest Christ will bring?"
+  ],
+  "sources": []
+}

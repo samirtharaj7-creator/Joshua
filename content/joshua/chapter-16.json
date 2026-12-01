@@ -1,0 +1,679 @@
+{
+  "chapterNumber": 16,
+  "title": "Joseph’s Inheritance and Ephraim’s Unfinished Task",
+  "summary": "Joseph’s descendants receive land in central Canaan. Ephraim’s borders are described, but the tribe leaves Gezer’s Canaanites in place and makes them serve.",
+  "historicalContext": "The main wars in Canaan have ended after six or seven years, following Israel’s crossing of the Jordan about 1405 B.C. Large areas are still unoccupied, and each tribe must settle the portion God assigns. Eleazar the priest, Joshua and the heads of the tribes oversee the western division. Judah has received its land, and half of Manasseh already has territory east of the river. Attention now turns to Ephraim and the rest of Manasseh, the two tribes descended from Joseph. Their land crosses the central hills between the Jordan and the Mediterranean, though Canaanites still hold important towns. Joshua himself is an Ephraimite and will later receive Timnath-serah in these hills. The southern border can be followed in broad outline, but several towns and clans, including Ataroth and the Japhletites, cannot be located with confidence. Gezer, whose king was defeated during the southern campaign, remains a Canaanite city on the western side.",
+  "literaryContext": "Chapters 16 and 17 form one account of Joseph’s house. It opens with the shared southern border and names both tribes, then describes Ephraim before turning to Manasseh. At its close, the combined house complains to Joshua that it has too little land (17:14–18). Chapter 16 is brief beside the long account of Judah in chapter 15. It has no separate story of a hero and no full town list, and its border sketch moves unevenly from south to east and north before reaching the western sea. The placement of Ephraim first recalls Jacob’s blessing in Genesis 48. The note about Gezer parallels the Jebusites at the end of chapter 15 and prepares for Manasseh’s unconquered cities in 17:11–13. Judges 1:29 will return to Ephraim’s failure. God’s gift and Israel’s incomplete response thus stand side by side, before the remaining tribes gather at Shiloh to receive their portions.",
+  "themes": [
+    "God’s promise to Joseph’s family",
+    "Jacob’s blessing of Ephraim and Manasseh",
+    "Boundaries within a shared inheritance",
+    "Generosity between neighboring tribes",
+    "The danger of incomplete obedience",
+    "Grace that breaks sin’s rule"
+  ],
+  "outline": [
+    {
+      "range": "16:1-3",
+      "title": "Joseph’s Southern Border",
+      "summary": "The line climbs from the Jordan to Bethel, then descends past Beth-horon and Gezer to the Mediterranean."
+    },
+    {
+      "range": "16:4-4",
+      "title": "Two Tribes from One House",
+      "summary": "Manasseh and Ephraim, the sons Jacob adopted as his own, take their promised inheritance."
+    },
+    {
+      "range": "16:5-8",
+      "title": "The Borders of Ephraim",
+      "summary": "Ephraim’s territory is outlined from the Beth-horon region to Michmethah, the Jordan and the Kanah stream."
+    },
+    {
+      "range": "16:9-9",
+      "title": "Towns within Manasseh",
+      "summary": "Some Ephraimite towns and their villages lie inside the land of the neighboring brother tribe."
+    },
+    {
+      "range": "16:10-10",
+      "title": "Canaanites Left in Gezer",
+      "summary": "Ephraim does not drive out Gezer’s Canaanites, who continue among the tribe under forced service."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Joshua 16:1",
+      "bibleText": "And the lot of the children of Joseph fell from Jordan by Jericho, unto the water of Jericho on the east, to the wilderness that goeth up from Jericho throughout mount Beth-el,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Chronicles 5:1-2",
+        "Joshua 18:11-12",
+        "Joshua 7:2",
+        "2 Kings 2:19-22",
+        "Genesis 49:22-26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah’s long record is complete, and attention moves to the house of Joseph. The order has a family history behind it. Reuben, the eldest son, lost his place through sin; the ruling line came through Judah, while “the birthright was Joseph’s” (1 Chronicles 5:1–2). These two houses accordingly receive their land west of the Jordan before the seven remaining tribes are provided for at Shiloh. Joseph, once sold away from his brothers, now has a large share for his descendants in the center of the country.\n\nThe southern line starts at the Jordan opposite Jericho. Its first landmark, “the water of Jericho,” is probably the spring beside the town, perhaps the same water Elisha later healed (2 Kings 2:19–22). Comparison with 18:12 shows the line running along Jericho’s north side. The town itself will go to Benjamin (18:21), whose northern border matches this one. From the valley the line climbs through dry country toward the hills around Bethel. The wilderness here is called the wilderness of Beth-aven in Benjamin’s description, and Beth-aven lay near Ai, east of Bethel (7:2).\n\nIsrael already knew this ground. The people had crossed the river before Jericho, and from there Joshua had sent men up toward Ai. Places associated with a miracle, a humiliating defeat and a restored advance now serve as ordinary markers on a map. The gift follows the path along which God had led, corrected and kept his people, so each settled family would live near reminders of how the land had come to it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּצֵא הַגּוֹרָל (vayyetse haggoral) — and the lot went out",
+          "explanation": "The verb behind “fell” ordinarily means to go out. The noun can name either the lot or the portion it assigned. Since the sentence continues “from Jordan,” the wording is best read here as tracing where Joseph’s allotted land begins. The use of lots is stated plainly elsewhere; it placed the division under the LORD’s decision.",
+          "scriptureReferences": [
+            "Joshua 14:2",
+            "Proverbs 16:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:2",
+      "bibleText": "And goeth out from Beth-el to Luz, and passeth along unto the borders of Archi to Ataroth,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 28:13-19",
+        "Joshua 18:13",
+        "Judges 1:22-23",
+        "2 Samuel 15:32",
+        "1 Kings 12:28-29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having climbed from the Jordan valley, the boundary reaches “from Beth-el to Luz.” Other passages treat these as one place under two names: Luz was the older name, and Jacob called the place Bethel after his dream (Genesis 28:19). Benjamin’s border speaks of “Luz, which is Beth-el” (18:13). One likely explanation is that Jacob slept in open country close to Luz, so that the sacred site and the town could still be told apart until the new name covered both. Joshua’s wording preserves that small distinction.\n\nThe promise spoken there makes this an important stop on the line. Jacob, with a stone under his head, heard the LORD pledge that very ground to him and his seed (Genesis 28:13). Now the descendants of his son Joseph receive land along its edge. The town itself later appears in Benjamin’s list (18:22), though the house of Joseph would capture it (Judges 1:22–25). A shared border could not keep the two tribes’ histories wholly separate. Bethel’s later story is sadder still, for Jeroboam, an Ephraimite, set one of his golden calves there (1 Kings 12:28–29).\n\n“Archi” refers to the Archites, a clan whose origin and exact home are unknown. Their one famous member is Hushai, David’s loyal friend, whose counsel God used to defeat Ahithophel’s plan (2 Samuel 17:14). Ataroth is also uncertain, though it is probably the Ataroth-addar of verse 5.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבֵּית־אֵל לוּזָה (mibbeit-el luzah) — from Beth-el to Luz",
+          "explanation": "Beth-el means “house of God,” the name Jacob gave after the LORD met him. The ending on Luz shows movement toward it, which is why the line seems to pass between two points here. Genesis identifies Luz as the city’s former name.",
+          "scriptureReferences": [
+            "Genesis 28:19",
+            "Genesis 35:6"
+          ]
+        },
+        {
+          "term": "הָאַרְכִּי (ha’arki) — the Archite",
+          "explanation": "The Hebrew term names a people or clan instead of a town, so the line passes along “the border of the Archite.” The same description is attached to Hushai, the king’s companion, but Scripture does not supply the clan’s ancestry.",
+          "scriptureReferences": [
+            "2 Samuel 16:16",
+            "1 Chronicles 27:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:3",
+      "bibleText": "And goeth down westward to the coast of Japhleti, unto the coast of Beth-horon the nether, and to Gezer: and the goings out thereof are at the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:10-11",
+        "Joshua 10:33",
+        "1 Chronicles 7:24",
+        "1 Chronicles 7:32-33",
+        "Joshua 13:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The line that had been climbing now descends westward. It touches the territory of the Japhletites, then Lower Beth-horon (“the nether”) and Gezer, and ends at the Mediterranean. A man named Japhlet appears among Asher’s descendants (1 Chronicles 7:32–33), so his family may have settled this far south. Nothing more is known of the clan’s home. Beth-horon is easier to connect with earlier events. Along its slope the LORD scattered the Amorite coalition and sent great hailstones on the fleeing army (10:10–11). An entry in Ephraim’s family record credits a woman named Sherah with building both the lower and the upper town (1 Chronicles 7:24), though it does not date her work.\n\nGezer brings a different memory. Its king, Horam, died bringing help to Lachish, yet that report says nothing about the capture of his city (10:33). A king’s defeat could leave his town in Canaanite hands. The border reaches Gezer here without comment; the chapter will close with the people who still lived there. Even the final phrase looks beyond secure possession, since land near the coast remained unconquered when Joshua was old (13:1–3). God’s grant therefore reached farther west than Israel had yet settled, and he had promised to go before the tribes as they took what remained.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גְּבוּל (gevul) — border, territory",
+          "explanation": "In this verse the KJV’s “coast” has its older sense of a border or district and has no connection with the seashore. The Hebrew term can mean a boundary line or the land inside it. Japhleti and Lower Beth-horon are both inland; the Mediterranean comes only at the end.",
+          "scriptureReferences": [
+            "Joshua 18:11",
+            "Numbers 34:6"
+          ]
+        },
+        {
+          "term": "תֹּצְאֹתָיו (totse’otav) — its goings out",
+          "explanation": "This boundary term marks where a line finishes, in this case at the sea. Related forms describe the limits of Canaan in Numbers. Proverbs uses the noun for the “issues” of life flowing from the heart, but in a border description the sense is simply geographical.",
+          "scriptureReferences": [
+            "Numbers 34:5",
+            "Proverbs 4:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:4",
+      "bibleText": "So the children of Joseph, Manasseh and Ephraim, took their inheritance.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:5-6",
+        "Genesis 48:17-20",
+        "Joshua 14:4",
+        "Hebrews 11:21-22",
+        "1 Peter 1:3-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "One short sentence divides the single house of Joseph into two tribes. Manasseh and Ephraim were Jacob’s grandsons, born in Egypt, yet he claimed them as his own: “as Reuben and Simeon, they shall be mine” (Genesis 48:5). Through that adoption Joseph received the double portion that went with the birthright. It also explains how the land could be divided among twelve tribes even though Levi received no territory. Joseph became two tribes, and the Levites were given cities among all the others (14:4).\n\nThe names appear in birth order, with Manasseh, the elder, first. The descriptions that follow reverse them, placing Ephraim’s territory before Manasseh’s. The reversal recalls Jacob crossing his hands so that his right hand rested on the younger boy. When Joseph objected, his father said that Manasseh would be great as well, but that Ephraim would be greater (Genesis 48:17–19). Manasseh is neither erased nor deprived of his status; 17:1 will expressly call him Joseph’s firstborn. God’s choice of the younger son did not rest on age or prior achievement. Hebrews remembers Jacob’s blessing of both boys as an act of faith at the end of his life (Hebrews 11:21).\n\nJacob gave that blessing in Egypt, long before his family could settle in Canaan. He also spoke of one portion there that he had given to Joseph (Genesis 48:22), but the tribes’ lands were still only a promise. Joseph shared his hope. He told his brothers that God would bring Israel back and made them swear to carry his bones with them (Genesis 50:24–25). Generations of slavery and the wilderness years stood between those words and this report. When Joseph’s children “took their inheritance,” what their dying fathers had believed became visible in fields and towns.\n\nTheir possession still required action, as the closing verse makes plain. Receiving an inheritance is different from earning it: the promise came first, and Israel had to answer it with trust. Peter later uses the language of inheritance for those born anew through Christ’s resurrection. Their inheritance is incorruptible and reserved in heaven, and through faith God’s power keeps them for it (1 Peter 1:3–5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּנְחֲלוּ (vayyinchalu) — and they took their inheritance",
+          "explanation": "The verb means to receive or possess a portion as an inheritance, and the report of the western allotments opens with a form of it. In this setting the land comes by divine promise and lot. It is held within the family line and cannot be counted as wages for Israel’s fighting.",
+          "scriptureReferences": [
+            "Joshua 14:1",
+            "Exodus 32:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:5",
+      "bibleText": "And the border of the children of Ephraim according to their families was thus: even the border of their inheritance on the east side was Ataroth-addar, unto Beth-horon the upper;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:35-37",
+        "Numbers 1:33",
+        "Joshua 18:13",
+        "2 Chronicles 8:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ephraim’s own boundary now begins, arranged “according to their families.” At the second census the tribe had four named families and 32,500 counted men, fewer than the 40,500 recorded at Sinai (Numbers 1:33; 26:35–37). The smaller count did not cost Ephraim its promised place. Every family still shared in the land, though the chapter preserves no list of its towns like the one given for Judah.\n\nThe short description that follows is difficult. If Ataroth-addar is the Ataroth of verse 2, it has already appeared on Joseph’s southern line. Yet it is linked here with the “east side.” The writer may be shortening the route and treating the stretch from Ataroth toward Beth-horon as part of an eastern edge. Upper Beth-horon is named here and Lower Beth-horon in verse 3, perhaps because Ephraim held both. Solomon would later fortify the pair (2 Chronicles 8:5), whose position on the ascent gave them lasting importance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְמִשְׁפְּחֹתָם (lemishpechotam) — according to their families",
+          "explanation": "A mishpachah is a clan made up of related households, larger than a single home and smaller than a tribe. Achan’s exposure moved through those same levels. Here the term shows that the tribal grant was meant to reach the families within it.",
+          "scriptureReferences": [
+            "Joshua 7:14",
+            "Numbers 33:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:6",
+      "bibleText": "And the border went out toward the sea to Michmethah on the north side; and the border went about eastward unto Taanath-shiloh, and passed by it on the east to Janohah;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 17:7",
+        "Genesis 12:6-7",
+        "Joshua 18:1",
+        "Jeremiah 7:12-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The opening words, “went out toward the sea,” are best read with the end of verse 5. They finish the short sketch of the southern line from Upper Beth-horon to the Mediterranean. A new point then begins the northern border: “Michmethah on the north side.” Manasseh’s account places this town “before Shechem” (17:7), so the two tribes’ records meet near one of the oldest scenes in Israel’s family history. At Shechem the LORD first told Abram, “Unto thy seed will I give this land” (Genesis 12:7).\n\nFrom Michmethah the line bends east to Taanath-shiloh, then passes east of it to Janohah. Both may have stood southeast of Shechem, though their locations are uncertain. Apart from this description Scripture tells us nothing about Taanath-shiloh, and it should be distinguished from the better-known Shiloh farther south. Janohah is also distinct from the northern Janoah captured by Assyria (2 Kings 15:29). Shiloh, where the tabernacle would stand, belonged to Ephraim’s hill country. Centuries afterward Jeremiah pointed to its ruin to warn worshipers in Jerusalem that a holy place could not protect a disobedient people (Jeremiah 7:12–14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַיָּמָּה (hayyammah) — toward the sea",
+          "explanation": "Because the Mediterranean lay west of Canaan, Hebrew could use “seaward” for “westward.” In the LORD’s words to Abram and Jacob, English readers find related forms translated “westward” and “to the west.” Here the actual sea also ends the line.",
+          "scriptureReferences": [
+            "Genesis 13:14",
+            "Genesis 28:14"
+          ]
+        },
+        {
+          "term": "וְנָסַב (venasav) — and turned about",
+          "explanation": "This verb marks a change in the boundary’s course. It is used the same way for Canaan’s southern border. Another form describes Israel going around Jericho, but a turn in a surveyed line need not make a circle.",
+          "scriptureReferences": [
+            "Numbers 34:4",
+            "Joshua 6:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:7",
+      "bibleText": "And it went down from Janohah to Ataroth, and to Naarath, and came to Jericho, and went out at Jordan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Chronicles 7:28",
+        "Joshua 18:21",
+        "Joshua 6:26",
+        "1 Kings 16:34",
+        "Joshua 4:21-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The eastern side of Ephraim drops from the hills toward the Jordan valley. It “went down” from Janohah through Ataroth and Naarath, touched Jericho’s border, and ended at the Jordan. This Ataroth lies on the descent in the east, so it cannot easily be the place near Bethel and Beth-horon in verses 2 and 5. Several places had that name. Naarath is probably the Naaran of 1 Chronicles 7:28, where it marks the eastern side of Ephraim’s settlements opposite Gezer in the west.\n\nNear Jericho the line returns to the area where verse 1 began, and the eastern boundary joins the southern one. Ephraim’s land comes up to Jericho’s territory, while the town lies within Benjamin (18:21). Jericho’s walls had fallen at the LORD’s word, and Joshua had pronounced a curse on anyone who rebuilt the city (6:26). In Ahab’s reign a man from nearby Bethel, Hiel, ignored that warning. The loss of his sons fulfilled the word the LORD had spoken through Joshua (1 Kings 16:34).\n\nThe Jordan carried a happier memory. Its waters had stopped so that Israel could walk across, and twelve stones at Gilgal gave parents a ready answer when their children asked about it (4:21–24). Families living along this eastern edge would see the same river in its ordinary flow. Their border ended where the nation’s life in Canaan had begun, with the God who opened the way.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּפָגַע (ufaga‘) — and it met, touched",
+          "explanation": "The KJV says the boundary “came to” Jericho. In boundary descriptions this verb can mean reaching or touching a place, as in Zebulun’s border. That sense fits here: the line meets Jericho’s territory without placing the town in Ephraim. The same verb describes Jacob coming upon the place where he slept.",
+          "scriptureReferences": [
+            "Joshua 19:11",
+            "Genesis 28:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:8",
+      "bibleText": "The border went out from Tappuah westward unto the river Kanah; and the goings out thereof were at the sea. This is the inheritance of the tribe of the children of Ephraim by their families.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 17:8-10",
+        "Joshua 15:34",
+        "Joshua 12:17",
+        "Deuteronomy 19:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After tracing the north border eastward from Michmethah, the description turns to its western half. It runs from Tappuah to the Kanah stream and follows that course to the sea. Chapter 17 adds helpful detail. The town of Tappuah belonged to Ephraim, the land around it to Manasseh, and south of the stream lay Ephraim’s territory (17:8–10). Tappuah means “apple” and was not a unique name; another town called Tappuah stood in Judah (15:34). Without more information, we cannot say which one had the defeated king listed in 12:17.\n\nThe closing formula gathers the rough outline into a single statement of inheritance. Parts of the route are hard to trace today, yet the families receiving it needed to know where one brother’s land ended and another’s began. Moses had warned Israel against moving a neighbor’s landmark, set by earlier generations in the inherited land (Deuteronomy 19:14). Clear borders protected households from a stronger neighbor’s greed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחַל קָנָה (nachal qanah) — the river Kanah",
+          "explanation": "A nachal is a stream or its valley; many flow strongly in the rainy season and run low or dry at other times. The name Kanah is connected with reeds, though a town in Asher has the same name. The related word for a reed appears in Isaiah’s picture of the Servant’s gentleness; that connection concerns vocabulary and gives the boundary no hidden meaning.",
+          "scriptureReferences": [
+            "Joshua 17:9",
+            "Joshua 19:28",
+            "Isaiah 42:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:9",
+      "bibleText": "And the separate cities for the children of Ephraim were among the inheritance of the children of Manasseh, all the cities with their villages.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 17:8-11",
+        "Joshua 19:9",
+        "Judges 8:1-3",
+        "Isaiah 11:10-13",
+        "Philippians 2:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The borders are clear enough to distinguish the tribes, yet some Ephraimite families will live beyond their own line. “The separate cities” are towns set apart for Ephraim inside Manasseh’s territory, together with the villages that depended on them. Their names are missing here. Tappuah may be one of them (17:8), and 17:9 repeats the arrangement from Manasseh’s side. Similar sharing appears elsewhere: Manasseh receives towns in Issachar and Asher (17:11), and Simeon settles within Judah because Judah’s share is larger than it needs (19:9).\n\nNothing in the account describes a quarrel over these towns. The sharing may have been a friendly adjustment to the size and needs of the tribes. In that case a boundary told Manasseh what it had received without preventing generosity toward Ephraim. It may also have given neighboring tribes a common interest in defending and settling the land. The larger share in one place could become help for relatives in another. Paul asks for that spirit in the church when he tells believers to look to the interests of others as well as their own, following the mind of Christ (Philippians 2:4–5).\n\nClose ties did not guarantee lasting brotherhood. Ephraim later rebuked Gideon, a Manassite, for failing to summon it at the start of the war with Midian (Judges 8:1). Isaiah would describe Manasseh and Ephraim devouring each other and then joining against Judah (Isaiah 9:21). Bitterness over Judah’s large portion may have begun early and helped to draw the northern tribes together against it, although Joshua does not trace those later divisions to this settlement. God’s answer reaches beyond redrawn borders. In his promise of the coming ruler from Jesse’s line, the envy of Ephraim departs, and Judah no longer troubles its brother (Isaiah 11:10–13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמִּבְדָּלוֹת (hammivdalot) — the separate cities",
+          "explanation": "This unusual form means “set apart” and belongs to a word family used for separating or distinguishing. Leviticus uses the related verb when God separates Israel from other peoples. In this land record the idea is administrative: particular towns inside one tribe’s territory are assigned to another. The term does not give these towns sacred status.",
+          "scriptureReferences": [
+            "Leviticus 20:24"
+          ]
+        },
+        {
+          "term": "חַצְרֵיהֶן (chatsreihen) — their villages",
+          "explanation": "The term refers to smaller settlements attached to the towns. Leviticus describes villages of this kind as having no surrounding wall and treats their houses like open fields. Ephraim’s share therefore included the communities around each town as well as the town itself.",
+          "scriptureReferences": [
+            "Leviticus 25:31",
+            "Joshua 15:62"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 16:10",
+      "bibleText": "And they drave not out the Canaanites that dwelt in Gezer: but the Canaanites dwell among the Ephraimites unto this day, and serve under tribute.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:33",
+        "Deuteronomy 20:16-18",
+        "Judges 1:29",
+        "1 Kings 9:16-17",
+        "Romans 6:12-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After nine verses of boundaries, the chapter ends with a failure: Ephraim “drave not out the Canaanites that dwelt in Gezer.” Judah’s record closed in a similar way with the Jebusites in Jerusalem, except that Judah “could not” remove them (15:63). Here the narrator simply says that Ephraim did not. Horam’s defeat had broken an army (10:33), and Gezer’s king appears among the conquered rulers (12:12). His people still held their town, and the tribe left them there.\n\nGod had commanded Israel to remove these nations and make no covenant with them, because their worship would draw his people into sin (Deuteronomy 7:1–5; 20:16–18). Forced service was allowed only for distant cities that accepted peace; towns within the inheritance were treated differently (Deuteronomy 20:10–15). Tribute therefore could not stand in for obedience. The verse gives no motive, but Ephraim probably valued the Canaanites’ labor. Israel had itself served under forced labor in Egypt, which makes this arrangement especially sobering.\n\nThe command belonged to God’s judgment at a particular time, after he had waited long for the Amorites to turn from evil (Genesis 15:16). Rahab found mercy, and Gibeon remained by treaty. This history gives no permission for conquest, forced labor or ethnic hatred today. The threat to Ephraim was the pull of idolatry. Psalm 106:34–36 traces that danger through Israel’s history: the people failed to carry out God’s command, learned the nations’ ways and served their idols. Hosea would finally say that Ephraim was “joined to idols” (Hosea 4:17), though neither passage traces the whole decline to Gezer alone.\n\n“Unto this day” reflects a time when Canaanites still lived among the Ephraimites, before Pharaoh captured Gezer, burned it and killed its Canaanite inhabitants. He gave the city to his daughter, Solomon’s wife, and Solomon rebuilt it (1 Kings 9:16–17). An Egyptian king’s gift finally placed under Israel’s rule a city Ephraim had been given long before. Yet the town had also been named among the Levites’ cities in Joshua’s time (21:21). The unfinished work affected a place meant to support those who taught God’s law.\n\nSin still asks to stay where it seems useful or manageable. The New Testament’s answer begins with grace. Believers united with Christ must not let sin reign, and the Spirit enables them to put its deeds to death (Romans 6:11–14; 8:13). Even after Ephraim’s long unfaithfulness, the LORD asked, “How shall I give thee up, Ephraim?” (Hosea 11:8). His mercy makes returning possible and leaves no reason to make peace with sin.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא הוֹרִישׁוּ (lo horishu) — they did not drive out",
+          "explanation": "This form of the verb can mean to dispossess someone or cause them to lose possession. Ephraim’s failure is stated directly, and Judges uses a closely related expression for the same city. Judah’s notice about Jerusalem adds a verb for being unable, a difference preserved in the KJV’s “could not.”",
+          "scriptureReferences": [
+            "Joshua 15:63",
+            "Judges 1:29"
+          ]
+        },
+        {
+          "term": "לְמַס־עֹבֵד (lemas-‘oved) — under tribute, for forced service",
+          "explanation": "The word translated “tribute” refers here to compulsory labor rather than only a payment. The same phrase describes Issachar’s service in Jacob’s blessing and the labor Solomon imposed on surviving peoples. Egypt’s taskmasters have a title containing the plural of the first word. The Septuagint adds a notice at the end of this verse about Pharaoh capturing Gezer, much like the account in 1 Kings.",
+          "scriptureReferences": [
+            "Genesis 49:15",
+            "1 Kings 9:21",
+            "Exodus 1:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 48:5-20",
+    "Deuteronomy 7:1-5",
+    "Joshua 17:7-18",
+    "Judges 1:22-29",
+    "1 Kings 9:16-17",
+    "Hosea 4:17",
+    "1 Peter 1:3-5"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Joshua 16:4",
+      "relatedText": "Genesis 48:5-20",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 16:9",
+      "relatedText": "Philippians 2:4-5",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 16:10",
+      "relatedText": "Romans 6:12-14",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Why might we keep something God has told us to give up, especially when it seems useful?",
+    "mainPoint": "God keeps his promise to Joseph’s children, yet Ephraim leaves part of its calling undone and turns the Canaanites it should have removed into a source of labor.",
+    "keyVerses": [
+      "Joshua 16:4",
+      "Joshua 16:8",
+      "Joshua 16:9",
+      "Joshua 16:10"
+    ],
+    "importantTerms": [
+      "children of Joseph",
+      "lot",
+      "inheritance",
+      "goings out",
+      "separate cities",
+      "under tribute"
+    ],
+    "discussionQuestions": [
+      "How does Jacob’s adoption of Ephraim and Manasseh explain Joseph’s two tribal portions?",
+      "What earlier events would Israel remember at Jericho, Bethel and Beth-horon?",
+      "How could the shared towns in verse 9 help Ephraim and Manasseh live as brothers?",
+      "Why could forced service not take the place of obedience at Gezer?",
+      "How does Romans 6 turn the warning of Gezer toward hope in Christ?"
+    ],
+    "commonMisunderstandings": [
+      "“Coast” in verse 3 means a border or district; it does not place Japhleti or Beth-horon beside the sea.",
+      "Placing Ephraim first does not deny that Manasseh was Joseph’s firstborn, a fact chapter 17 states plainly.",
+      "The defeat of Gezer’s king did not include a reported capture of his city, so verse 10 does not contradict 10:33 or 12:12.",
+      "The command about the Canaanites belonged to God’s judgment under Israel’s theocracy and gives no nation or church authority for violence today."
+    ],
+    "emphasis": "Use the route to keep the chapter’s places clear, then give most of the time to verses 4 and 10. Set the promise kept to Joseph’s family beside the command Ephraim left unfinished.",
+    "closingAppeal": "Thank God for the inheritance he gives in Christ. Bring him the sin you have been trying to manage, and ask for his grace to turn from it."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives a promised inheritance by grace, and the same grace frees his people from sin’s rule.",
+    "keyBibleTexts": [
+      "Joshua 16:4",
+      "Joshua 16:10",
+      "Romans 6:14",
+      "1 Peter 1:4"
+    ],
+    "flow": [
+      "Jacob adopted Joseph’s sons and, by faith, blessed them before the family owned the land.",
+      "God preserved their descendants through Egypt and the wilderness and gave them a place in Canaan.",
+      "Ephraim received that gift but allowed a forbidden arrangement to remain at Gezer.",
+      "Our own compromises show that we need forgiveness and power greater than good intentions.",
+      "The risen Christ offers both and keeps an inheritance in heaven for those who trust him."
+    ],
+    "simpleIllustrations": [
+      "A family is given a farm but leaves an invasive vine because its flowers look attractive. In time, the vine spreads through the orchard.",
+      "A worker finds an error in the accounts that benefits the business and puts off correcting it. Each month of profit makes honesty harder, until the worker finally admits the error and puts it right."
+    ],
+    "appealQuestion": "Will you receive Christ’s mercy and let him free you from the sin you have been excusing?",
+    "cautions": [
+      "Never compare people of any nation with sins to be removed; apply the warning to evil in our own hearts.",
+      "Present victory over sin as the fruit of Christ’s grace, never as payment for salvation.",
+      "Do not give hidden spiritual meanings to border towns whose names or locations are uncertain."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "What promise of God do I find hard to trust because I cannot yet see its fulfillment?",
+    "Do I treat what God has given me as something I may use to help others?",
+    "Have I kept a known sin because it brings me comfort, influence or profit?",
+    "Where have I settled for controlling a sin instead of asking Christ to free me from it?",
+    "How does the inheritance kept for me in heaven change my choices today?"
+  ],
+  "sources": []
+}

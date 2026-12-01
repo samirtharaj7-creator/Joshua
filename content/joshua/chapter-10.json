@@ -1,0 +1,2254 @@
+{
+  "chapterNumber": 10,
+  "title": "The LORD Fights for Israel",
+  "summary": "Joshua rescues Gibeon, defeats five allied kings amid extraordinary divine intervention, and carries the southern campaign through several cities.",
+  "historicalContext": "Israel is camped at Gilgal after crossing the Jordan, renewing the covenant, and taking Jericho and Ai. Its treaty with Gibeon, made without first seeking the LORD’s counsel, nevertheless binds its leaders by oath. Gibeon stands near Jerusalem and commands enough strength to alarm neighboring kings when it makes peace with Israel. Five rulers therefore gather to attack the former ally rather than first assault Joshua’s camp. The rescue takes Israel from the Jordan valley into the highlands and then through the southern districts of Canaan. This campaign belongs to the early years of entry into the land promised to Abraham’s descendants, after the long delay God had announced before judging its inhabitants. The narrative records real military destruction while also preserving the contrasting stories of Rahab and Gibeon, people within the land who sought peace and survived.",
+  "literaryContext": "The chapter grows directly out of Gibeon’s treaty in chapter 9. It opens with the reaction of Jerusalem’s king, moves through Gibeon’s urgent plea and Joshua’s night march, and climaxes in the LORD’s intervention through confusion, hail, and a prolonged day. The narrative then returns to the five kings, whose hiding place becomes their burial place. A series of compact reports follows the army through southern cities before a geographical and theological summary states that the LORD fought for Israel. The return to Gilgal closes the expedition and prepares for the northern alliance in chapter 11. Repetition of city names, movement formulas, and the phrase about leaving none remaining conveys the campaign’s severity; differences such as Gezer’s unfallen city and Lachish’s second day keep the reader attentive to what each report actually says.",
+  "themes": [
+    "Covenant faithfulness toward Gibeon",
+    "Courage grounded in the LORD’s promise",
+    "The Creator’s power over battle and sky",
+    "Judgment after long divine patience",
+    "Mercy available to those who seek peace",
+    "Victory followed by unfinished possession"
+  ],
+  "outline": [
+    {
+      "range": "10:1-6",
+      "title": "The Coalition Threatens Gibeon",
+      "summary": "Five kings attack Gibeon for making peace with Israel, and its people appeal to Joshua."
+    },
+    {
+      "range": "10:7-14",
+      "title": "The LORD Delivers the Allies",
+      "summary": "Joshua marches through the night; the LORD routs the attackers with hail and answers Joshua’s appeal for more daylight."
+    },
+    {
+      "range": "10:15-21",
+      "title": "The Fleeing Kings Are Contained",
+      "summary": "The narrative pauses at Gilgal, then follows the kings to a cave as Israel completes pursuit of their forces."
+    },
+    {
+      "range": "10:22-27",
+      "title": "The Five Kings Face Judgment",
+      "summary": "Joshua brings out the rulers, teaches Israel’s captains, executes the kings, and closes their cave."
+    },
+    {
+      "range": "10:28-39",
+      "title": "The Southern Cities Fall",
+      "summary": "Makkedah, Libnah, Lachish, Eglon, Hebron, and Debir are taken; Gezer’s king is defeated while aiding Lachish."
+    },
+    {
+      "range": "10:40-43",
+      "title": "The Campaign Is Summarized",
+      "summary": "The record surveys the southern territory, credits the LORD with victory, and returns Israel to Gilgal."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Joshua 10:1",
+      "bibleText": "Now it came to pass, when Adoni-zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 6:21",
+        "Joshua 8:28-29",
+        "Joshua 9:15",
+        "Joshua 9:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Adoni-zedek hears two kinds of news. Jericho and Ai have fallen under Israel’s attack, and Gibeon has made peace with Israel. The first reports disclose Israel’s strength; the last alters the balance of power around Jerusalem. Gibeon stands near his city and has chosen a different course from the neighboring rulers. The narrative begins with a ruler who understands that Israel’s victories are changing the land, yet responds by organizing resistance.\n\nThe phrase “were among them” gives the Gibeonite treaty a public consequence. These people are no longer simply nearby inhabitants; they now live under Israel’s protection. Chapter 9 exposed Israel’s failure to seek divine counsel before making the oath, but Joshua and the leaders later upheld their sworn word. Their obligation will soon be tested by danger to the very people who obtained the treaty through deception.\n\nJerusalem first enters Joshua’s story as a hostile royal city. Its later role as David’s capital and the site of the temple should not be read back into this scene. At this point its king joins those who have heard of the LORD’s acts without responding as Rahab did. News of judgment and an open path to peace stand side by side at the chapter’s opening.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִשְׁלִימוּ (hishlimu) — had made peace",
+          "explanation": "This verb shares its root with the Hebrew word for peace. Here it describes a binding settlement between Gibeon and Israel. That agreement becomes the immediate cause of the coalition’s attack.",
+          "scriptureReferences": [
+            "Joshua 9:15",
+            "Joshua 10:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:2",
+      "bibleText": "That they feared greatly, because Gibeon was a great city, as one of the royal cities, and because it was greater than Ai, and all the men thereof were mighty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 2:9-11",
+        "Joshua 9:17",
+        "Joshua 10:1",
+        "Psalm 2:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king’s fear has a practical reason. Gibeon is larger than Ai, resembles a royal city in stature, and has capable fighting men. Its decision to seek terms therefore cannot be dismissed as the surrender of an insignificant village. If such a strong community judged resistance futile, Jerusalem’s own security looked uncertain.\n\nThe comparison “as one of the royal cities” concerns standing and scale. Chapter 9 presents Gibeon through its elders rather than naming a king. Its power lay in its people and its associated towns, yet those resources did not persuade it to fight Israel. Adoni-zedek sees the loss of a possible ally, and perhaps the danger of other cities following its example.\n\nGibeon’s choice also threatens the idea that military reputation can secure a city’s future. Its capable men have not trusted their own reputation against the LORD’s advancing people. That decision does not make them innocent of the deception in chapter 9, but it does set them apart from rulers who answer the same reports by gathering arms.\n\nFear alone does not determine a faithful response. Rahab also heard what God had done and feared, but she sought refuge and confessed the LORD’s authority. The king of Jerusalem lets fear harden into coercion. This contrast prepares the chapter’s moral division without denying the military reality that has made him afraid.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָרֵא (yare’) — to fear",
+          "explanation": "The verb can describe dread before a threat or reverent response to God. Here the king’s great fear leads him to form an armed alliance, whereas Rahab’s fear led her to seek mercy.",
+          "scriptureReferences": [
+            "Joshua 2:9",
+            "Exodus 14:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:3",
+      "bibleText": "Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 13:18",
+        "Genesis 23:17-20",
+        "Joshua 11:1-5",
+        "2 Kings 18:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Adoni-zedek does not act alone. He sends to four rulers whose cities span the southern hill country and lower western region: Hebron, Jarmuth, Lachish, and Eglon. Their personal names identify this as a coalition of local kings, each governing a city and its surrounding area rather than a single united kingdom. The list makes the threat to Gibeon concrete.\n\nHebron already carries memories of Abraham’s residence and the burial place he purchased. Lachish will later appear as a major fortified city in Judah’s history. Those later associations enrich the reader’s sense of the land, though they do not explain these kings’ motives. The immediate issue is the shared decision to punish a neighbor that has aligned itself with Israel.\n\nThe gathering of rulers anticipates the northern alliance of chapter 11. Joshua’s campaign is not described as a contest with one monarch whose defeat settles everything. The promised land contains many centers of resistance. This verse names the human power Joshua must face before the LORD’s promise of victory is heard.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֶלֶךְ (melekh) — king",
+          "explanation": "Each named ruler presides over a distinct city. Repetition of the title underscores the coalition’s breadth while preserving the local character of Canaan’s political order.",
+          "scriptureReferences": [
+            "Joshua 10:5",
+            "Joshua 12:7-8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:4",
+      "bibleText": "Come up unto me, and help me, that we may smite Gibeon: for it hath made peace with Joshua and with the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15-20",
+        "Joshua 10:6",
+        "Proverbs 20:25",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The proposal is direct: strike Gibeon because it has made peace with Joshua and Israel. The kings target their former neighbor rather than initially attacking Israel’s camp. From their standpoint Gibeon’s treaty is a defection that could weaken the surrounding cities and open the central highlands to Israel.\n\nThe command “Come up unto me” places Jerusalem at the coalition’s center. Adoni-zedek asks for help because his city alone may not be able to intimidate Gibeon. The threat gives the Gibeonites’ decision in chapter 9 a cost they could not escape merely by signing an agreement. Peace with Israel now exposes them to war from their neighbors. The pressure is directed at the community that chose allegiance, exposing how a peaceful choice can be resisted by those who fear its wider effect.\n\nThe contrast between the two summonses is important. Adoni-zedek summons allies to smite Gibeon; Gibeon will soon summon Joshua to save it. Joshua must decide whether the oath made under poor judgment still binds Israel when obedience becomes costly. The chapter answers through his march from Gilgal and the LORD’s support.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָכָה (nakhah) — to strike",
+          "explanation": "In this appeal the verb expresses the coalition’s intended assault on Gibeon. The narrative later uses striking language for the defeat that falls upon the attackers themselves.",
+          "scriptureReferences": [
+            "Joshua 10:10",
+            "Joshua 10:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:5",
+      "bibleText": "Therefore the five kings of the Amorites, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish, the king of Eglon, gathered themselves together, and went up, they and all their hosts, and encamped before Gibeon, and made war against it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:1-2",
+        "Joshua 9:24",
+        "Joshua 10:2",
+        "Joshua 11:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "All five kings arrive with their forces and camp before Gibeon. The alliance moves from message to action, turning the city’s peace with Israel into the reason for a siege. The designation “Amorites” gathers these rulers under a broad regional name; it should not obscure the five cities just listed.\n\nThe text says they “made war against it,” placing Gibeon in immediate danger. Gibeon’s men were strong according to verse 2, yet the combined armies are greater than the city can safely meet alone. The oath Israel made now has a visible claimant. Joshua’s response will show whether Israel’s promise has substance beyond the ceremony of chapter 9.\n\nThe coalition’s encampment makes an agreement reached by elders a matter for households within Gibeon. Families who had sought survival by negotiation now face a joint army outside their city. The narrative does not describe their private fear, yet their immediate message to Joshua shows that the danger was understood. Political choices can bring consequences borne by an entire community.\n\nThe coalition also displays a recurring pattern in Joshua: rulers hear of the LORD’s deeds and assemble to resist. The Gibeonites had heard similar news and sought peace, even by a flawed means. The narrative keeps both responses in view so that the coming victory is seen within a larger account of warning, mercy, and judgment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֱמֹרִי (’emori) — Amorite",
+          "explanation": "Joshua sometimes uses this name broadly for inhabitants of Canaan. In this verse it identifies the allied kings who attack Gibeon; the text has already specified their individual cities.",
+          "scriptureReferences": [
+            "Genesis 15:16",
+            "Joshua 24:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:6",
+      "bibleText": "And the men of Gibeon sent unto Joshua to the camp to Gilgal, saying, Slack not thy hand from thy servants; come up to us quickly, and save us, and help us: for all the kings of the Amorites that dwell in the mountains are gathered together against us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15-21",
+        "Joshua 10:4-5",
+        "Numbers 30:2",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gibeon sends an urgent plea to the camp at Gilgal. Its messengers call themselves Joshua’s servants, reflecting the subordinate place accepted in the treaty. Their words pile up imperatives—come, save, help—because the coalition has already gathered. They ask Israel to turn its sworn protection into immediate action.\n\n“Slack not thy hand” warns against delay or withdrawal. The Gibeonites cannot appeal to an innocent beginning: their first approach used a false claim of distant origin. Yet Israel’s leaders had sworn before the LORD to let them live. Joshua’s integrity is now tested by the needs of people who once misled him. Honoring the oath does not endorse the deception; it honors the God before whom Israel spoke.\n\nThe reference to kings in the mountains describes the threat as the messengers perceive and report it. The allied cities occupy varied terrain, but the army has approached Gibeon from the southern region. The emphasis falls on the scale of danger. Their cry for rescue will be answered by an Israelite march, a divine promise, and extraordinary help in battle.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֶבֶד (‘eved) — servant",
+          "explanation": "The Gibeonites use this term for their relationship to Joshua after accepting assigned service in Israel. Their appeal asks the stronger treaty partner to protect those now under its care.",
+          "scriptureReferences": [
+            "Joshua 9:23",
+            "Joshua 9:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:7",
+      "bibleText": "So Joshua ascended from Gilgal, he, and all the people of war with him, and all the mighty men of valour.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:14-20",
+        "Joshua 10:6",
+        "Joshua 10:8",
+        "Ecclesiastes 5:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua leaves Gilgal with the fighting force and its valiant men. The movement is an ascent from the Jordan valley toward Gibeon in the highlands. The text gives no long council scene and no hesitation. A treaty partner has called for rescue, and Joshua acts while that partner is under attack.\n\nThe inclusion of “all the people of war” shows that this is no token display meant only to satisfy the letter of the agreement. Joshua risks the army in defense of Gibeon. The story does not say that Gibeonite soldiers joined the battle, although their military ability was noted earlier. It concentrates on Israel’s duty and on the LORD’s intervention.\n\nIt would have been easier to regard Gibeon’s danger as its own problem. Instead, Joshua brings the nation’s fighting force into danger for people whose inclusion had caused dispute among Israel’s congregation. The oath has made a former adversary a neighbor to be defended. A promise under oath is tested most clearly when its beneficiaries cannot protect themselves.\n\nJoshua’s earlier failure in chapter 9 was to make the treaty without seeking the LORD’s counsel. The present march fulfills the oath once made. Divine reassurance follows in the next verse, joining God’s promise to Joshua’s prompt obedience. Faithfulness sometimes means carrying a costly obligation after admitting that the original decision was unwise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָלָה (‘alah) — to go up",
+          "explanation": "The verb fits the journey from low Gilgal to the hill country near Gibeon. It is ordinary geographic language that also conveys the army’s purposeful movement toward its threatened ally.",
+          "scriptureReferences": [
+            "Joshua 10:9",
+            "Joshua 7:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:8",
+      "bibleText": "And the LORD said unto Joshua, Fear them not: for I have delivered them into thine hand; there shall not a man of them stand before thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:5-9",
+        "Joshua 9:14-20",
+        "Joshua 21:44",
+        "Deuteronomy 7:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD addresses Joshua before the battle is described. “Fear them not” repeats the encouragement given at the beginning of his leadership, now applied to five kings and their assembled armies. The promise uses the language of a completed gift: God has delivered the enemy into Joshua’s hand. What remains to be fought is already settled by the God who rules the outcome.\n\nThe assurance does not make the night march or the fighting unnecessary. Joshua has risen to defend Gibeon, and God strengthens him for that duty. The statement that none will stand before him means the coalition will fail to withstand Israel; the later account says that some fugitives reach fortified cities. The promise concerns decisive victory, and the narrative itself shows how that victory unfolds.\n\nGod’s word also confirms that the treaty with Gibeon has not placed Israel beyond his care. The leaders’ mistake in making it remains real, but the LORD now supports their keeping of it. His presence turns fear into courage and keeps the rescue from being only a matter of human resolve.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָתַן (natan) — to give",
+          "explanation": "The LORD speaks of handing the coalition over before Joshua engages it. This language credits the outcome to divine action while leaving room for Israel’s commanded participation.",
+          "scriptureReferences": [
+            "Joshua 6:2",
+            "Joshua 11:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:9",
+      "bibleText": "Joshua therefore came unto them suddenly, and went up from Gilgal all night.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:7-8",
+        "Joshua 8:3-4",
+        "Genesis 14:14-15",
+        "Psalm 18:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua’s arrival is sudden because he has marched through the night. The same ascent named in verse 7 becomes the means of surprise. Israel responds to Gibeon’s call with speed and endurance, meeting the coalition before it can shape the battlefield on its own terms.\n\nThe narrative binds Joshua’s action to the promise just given. God has said the kings will not stand before him; Joshua travels as though that word can be trusted. Night movement is a recognizable military tactic, yet the account will not credit tactics alone. The LORD first confuses the opposing army and then sends hail upon its retreat.\n\nNight travel through ascending ground would have tested the army before the first blow. Joshua could not promise his soldiers an effortless rescue. Their willingness to move promptly gives practical form to the courage commanded earlier in the book. The narrator reports their exertion without turning it into a rival explanation for victory; the next verse begins by naming the LORD.\n\nThere is an understated discipline here. Joshua does what lies within his responsibility—mobilizing, marching, and arriving—and leaves the result in God’s hand. Trust in a divine promise does not empty human work of meaning. In this case it gives hard work its direction and urgency.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּתְאֹם (pit’om) — suddenly",
+          "explanation": "The word describes the effect of Joshua’s unexpected arrival on the besieging army. The following clause explains the surprise by the all-night march from Gilgal.",
+          "scriptureReferences": [
+            "Joshua 11:7",
+            "Proverbs 6:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:10",
+      "bibleText": "And the LORD discomfited them before Israel, and slew them with a great slaughter at Gibeon, and chased them along the way that goeth up to Beth-horon, and smote them to Azekah, and unto Makkedah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 23:27",
+        "Genesis 15:16",
+        "Joshua 9:15",
+        "Joshua 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD throws the coalition into confusion before Israel. The verb behind “discomfited” describes a rout, and the ensuing lines follow the retreat from Gibeon toward the Beth-horon ascent and then toward Azekah and Makkedah. A threatened city becomes the place where the attackers lose their order and begin to flee.\n\nJoshua and Israel are active in the pursuit, but the narrator names the LORD as the first agent of the defeat. That attribution recalls the promise to send fear before Israel. The geography matters because the route carries the armies away from Gibeon to the Beth-horon road, where the next act of divine judgment strikes them.\n\nBeth-horon marks a route through the highland approaches, so the named places are more than decorative scenery. They allow the reader to follow an army that has lost cohesion and is being driven away from Gibeon. The later hailstorm falls during that flight. Israel’s pursuit and God’s direct action meet on a real road rather than in a vague account of victory. Azekah and Makkedah extend the route southward beyond the first place of panic. Their mention makes the flight a continuing collapse, not a momentary disorder at Gibeon.\n\nThe account offers no pleasure in the slaughter. It reports a hard battle in the unique setting of Israel’s entry into the land. God had promised the land to Abraham’s descendants while allowing generations to pass before judgment fell on its inhabitants. The very chapter begins with Gibeon’s survival through peace, showing that turning toward Israel’s God was possible even amid the campaign.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָמַם (hamam) — to throw into confusion",
+          "explanation": "The LORD’s action disrupts the coalition before Israel’s pursuit is narrated. The same verb is used when God unsettles Egypt’s forces at the sea, linking victory with divine intervention.",
+          "scriptureReferences": [
+            "Exodus 14:24",
+            "1 Samuel 7:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:11",
+      "bibleText": "And it came to pass, as they fled from before Israel, and were in the going down to Beth-horon, that the LORD cast down great stones from heaven upon them unto Azekah, and they died: they were more which died with hailstones than they whom the children of Israel slew with the sword.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 9:23-26",
+        "Job 38:22-23",
+        "Psalm 18:12-14",
+        "Joshua 10:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "As the coalition flees down from Beth-horon, the LORD sends a deadly hailstorm. The text first calls the hail “great stones” and then identifies them as hailstones. More of the fleeing force dies under that storm than by Israel’s swords. The narrator makes the imbalance explicit so that the battle cannot be explained only by Joshua’s march or Israel’s weapons.\n\nHail recalls the plague against Egypt, where the LORD showed power over weather that rulers could neither control nor dismiss. Here the storm falls during a battle to protect Gibeon. The narrative does not explain its physical pattern or invite a calculation of casualties. It says whose action it was and how decisively that action changed the outcome.\n\nThe narrator’s numerical comparison is qualitative rather than an exact tally: more were killed by hail than by the sword. The storm shows that the Creator is free to use the ordinary elements of his world in an extraordinary act, making the weather itself a witness to his rule. When he answers Job, the LORD speaks of hail reserved for “the day of battle and war” (Job 38:23). The hail is described as falling on the fleeing enemy, not indiscriminately upon both armies. The account thus presents the storm as purposeful aid rather than a fortunate accident of weather.\n\nThis is fearful judgment, not a model for ordinary conflict. Israel is acting within a particular divine commission at a particular stage of covenant history. Later believers can confess God’s sovereignty and seek his help without imagining that every destructive storm identifies its victims as God’s enemies.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּרָד (barad) — hail",
+          "explanation": "The verse’s second description of the storm clarifies that the “great stones” were hailstones. Their prominence assigns the greater part of the casualties to the LORD’s direct intervention.",
+          "scriptureReferences": [
+            "Exodus 9:18",
+            "Revelation 16:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:12",
+      "bibleText": "Then spake Joshua to the LORD in the day when the LORD delivered up the Amorites before the children of Israel, and he said in the sight of Israel, Sun, stand thou still upon Gibeon; and thou, Moon, in the valley of Ajalon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:19",
+        "Genesis 1:14-18",
+        "Joshua 10:8",
+        "Habakkuk 3:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua speaks to the LORD on the day the Amorites are being handed over to Israel. His public address to sun and moon follows that prayerful setting. The words locate the sun over Gibeon and the moon over the valley of Ajalon, holding the scene within the battle’s actual landscape. The appeal arises while the enemy is in flight and daylight matters for continued pursuit.\n\nThe language is the language of observers looking at the sky. People still speak of sunrise and sunset without making a claim about the mechanics of the solar system. Joshua asks for the visible day to be prolonged; the text does not describe the physical process by which God answers. Its interest is the LORD’s power over what appears fixed and regular to human experience.\n\nThere is no hint that Joshua worships either heavenly body. He addresses them as subject to the LORD who has promised victory. Israel’s law forbade serving sun and moon, and the prayer dramatizes the opposite relation: the Creator governs the lights of heaven in aid of his people. The unusual public request prepares the reader for an unusual public answer.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דָּמַם (damam) — to be still",
+          "explanation": "The verb can mean to be silent or to be still. In context, with the moon also addressed and verse 13 describing the continued day, it concerns their apparent course in the sky.",
+          "scriptureReferences": [
+            "Joshua 10:13",
+            "Psalm 37:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:13",
+      "bibleText": "And the sun stood still, and the moon stayed, until the people had avenged themselves upon their enemies. Is not this written in the book of Jasher? So the sun stood still in the midst of heaven, and hasted not to go down about a whole day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:8",
+        "2 Samuel 1:18",
+        "Habakkuk 3:11",
+        "Psalm 74:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator affirms the answer: the sun stood still and the moon stayed while Israel completed its pursuit. He then cites the book of Jasher, an ancient work also mentioned in David’s lament over Saul and Jonathan. Its full contents are not preserved here. The quotation or allusion gives the event a remembered place in Israel’s accounts of the LORD’s acts.\n\n“About a whole day” describes the extraordinary extension in the ordinary language of those who watched the sky. Scripture does not specify a mechanism, and the verse should be allowed to say what it says: God worked a real miracle in answer to Joshua’s appeal. An eclipse or a figure of speech alone cannot account for the narrator’s insistence that the sun did not hasten to set and that the people had time to finish the pursuit.\n\nThe prolonged day serves the promise already spoken in verse 8. It is neither a display detached from the rescue of Gibeon nor evidence that Joshua commands creation by personal power. The LORD who made the heavenly lights directs them as he wills. The focus falls on his readiness to answer a servant acting within his commission, and on his supremacy over every power that the surrounding nations might have treated as divine.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָשָׁר (yashar) — upright",
+          "explanation": "The title “Jasher” is related to the word for upright. The cited work is known here and in David’s lament; the biblical text preserves what is needed for this account without identifying its full contents.",
+          "scriptureReferences": [
+            "2 Samuel 1:18",
+            "Psalm 33:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:14",
+      "bibleText": "And there was no day like that before it or after it, that the LORD hearkened unto the voice of a man: for the LORD fought for Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:8-13",
+        "Joshua 10:42",
+        "Psalm 44:3",
+        "James 5:16-18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The day is called unparalleled because the LORD hearkened to a man’s voice in this manner. Joshua’s public words did not compel God. The preceding verses have already shown divine initiative in the promise of victory and in the hailstorm. The astonishing point is that the LORD freely answered a human plea within the work he had given Israel.\n\n“For the LORD fought for Israel” interprets the whole episode. The night march, the confusion of the enemy, the hail, and the prolonged daylight belong to one account of divine help. The same declaration returns in verse 42 after the southern cities are described, framing their victories with dependence on God rather than on Israel’s strength alone.\n\nPrayer here is neither a formula for reproducing the miracle nor a reason to avoid action. Joshua marched, fought, and pursued while asking the Creator for help beyond human ability. The God who answered him remains sovereign over creation, and his people are called to trust his word without demanding that every crisis receive the same visible sign.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁמַע (shama‘) — to hear",
+          "explanation": "The LORD’s hearing means attentive response, not the discovery of information. Verse 14 stresses the exceptional manner in which he answered Joshua during Israel’s battle.",
+          "scriptureReferences": [
+            "Exodus 2:24",
+            "Psalm 34:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:15",
+      "bibleText": "And Joshua returned, and all Israel with him, unto the camp to Gilgal.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 4:19-20",
+        "Joshua 5:9-10",
+        "Joshua 10:7",
+        "Joshua 10:43"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The report of a return to Gilgal closes the first account of Gibeon’s rescue. Joshua and all Israel are named together. The camp remains the center from which the army came and to which it ultimately belongs, even when the battle has carried it far into the southern country.\n\nThe next verse resumes the story of the five kings who fled during the rout. Verse 15 therefore marks a narrative pause rather than requiring every action in verses 16–28 to occur after an intervening journey back to Gilgal. The account first completes the divine deliverance and then follows the fate of the coalition’s leaders. That way of telling the story keeps the LORD’s work at the forefront before the remaining pursuit is described.\n\nScripture often completes one thread before taking up another that overlaps it. Here the pause lets the reader absorb the unusual answer to Joshua’s prayer before attention shifts to human decisions at Makkedah. This arrangement also explains why the return to Gilgal appears again at the chapter’s close. The two notices serve different points in the account: one completes the rescue scene; the other closes the southern campaign.\n\nGilgal also recalls Israel’s crossing of the Jordan and covenant renewal. The force that went out to defend a treaty partner remains the people gathered under the LORD’s command. Their victory has not changed the source of their identity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גִּלְגָּל (Gilgal) — Gilgal",
+          "explanation": "The camp at Gilgal brackets Joshua’s movement in this chapter. Its repeated mention helps the reader follow the army’s expedition and final return.",
+          "scriptureReferences": [
+            "Joshua 9:6",
+            "Joshua 10:43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:16",
+      "bibleText": "But these five kings fled, and hid themselves in a cave at Makkedah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:10",
+        "Joshua 10:22-23",
+        "Psalm 2:2-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The five kings escape the field and conceal themselves in a cave at Makkedah. Their armies have been scattered, but the rulers who summoned them still hope to avoid capture. The account narrows from the great battle, hail, and heavenly lights to a confined hiding place. It shows how little control the leaders retain after the LORD’s intervention.\n\nMakkedah’s exact location is uncertain, and the verse does not require a modern identification. It matters as the place where the fleeing kings are discovered and, later, where Joshua takes a city. The cave offers temporary concealment, yet it cannot reverse the defeat or protect the coalition’s political leadership.\n\nCaves could shelter travelers or fugitives in the hill country, but shelter depends on remaining undiscovered. The rulers are separated from their armies, and the account mentions no attempt to rally the fleeing troops. Their refuge is therefore a sign of the coalition’s fragmentation as much as a detail of personal flight. Joshua’s men will find the hiding place before the kings can restore command.\n\nThese kings had sought to make an example of Gibeon for seeking peace with Israel. Their flight reverses the intended display of power. The narrative does not ask the reader to gloat over frightened men. It shows that rulers who gathered substantial forces against a vulnerable city could not secure themselves when the LORD fought for that city’s ally.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְעָרָה (me‘arah) — cave",
+          "explanation": "The cave functions first as refuge for the fleeing rulers and later as the place where their bodies are placed. Its exact site is left unspecified in the narrative.",
+          "scriptureReferences": [
+            "Joshua 10:27",
+            "1 Samuel 24:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:17",
+      "bibleText": "And it was told Joshua, saying, The five kings are found hid in a cave at Makkedah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:16",
+        "Joshua 10:18-19",
+        "Joshua 10:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Someone brings Joshua news that the five kings have been found. The brief report interrupts the continuing pursuit and raises a tactical question: should the army stop to deal with the rulers, or keep after the troops that are still exposed? Joshua’s next orders show that he understands the difference between securing the kings and ending the battle.\n\nThe kings are identified collectively, reminding the reader of the five-city alliance named at the beginning. Their hiding place has not made them invisible to Israel. Yet discovery does not immediately become execution. The army first takes measures to hold them while concentrating on the forces that might regain their fortified towns.\n\nThe terse wording gives this moment its force. Earlier, Adoni-zedek sent messages to assemble kings; now a message tells Joshua where those same kings are trapped. Control of the campaign has passed from the coalition that initiated it to the commander who answered Gibeon’s plea under the LORD’s promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִמְצְאוּ (nimtse’u) — are found",
+          "explanation": "This passive form of the verb “to find” announces the result of a discovery. The report that the kings are “found” marks the end of their attempted concealment. The discovery permits Joshua to secure them without abandoning the pursuit.",
+          "scriptureReferences": [
+            "Genesis 44:12",
+            "1 Samuel 9:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:18",
+      "bibleText": "And Joshua said, Roll great stones upon the mouth of the cave, and set men by it for to keep them:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:11",
+        "Joshua 10:17",
+        "Joshua 10:19",
+        "Joshua 10:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua orders heavy stones rolled over the cave’s entrance and assigns guards to it. The kings are alive but contained. The measure is simple and effective: they cannot escape, and Israel need not divert the whole army to manage them while the opposing soldiers are still fleeing.\n\nStones appear at several points in this chapter with different functions. Hailstones fall by the LORD’s action during the battle; these stones are moved by Israelite hands to seal the cave; stones will again close it after the kings are buried. The repeated material does not make the actions identical. It helps trace the movement from divine intervention to human completion of the campaign.\n\nJoshua’s instruction also displays restraint in timing. He does not treat the captured kings as the only goal. The urgent task is to prevent the scattered coalition from regrouping inside its cities. His next command sends the army forward while a small guard holds what has already been gained.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶבֶן (’even) — stone",
+          "explanation": "Large stones block the cave’s mouth here. Their purpose is confinement; verse 27 later uses stones again at the same cave after the kings have been killed.",
+          "scriptureReferences": [
+            "Joshua 10:11",
+            "Joshua 10:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:19",
+      "bibleText": "And stay ye not, but pursue after your enemies, and smite the hindmost of them; suffer them not to enter into their cities: for the LORD your God hath delivered them into your hand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:8",
+        "Joshua 10:18",
+        "Joshua 10:20",
+        "Deuteronomy 25:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Stay ye not” sends Israel onward. The five rulers are secured, but their troops remain dangerous if allowed to reach fortified towns. Joshua orders pursuit of the rear of the fleeing army, a tactical move that uses the advantage created by the rout. The phrase translated “smite the hindmost” points to those trailing the retreat, where the enemy is most vulnerable.\n\nJoshua grounds the order in the LORD’s gift: God has delivered the coalition into Israel’s hand. Confidence here is tied to action rather than complacency. The same divine promise that comforted Joshua before the battle now strengthens the soldiers for its unfinished work. The battle will not be concluded by leaving scattered forces free to regroup behind city walls.\n\nThe order distinguishes between leaders already held and soldiers who can still escape. Joshua need not choose between accountability for the kings and pursuit of the army; the guards at the cave make both possible. This attention to sequence gives the episode a coherent military shape. It also shows Joshua applying the advantage God has given rather than treating the promise as an excuse for careless delay. The command to block retreat into cities anticipates the next phase, when Israel must address fortifications directly. The open-field opportunity cannot be recovered once scattered troops pass behind walls.\n\nThe setting remains a singular conquest under Israel’s commission. Joshua’s command is a military instruction within that history, not a general lesson that religious people should pursue opponents. Its enduring lesson concerns faithful completion of a duty God has actually given, with neither premature celebration nor forgetfulness of the God who supplies victory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זָנַב (zanav) — to strike the rear",
+          "explanation": "The rare verb points to attacking the hindmost of a retreating force. Joshua’s order aims to keep the coalition from recovering safety and organization inside its cities.",
+          "scriptureReferences": [
+            "Deuteronomy 25:18",
+            "Joshua 10:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:20",
+      "bibleText": "And it came to pass, when Joshua and the children of Israel had made an end of slaying them with a very great slaughter, till they were consumed, that the rest which remained of them entered into fenced cities.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Joshua 10:19",
+        "Joshua 13:1",
+        "Joshua 9:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The pursuit inflicts a severe defeat on the coalition, yet some survivors enter fortified cities. The sentence holds both realities together. Israel breaks the attacking armies decisively; it does not eliminate every person who fled. The later city campaigns are therefore necessary, and the narrative itself prevents an overly simple reading of complete victory as instant occupation of every place.\n\nThe fortified towns represent a different stage of resistance. Soldiers who could not stand in the open field may still find protection behind walls. Joshua has followed the LORD’s promise without pretending that one battle ends every future conflict. Chapter 11 will describe a northern campaign, and the allotment chapters will still name lands to be possessed.\n\nThe words about a “very great slaughter” are sobering. They belong to God’s judgment during Israel’s unique entry into Canaan, after a long delay foretold to Abraham. Gibeon’s survival in this same chapter shows that peace was possible for those who sought it. Scripture’s account should be read truthfully, without delight in death or turning ancient judgment into a license for present violence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבְצָר (mivtsar) — fortification",
+          "explanation": "The remaining soldiers escape into fortified cities. The word marks the difference between a routed field army and towns that could still resist behind defenses.",
+          "scriptureReferences": [
+            "Joshua 19:35",
+            "Numbers 32:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:21",
+      "bibleText": "And all the people returned to the camp to Joshua at Makkedah in peace: none moved his tongue against any of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 11:7",
+        "Joshua 10:6",
+        "Joshua 10:14",
+        "Joshua 10:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s people return to Joshua at Makkedah “in peace.” Their gathering shows the pursuit has ended and the field force is reunited under its commander. The expression that no one moved a tongue against them pictures an enemy so subdued that even a threatening word is absent. The account does not supply a casualty list for Israel; its emphasis is their secure return after a dangerous expedition.\n\nThe idiom recalls the exodus night when the LORD said that not even a dog would move its tongue against Israel. Here too the absence of hostile noise points beyond human strength to divine protection. The LORD who brought Israel through the sea has fought for the next generation west of the Jordan.\n\nThe Gibeonites had asked Joshua to come quickly and save them. The returning army has answered that plea. Their treaty, despite its compromised origin, has not been discarded when honoring it became hazardous. In this quiet moment after the battle, covenant faithfulness appears in the simple fact that those sent to protect Gibeon have come back together.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלוֹם (shalom) — peace",
+          "explanation": "Here the word describes the army’s safe return after pursuit. It differs from Gibeon’s peace agreement, though both senses belong to the chapter’s movement from threat to security.",
+          "scriptureReferences": [
+            "Joshua 10:1",
+            "Genesis 28:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:22",
+      "bibleText": "Then said Joshua, Open the mouth of the cave, and bring out those five kings unto me out of the cave.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:4",
+        "Joshua 10:18-19",
+        "Joshua 10:23-25",
+        "Psalm 2:10-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Only after the pursuit does Joshua order the cave opened. His command reverses the earlier sealing of its entrance. The five kings have been held while their armies were defeated; now the leaders must face the consequences of the coalition they organized against Gibeon.\n\nThe order to bring them “unto me” centralizes the public conclusion of the battle under Joshua’s leadership. It also prepares the gathering of Israel’s captains in verse 24. The episode will teach the soldiers how to understand victory under the LORD’s promise, though its symbolic action and executions remain bound to the ancient conquest setting.\n\nThe narrative offers no speeches from the kings in the cave. Their silence contrasts with Adoni-zedek’s earlier confident summons to the other rulers. They once sent forces against a city they judged vulnerable; now their own fate is decided after the LORD has delivered that city through Israel’s obedience to its oath.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פֶּה (peh) — mouth or opening",
+          "explanation": "The “mouth” of the cave is its entrance. The same ordinary image appears when the stones are placed there, then removed so the kings can be brought out.",
+          "scriptureReferences": [
+            "Joshua 10:18",
+            "Joshua 10:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:23",
+      "bibleText": "And they did so, and brought forth those five kings unto him out of the cave, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish, and the king of Eglon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:16",
+        "Joshua 10:28-39",
+        "Judges 1:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The five names of the cities are repeated as the kings emerge: Jerusalem, Hebron, Jarmuth, Lachish, and Eglon. At the beginning those names represented a formidable alliance. Here they identify rulers in custody, a deliberate reversal in the story’s shape. The repetition keeps the reader from treating the captured men as an anonymous group.\n\nTheir capture does not mean every city has fallen. Jerusalem and Jarmuth do not appear among the towns taken in the following list, while Hebron, Lachish, and Eglon do. The distinction between defeat of kings in the field and occupation of their cities matters for reading the campaign accurately.\n\nThis verse also recalls the cause of the war. These rulers united to punish Gibeon for peace with Israel, and their combined force could not withstand the LORD’s help. The chapter’s focus on each city’s ruler shows political opposition breaking at its head while the broader task of holding the land remains ahead.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָמֵשׁ (chamesh) — five",
+          "explanation": "The number recalls the full coalition named in verse 5. Repeating it at the cave confirms that none of the five leaders has escaped the defeat of their armies.",
+          "scriptureReferences": [
+            "Joshua 10:5",
+            "Joshua 10:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:24",
+      "bibleText": "And it came to pass, when they brought out those kings unto Joshua, that Joshua called for all the men of Israel, and said unto the captains of the men of war which went with him, Come near, put your feet upon the necks of these kings. And they came near, and put their feet upon the necks of them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 49:8",
+        "Joshua 10:25",
+        "Psalm 110:1",
+        "1 Corinthians 15:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua summons Israel’s captains and tells them to place their feet on the captured kings’ necks. In the ancient world this visible gesture signified the complete subjection of defeated rulers. The captains who faced a five-city alliance now see that its leaders cannot resist them. Joshua makes the lesson public rather than keeping the captives out of sight.\n\nThe gesture is interpreted by the speech that follows: the LORD will do to Israel’s enemies as he has done to these kings. The power belongs to God, even though Israel’s officers perform the sign. The scene is severe, and its force should not be softened into an everyday image of personal success. It belongs to a conquest campaign carried out under a specific divine command.\n\nScripture later uses the image of enemies beneath the feet to speak of God’s final victory. Christ’s reign brings that hope into fuller view, but this scene does not make every Canaanite ruler a personal type of spiritual temptation. It shows the coalition’s defeat and strengthens the captains for the remaining work in the land.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צַוָּאר (tsavvar) — neck",
+          "explanation": "The neck is the point of the public victory gesture. Its meaning in this context is explained by Joshua’s encouragement that follows, rather than by any ritual significance assigned to it.",
+          "scriptureReferences": [
+            "Jeremiah 27:12",
+            "Joshua 10:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:25",
+      "bibleText": "And Joshua said unto them, Fear not, nor be dismayed, be strong and of good courage: for thus shall the LORD do to all your enemies against whom ye fight.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:6-9",
+        "Joshua 10:8",
+        "Deuteronomy 31:6",
+        "1 Chronicles 28:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua repeats the LORD’s earlier words of courage to the captains: do not fear, do not be dismayed, be strong. At the start of the chapter these kings appeared formidable enough to threaten Gibeon and draw Israel into battle. Now they stand defeated before the officers. Joshua invites the soldiers to remember what God has done when they face the conflicts still ahead.\n\n“Thus shall the LORD do” keeps the sign of verse 24 from becoming praise of Israelite strength. The captains did not halt the sun, send hail, or promise the outcome before the fight. Their courage rests on the LORD who acted for them. The same message that sustained Joshua when he assumed leadership has become a word he passes on to others.\n\nJoshua’s phrase “against whom ye fight” keeps the promise within the campaign God has assigned Israel. The officers have seen a coalition defeated after attacking a treaty partner. They will soon face towns that remain fortified even after their kings are gone. Courage must therefore last beyond the excitement of one dramatic victory and be guided by the LORD’s word as the campaign continues. The captains’ feet on the kings’ necks make the promise visible, but Joshua’s words direct memory away from the gesture itself. What should remain with them is the LORD’s faithfulness.\n\nThe promise is addressed to Israel in its covenant campaign, not to every army claiming divine support. For believers, the enduring call is to be courageous in obedience to God’s actual word and to resist fear without claiming authority for violence that he has not given.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָזַק (chazaq) — to be strong",
+          "explanation": "Joshua uses this familiar command to steady the captains after the public sign. Strength here is courage grounded in the LORD’s promise and demonstrated aid.",
+          "scriptureReferences": [
+            "Joshua 1:6",
+            "Deuteronomy 31:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:26",
+      "bibleText": "And afterward Joshua smote them, and slew them, and hanged them on five trees: and they were hanging upon the trees until the evening.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 21:22-23",
+        "Joshua 8:29",
+        "Galatians 3:13",
+        "1 Peter 2:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the captains’ lesson, Joshua kills the five kings and hangs their bodies on five trees until evening. The wording places death before suspension. This is a public display of judgment on rulers who led the attack against Gibeon, not a battle tactic needed to save the city after the armies have fled.\n\nThe time limit matters. Israel’s law forbade leaving a body hung on a tree overnight, so the corpses will be taken down at sunset in the next verse. The narrative gives a severe scene and a boundary upon it. Its ancient legal setting should be kept distinct from later church life or civil practice.\n\nPublic exposure of bodies was a known sign of a ruler’s disgrace in the ancient world. Joshua’s account gives the duration and the subsequent removal, preventing the spectacle from becoming endless. The five trees correspond to the five rulers whose cities were named again in verse 23, so the display announces the collapse of the entire alliance. It does not describe a practice for later communities of faith to imitate. The law’s limit on the display shows that even a judged body was not to be left indefinitely before the community.\n\nThe image of a body on a tree later appears in the New Testament’s account of Christ bearing the curse for sinners. That connection rests on the language of Deuteronomy and the work of Jesus, not on an identification of these five kings with him. Here guilty rulers are exposed after defeat; in the gospel the innocent Christ willingly bears the curse to redeem those who trust him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תָּלָה (talah) — to hang",
+          "explanation": "Joshua suspends the bodies after the kings are killed. The action makes judgment public, while the law limits the display to the same day.",
+          "scriptureReferences": [
+            "Deuteronomy 21:22-23",
+            "Joshua 8:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:27",
+      "bibleText": "And it came to pass at the time of the going down of the sun, that Joshua commanded, and they took them down off the trees, and cast them into the cave wherein they had been hid, and laid great stones in the cave's mouth, which remain until this very day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 21:23",
+        "Joshua 10:16-18",
+        "Joshua 10:26",
+        "Psalm 32:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At sunset Joshua has the bodies removed from the trees. They are placed in the same cave where the kings hid, and large stones close its mouth. Their attempted refuge becomes their burial place. The account closes the cave episode with a physical marker that remained visible when the narrative was composed.\n\nTaking the bodies down honors the command that a suspended corpse not remain overnight. Even amid the harshness of this judgment, Israel is to observe a limit set by the LORD’s law. The stones record the end of these rulers’ resistance; the text gives no reason to turn them into an object of devotion.\n\nThe story has moved from a cave sought by choice to a cave closed by command. Earlier the kings hoped that stone and darkness could preserve their lives while their armies broke apart. At the end, the same place testifies that their political power has ended. The visible stones serve memory, like other stone markers in Joshua, though here what is remembered is judgment rather than deliverance. The chapter moves onward to the cities from which some of the rulers came. Their cave marks the end of the coalition’s leadership while the following battles show that military control of the wider region still has to be established.\n\nThe setting invites sober reflection on the difference between a hiding place and true refuge. Gibeon sought peace and was protected despite its earlier deception. The kings sought concealment while persisting in hostility and were found. The narrative’s contrast concerns allegiance and judgment in this historical campaign, while the wider Scriptures call all people to seek mercy from God while it is offered.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַד־עֶצֶם הַיּוֹם הַזֶּה (‘ad ‘etsem hayyom hazzeh) — until this very day",
+          "explanation": "The word ‘etsem makes the familiar phrase “unto this day” emphatic, as the KJV’s “this very day” shows. The stones were still a remembered feature when the account was written. The phrase does not determine the date of composition by itself.",
+          "scriptureReferences": [
+            "Joshua 4:9",
+            "Joshua 8:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:28",
+      "bibleText": "And that day Joshua took Makkedah, and smote it with the edge of the sword, and the king thereof he utterly destroyed, them, and all the souls that were therein; he let none remain: and he did to the king of Makkedah as he did unto the king of Jericho.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Joshua 6:21",
+        "Joshua 10:16",
+        "Joshua 10:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Makkedah, the place of the kings’ cave, now becomes the first city taken in the southern campaign. Joshua defeats its ruler and inhabitants, and the report explicitly compares its king’s fate with Jericho’s. The cave episode has dealt with the five coalition leaders; this verse turns to a separate local king and his city.\n\nThe statement that Joshua left none remaining is part of the account’s grave judgment language. It should be read as a report of this assault, while later passages make clear that military victory in the land did not end every need for settlement and control. The text names no individual Makkedah resident who sought peace as Rahab and the Gibeonites had done.\n\nJericho is an especially pointed comparison because it was the first fortified city Israel faced after crossing the Jordan. Rahab’s household survived there through faith and protection under oath. The reference to Jericho therefore recalls both the reality of judgment and the possibility of mercy, even if this sentence focuses on destruction. The reader should carry the earlier account into the compressed city reports that follow.\n\nThe command behind this conquest belongs to the LORD’s judgment on Canaan after long patience, foretold in the days of Abraham. Its setting was Israel’s unique theocratic entry into the promised land. It offers no permission for believers or nations to destroy cities today. The proper response is sobriety before judgment, gratitude that mercy was open to those who turned, and attention to the LORD’s faithfulness to his promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֶחֱרִם (hecherim) — utterly destroyed",
+          "explanation": "The verb describes placing the city under the conquest ban. In this passage it signals a specific judgment commanded for Israel’s entry into Canaan. It sets no ordinary rule for war.",
+          "scriptureReferences": [
+            "Deuteronomy 7:2",
+            "Joshua 6:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:29",
+      "bibleText": "Then Joshua passed from Makkedah, and all Israel with him, unto Libnah, and fought against Libnah:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:20",
+        "Joshua 10:28",
+        "Joshua 10:30",
+        "Joshua 15:42",
+        "Joshua 21:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua moves from Makkedah to Libnah with all Israel and fights against it. The verse is a transition in the campaign, giving no outcome until the next sentence. Libnah lies in the southern region being brought under Israel’s control, but its precise identification is not needed to follow the narrative’s movement.\n\n“All Israel with him” continues the pattern established in the rescue of Gibeon. The army acts as one covenant people under Joshua rather than as a private raiding party. Each named movement makes the campaign a sequence of engagements, not a single unbroken clash. The text has already shown fugitives escaping to fortified cities, so continued fighting is expected.\n\nLater Libnah has a place in the tribal allotment and among the towns assigned to priests. Those later notices show that the city name continues in Israel’s history, but they do not supply details of this battle. Joshua 10 simply places it after Makkedah and before Lachish. Keeping that modest scope respects both the silence of the verse and the larger story of the land’s use. The small transition allows the following verse to carry the decisive theological claim. The LORD gives Libnah, but only after the account has shown Joshua and Israel moving against it. Divine gift and the real course of a campaign belong together. This repeated structure will guide the reader through the next cities without inventing a new command or vision at each stop.\n\nThe brevity also shapes how this section should be read. Joshua’s author does not invent speeches or special signs for every town. Attention moves quickly from place to place while the repeated reports build a larger picture: the southern coalition has failed, and Israel now confronts the cities within its region. The LORD’s role, stated plainly in verse 30, remains the explanation of progress.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִבְנָה (Livnah) — Libnah",
+          "explanation": "The town is named as the next objective after Makkedah and later appears among Judah’s towns. The narrative gives no explanation of its name or a precise location.",
+          "scriptureReferences": [
+            "Joshua 10:30",
+            "Joshua 15:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:30",
+      "bibleText": "And the LORD delivered it also, and the king thereof, into the hand of Israel; and he smote it with the edge of the sword, and all the souls that were therein; he let none remain in it; but did unto the king thereof as he did unto the king of Jericho.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 6:25",
+        "Joshua 10:8",
+        "Joshua 10:29",
+        "Joshua 10:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD gives Libnah and its king into Israel’s hand. The formula interrupts the movement between towns to identify the source of victory. Joshua and the army strike the city, yet their success is a gift before it is a human achievement. This is the first city after Makkedah in the continuing southern campaign.\n\nThe report says that all its inhabitants were killed and no one remained there. The comparison with Jericho points back to the earlier conquest under the LORD’s command. The language is severe and should not be made pleasant. Neither does it authorize later violence: the judgment belongs to the particular history in which God gave Canaan to Israel after generations of delay.\n\nThe king of Libnah is named only by office, unlike the five coalition rulers whose personal names are supplied. The narrative’s interest has changed from the character of a diplomatic alliance to the pattern of God’s gift and Israel’s obedience across cities. That difference in detail is worth observing: the account need not give each city the same amount of background to make its theological claim. Jericho’s king provides the comparison rather than the five captured kings because this is a report about a city and its local ruler. The contrast between the two parts of the chapter is subtle but important. First Joshua deals with the alliance that threatened Gibeon; then he deals with cities in the south. The formula reaches back to Israel’s first conquest west of Jordan.\n\nRahab’s survival at Jericho and Gibeon’s peace keep the reader from supposing that ancestry alone decided every person’s fate. Mercy had been shown to people from within the land who sought protection. Libnah’s account records no such appeal. It concentrates on the city’s fall and the LORD’s faithfulness to the promise he made to Joshua.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָתַן (natan) — to give",
+          "explanation": "The statement that the LORD gave Libnah credits him with the outcome even though Joshua and Israel conduct the assault. This same pattern appears at Lachish.",
+          "scriptureReferences": [
+            "Joshua 10:8",
+            "Joshua 10:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:31",
+      "bibleText": "And Joshua passed from Libnah, and all Israel with him, unto Lachish, and encamped against it, and fought against it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:23",
+        "Joshua 10:32",
+        "2 Kings 18:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Lachish is the next objective after Libnah. Joshua and all Israel encamp against it and fight, language that gives the assault more shape than the brief movement notice at Libnah. Lachish was a significant fortified city in the southern lowlands, and later biblical history will again show armies contending for it.\n\nThe camp before Lachish indicates a pause in the march for a direct engagement with the town. The verse does not say that it fell immediately. The next verse specifies a second day, a detail that distinguishes this battle from Eglon’s same-day capture. Such small differences keep the city reports from being read as one identical event repeated under changing names.\n\nLachish’s later prominence under the kings of Judah should not be imported into Joshua’s immediate action, but it helps explain why a strong city in this region mattered. Control of such a place affected routes through the southern lowlands. Joshua’s camp before its walls brings Israel into a more sustained confrontation than the pursuit of a fleeing army, and the following time notice confirms resistance.\n\nLachish had sent its king to the original coalition against Gibeon. His capture did not itself deliver the city. Joshua must now address the place from which that ruler came. This separation of king and city shows how the defeat of an alliance in open battle could open a campaign without completing possession of the territory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָנָה (chanah) — to encamp",
+          "explanation": "Israel settles before Lachish for the engagement. The verb helps mark this as a siege or sustained assault rather than a passing skirmish on the road.",
+          "scriptureReferences": [
+            "Joshua 10:34",
+            "2 Samuel 12:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:32",
+      "bibleText": "And the LORD delivered Lachish into the hand of Israel, which took it on the second day, and smote it with the edge of the sword, and all the souls that were therein, according to all that he had done to Libnah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Joshua 10:30-31",
+        "Joshua 10:35",
+        "2 Kings 18:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Lachish falls on the second day. That time notice is the distinctive detail of this report: the city resists beyond the first day, yet the campaign does not stall. The LORD gives it into Israel’s hand, repeating the theological explanation just given for Libnah.\n\nJoshua’s forces strike the city and its inhabitants, and the comparison with Libnah ties the two engagements together. The repeated language records the breadth of the campaign’s destruction without requiring the reader to imagine that every southern town ceased to exist forever. Later history again knows Lachish as an inhabited stronghold. Here the concern is the defeat of its resistance at this stage.\n\n“Delivered” is the governing verb for both Libnah and Lachish. It does not identify a hidden weakness in their walls or give Israel a technical advantage. The narrator assigns the outcome to the LORD while recording real fighting over two days. This combination keeps divine sovereignty and human action together without reducing one to the other, a pattern seen from the first promise to Joshua. The day count also prevents the later summary that Joshua took these kings “at one time” from being pressed into a claim about one uninterrupted day. The writer can speak of a unified campaign while retaining distinct durations for its engagements. Reading the time notices together honors the texture of the account and avoids false precision about the length of the whole southern operation.\n\nThe text does not invite admiration for killing. It presents a hard act of judgment within God’s ancient commission to Israel. The gift of the city and the cost to its people must both be acknowledged. The larger biblical story calls attention as well to the LORD’s patience before this judgment and to the mercy shown those who sought peace with him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֵׁנִי (sheni) — second",
+          "explanation": "The time marker distinguishes Lachish from towns taken on a single day. The narrative reports this city’s fall on the second day of the engagement.",
+          "scriptureReferences": [
+            "Joshua 10:31",
+            "Joshua 10:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:33",
+      "bibleText": "Then Horam king of Gezer came up to help Lachish; and Joshua smote him and his people, until he had left him none remaining.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:31-32",
+        "Joshua 16:10",
+        "Judges 1:29",
+        "Joshua 12:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Horam, king of Gezer, comes to help Lachish and is defeated with his force. This is a fresh intervention by a ruler who was not among the five kings named at the chapter’s beginning. Gezer lies outside the immediate chain of towns through which Joshua is moving, so its king enters the story by bringing an army to Lachish.\n\nThe verse says Joshua struck Horam and his people; it does not say that Joshua took Gezer. That distinction matters. Later passages still describe Gezer’s inhabitants in the land, confirming that the defeat of a relief force and possession of its home city are different events. The text’s brevity should not be filled with an imagined siege of Gezer.\n\nGezer’s later history makes the limited wording particularly important. Israel will again have to reckon with inhabitants there, and the city is not included in the movement from Lachish to Eglon. Horam appears as a king who came out to fight, not as a ruler captured in his own city. Chapter 12 can therefore list the king of Gezer among the defeated rulers (12:12) even though this report records no capture of his city. The distinction becomes especially useful when comparing this chapter with later allotment notices. Land could be granted to a tribe while inhabitants still resisted its control, and a field army could be defeated while its city endured.\n\nHoram’s decision mirrors the coalition’s attempt to preserve the southern order by armed resistance. His arrival expands the conflict just when Lachish is being taken. The LORD’s promise to Joshua holds through this added threat, yet the account remains precise about what was achieved: the helping army was defeated at Lachish.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָזַר (‘azar) — to help",
+          "explanation": "Horam comes as a helper to Lachish, the opposite of Joshua’s help for Gibeon. The verse reports his defeat without adding a conquest of Gezer itself.",
+          "scriptureReferences": [
+            "Joshua 10:6",
+            "Joshua 10:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:34",
+      "bibleText": "And from Lachish Joshua passed unto Eglon, and all Israel with him; and they encamped against it, and fought against it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:3-5",
+        "Joshua 10:23",
+        "Joshua 10:31",
+        "Joshua 10:35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The army continues from Lachish to Eglon, another city whose king had joined the attack on Gibeon. Joshua and all Israel encamp before it and fight. The repeated movement formula joins Eglon to the wider campaign, while the change of place shows that the defeat of the coalition’s field army has led to action against its southern centers.\n\nEglon’s exact ancient site is uncertain. The text gives what matters for its argument: it was one of the five royal cities, and its forces had joined the attempt to punish Gibeon. Joshua now confronts it in turn. The report of its capture follows in the next verse, so this sentence should be heard as the beginning of a distinct encounter.\n\nThe movement from city to city also keeps the original Gibeonite crisis in view. Eglon’s king was one of the four rulers summoned from Jerusalem, so the city’s inclusion is connected to the coalition already defeated. Still, the text does not say that every city in the region had joined the same pact. Its named sequence should be followed without turning the campaign into an invented map of alliances.\n\nIsrael’s collective participation remains explicit. The same people who defended an outsider community bound to them by oath now proceed under the LORD’s command in the land promised to the fathers. The difference between rescue and judgment is stark, yet both are located within this covenant history.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֶגְלוֹן (‘Eglon) — Eglon",
+          "explanation": "Eglon names one of the coalition cities and now the next objective in Joshua’s march. The chapter does not provide enough detail to fix its site with certainty.",
+          "scriptureReferences": [
+            "Joshua 10:3",
+            "Joshua 10:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:35",
+      "bibleText": "And they took it on that day, and smote it with the edge of the sword, and all the souls that were therein he utterly destroyed that day, according to all that he had done to Lachish.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:3",
+        "Genesis 15:16",
+        "Joshua 6:25",
+        "Joshua 10:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eglon is taken that day, unlike Lachish, which fell on the second day. The time marker gives this city report its own pace. Joshua’s army strikes the city and its inhabitants, and the narrator compares the result with Lachish. The sequence shows resistance falling in several local centers after the five kings’ failed campaign against Gibeon.\n\nThe repeated destruction formula is disturbing, as it should be. Joshua presents these deaths as part of God’s judgment in Israel’s unique conquest, after the long delay announced to Abraham. The account records the fate of a city that joined armed opposition; it gives no individual histories for its inhabitants. We should neither fill that silence with invented details nor use it to erase the weight of the text.\n\nThe comparison with Lachish gives readers a reference point for the kind of defeat reported, while the time notice prevents the two reports from collapsing into one. Eglon falls on the day Israel engages it. The writer could have supplied no timing at all; by retaining it, he lets the speed of this particular victory register within a longer campaign that also includes more resistant towns.\n\nGibeon’s continued life and Rahab’s earlier rescue show that mercy could reach people from Canaan. In the fuller story of Scripture, God’s purpose to bless the nations advances through the promised seed of Abraham, Jesus Christ. This campaign belongs to an earlier, limited commission and cannot be taken as a model for the church’s mission.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יוֹם (yom) — day",
+          "explanation": "The same-day notice marks the rapid fall of Eglon and contrasts with the second-day capture of Lachish. It is a narrative detail, not a claim that the entire southern campaign took one day.",
+          "scriptureReferences": [
+            "Joshua 10:32",
+            "Joshua 10:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:36",
+      "bibleText": "And Joshua went up from Eglon, and all Israel with him, unto Hebron; and they fought against it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 13:18",
+        "Genesis 23:17-20",
+        "Joshua 10:3",
+        "Joshua 10:23",
+        "Numbers 13:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From Eglon Joshua “went up” to Hebron, fitting the move into the southern hill country. Hebron’s king had answered Adoni-zedek’s summons and had been captured with the other rulers. Now the army fights the city itself. The verse keeps those stages separate: defeating a king in the field did not automatically settle his city’s future.\n\nHebron carries deep memories from Genesis. Abraham lived near it and purchased a burial place there, a small possession in the very land God promised his descendants. Israel’s movement toward Hebron therefore stands against a long horizon of promise. Yet the present sentence is restrained: it names the ascent and the fighting, leaving the outcome to the next verse.\n\nThe visit to Hebron in Numbers 13 had exposed Israel to fear of powerful inhabitants. Joshua was one of the two scouts who urged confidence in the LORD despite that report. His present ascent into the same broad region speaks to the long road between a promise first refused and a promise now received through faith. Hebron’s place in that earlier failure gives this engagement added weight.\n\nThe account should not be turned into a simple story of reclaiming ancestral property by human strength. The promise came from God, and the campaign’s decisive help has been credited to him. Hebron’s significance makes the moment weighty, while the text still places it within the same hard pattern of war and judgment as the other southern towns.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָלָה (‘alah) — to go up",
+          "explanation": "The ascent from Eglon to Hebron fits the rise into the hill country. The verb gives a geographic transition as well as another step in the campaign.",
+          "scriptureReferences": [
+            "Joshua 10:7",
+            "Numbers 13:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:37",
+      "bibleText": "And they took it, and smote it with the edge of the sword, and the king thereof, and all the cities thereof, and all the souls that were therein; he left none remaining, according to all that he had done to Eglon; but destroyed it utterly, and all the souls that were therein.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 23:17-20",
+        "Genesis 15:16",
+        "Joshua 10:23-26",
+        "Joshua 14:13-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Hebron falls with its ruler and its dependent towns. The phrase “all the cities thereof” suggests a center linked to surrounding settlements, so the report extends beyond one walled place. Joshua’s army applies the same destructive judgment already described at Eglon. The repetition binds Hebron to the southern campaign while this mention of its associated towns gives its report a broader scope.\n\nThe king mentioned here appears after the earlier capture and death of Hebron’s king among the five. The narrative does not explain whether a successor had been installed or whether the title is being used in a summarized report. Its silence should be left open. Later accounts also describe Caleb’s work at Hebron, showing that this victory did not end every struggle for stable possession.\n\nHebron’s dependent towns also caution against reducing the battle to one dramatic gate or one fallen ruler. The local network associated with the city would have affected the wider district. The later allotment to Caleb, who drove out the sons of Anak there (15:13–14), shows how long the promise continued to work itself out after Joshua’s army moved through. This perspective allows the report’s decisive language and the subsequent struggle for possession to stand together.\n\nAbraham’s burial purchase had been a sign of faith in a land not yet possessed by his family. Joshua’s campaign marks a major advance toward that promise, but it comes through sobering judgment. The LORD’s faithfulness to Israel and his long patience with Canaan must be held together as the story itself presents them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָרִים (‘arim) — cities",
+          "explanation": "The word names towns associated with Hebron. Their inclusion widens the reported capture beyond the central city to its surrounding communities.",
+          "scriptureReferences": [
+            "Joshua 10:39",
+            "Joshua 13:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:38",
+      "bibleText": "And Joshua returned, and all Israel with him, to Debir; and fought against it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:37",
+        "Joshua 10:39",
+        "Joshua 15:15-17",
+        "Judges 1:11-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua turns back to Debir and fights against it. The verb “returned” or “turned back” changes the movement from the earlier advance through Eglon and Hebron. Debir lies in the southern hill country, and the verse treats it as the next objective without pausing to explain its exact location.\n\nDebir will appear again in the story of Caleb and Othniel. That later account concerns the fuller securing of the town within Judah’s inheritance. Here Joshua’s report records an earlier military success in the regional campaign. Reading both accounts together keeps victory at this moment distinct from lasting settlement.\n\nThe steady appearance of “all Israel with him” reinforces the national character of the expedition. Joshua is not portrayed as a solitary hero who wins through force of personality. The LORD has fought for Israel, and Israel’s army continues the work under its appointed leader. The following verse completes the account of Debir’s capture.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דְּבִיר (Devir) — Debir",
+          "explanation": "Debir is the last named city in this sequence. Later texts say that its earlier name was Kirjath-sepher; the present verse supplies no explanation for either name.",
+          "scriptureReferences": [
+            "Joshua 15:15",
+            "Judges 1:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:39",
+      "bibleText": "And he took it, and the king thereof, and all the cities thereof; and they smote them with the edge of the sword, and utterly destroyed all the souls that were therein; he left none remaining: as he had done to Hebron, so he did to Debir, and to the king thereof; as he had done also to Libnah, and to her king.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:37-38",
+        "Joshua 15:15-17",
+        "Matthew 28:19-20",
+        "Genesis 15:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Debir is captured with its ruler and its dependent towns. The report compares its treatment with Hebron and Libnah, closing the city sequence by recalling earlier victories. Its repeated language of sword and destruction leaves no room to treat the southern campaign as a bloodless transfer of control.\n\nThe mention of dependent towns parallels Hebron’s report and indicates a local center with surrounding settlements. Later Scripture recounts Othniel’s taking of Debir in connection with Caleb’s inheritance. That later action shows the difference between Joshua’s campaign victory and the continued work of securing a tribal allotment. The chapter does not explain the intervening circumstances, and none need be invented.\n\nThe comparison with two earlier cities draws the reader backward through the campaign before the summary begins. Hebron supplies the closest example of a center with attached settlements; Libnah recalls the LORD’s gift at the start of the extended southern movement. Debir’s capture thus becomes a closing link in a chain rather than an isolated incident with its own invented drama.\n\nThe theological weight rests on the LORD’s commission and promise, summarized in the next verses. Debir’s fate belongs to that singular judgment on Canaan, not a permanent mandate for God’s people to expand by the sword. In the New Testament Christ sends disciples to proclaim repentance and make disciples among the nations, a mission carried by witness rather than conquest.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּחֲרִימוּ (vayyacharimu) — utterly destroyed",
+          "explanation": "The repeated verb marks Debir’s treatment as part of the commanded judgment described throughout the city reports. Later possession accounts address a different stage of holding the land.",
+          "scriptureReferences": [
+            "Joshua 10:40",
+            "Deuteronomy 7:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:40",
+      "bibleText": "So Joshua smote all the country of the hills, and of the south, and of the vale, and of the springs, and all their kings: he left none remaining, but utterly destroyed all that breathed, as the LORD God of Israel commanded.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Joshua 2:9-13",
+        "Joshua 9:15",
+        "Matthew 28:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative now gathers the southern campaign into a regional summary. Hills, south country, lowland, and slopes or springs describe varied terrain rather than a single narrow corridor. Joshua has struck rulers across those districts. The account is explicit that he destroyed those who came under the ban, carrying out the LORD God of Israel’s command. The deaths should be named with gravity, for the text names judgment rather than a triumph to celebrate for its own sake.\n\nThis judgment was given within a unique theocratic commission after generations of patience. God had told Abraham that the iniquity of the Amorites was not yet full; the delay allowed time before the land would be judged. Joshua itself records mercy for Rahab and for Gibeon when people within Canaan turned toward Israel’s God. Those accounts make clear that the issue was not ethnicity as such, even though the destruction reported here was real and extensive.\n\nThe command to Israel in that setting is no license or permission for violence, conquest, or ethnic hatred today. Christ’s followers are sent to witness, teach, and call people to repentance, never to carry out Joshua’s campaign anew. Reading the verse faithfully means holding God’s holiness, his patience, the opportunity for mercy, and the terrible finality of judgment together without softening any one of them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶגֶב (negev) — south country",
+          "explanation": "The word names the drier southern district among the several regions in the summary. It functions as a geographic term here, not simply the compass direction south.",
+          "scriptureReferences": [
+            "Joshua 15:21",
+            "Genesis 13:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:41",
+      "bibleText": "And Joshua smote them from Kadesh-barnea even unto Gaza, and all the country of Goshen, even unto Gibeon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:6-9",
+        "Joshua 10:6",
+        "Joshua 11:16",
+        "Joshua 15:51"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summary traces the reach of Joshua’s victories from Kadesh-barnea toward Gaza and from the southern district of Goshen toward Gibeon. These names frame a broad sweep of southern Canaan; they are boundary markers in the account, not a detailed inventory of every settlement within the area.\n\nGoshen here is a district in the land, distinct from the region in Egypt where Israel’s ancestors had lived. Its mention beside Gibeon brings the campaign back toward the city whose plea began the chapter. The geography thus serves the narrative: the rescue of one threatened treaty partner opened a much wider southern conflict.\n\nKadesh-barnea also recalls the earlier generation’s refusal to enter the land after the scouts’ report. Joshua and Caleb had urged trust in the LORD then; now Joshua leads Israel in the land that unbelief once made them fear. The contrast credits God’s patient faithfulness across generations rather than portraying Israel’s present progress as self-made.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁ בַּרְנֵעַ (Qadesh Barnea‘) — Kadesh-barnea",
+          "explanation": "The southern place name evokes Israel’s earlier refusal to enter Canaan. In this verse it also helps define the extent of Joshua’s campaign.",
+          "scriptureReferences": [
+            "Numbers 13:26",
+            "Deuteronomy 1:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:42",
+      "bibleText": "And all these kings and their land did Joshua take at one time, because the LORD God of Israel fought for Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:14",
+        "Joshua 10:32",
+        "Psalm 44:3",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua takes the named kings and their territory in one concentrated campaign because the LORD fights for Israel. The verse does not require that every town fell on a single calendar day; Lachish fell only on the second day, and the narrative has described movement between several cities. Its emphasis is the unity and speed of this southern phase under divine help.\n\nThe closing reason repeats the interpretation given after the extraordinary day at Gibeon. Hail, the prolonged daylight, the defeat of the coalition, and the subsequent city victories are all placed under the LORD’s action. Joshua’s decisions and Israel’s endurance matter, yet they are never the ultimate explanation of success.\n\nThe phrase “their land” widens the conclusion beyond the deaths of individual kings. Their ability to govern territory has been broken by the campaign. Yet the next chapters will still address the allotment and occupancy of land, and Judges will describe further struggles. Joshua’s statement measures a decisive stage of conquest; it does not claim that every future act of settling and remaining faithful has already occurred.\n\nGod’s fighting for Israel in this ancient judgment does not turn every later military victory into a sign of divine approval. The same God calls his people to trust and obey the commands given for their own time. For disciples of Christ, that means bearing witness to his saving reign and resting in his final victory rather than claiming Joshua’s commission as their own.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פַּעַם אַחַת (pa‘am ’achat) — one time",
+          "explanation": "The phrase gathers the southern victories as a single campaign or occasion. It need not compress all the distinct engagements described in verses 28–39 into one day.",
+          "scriptureReferences": [
+            "Joshua 6:3",
+            "1 Samuel 26:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 10:43",
+      "bibleText": "And Joshua returned, and all Israel with him, unto the camp to Gilgal.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 5:9-12",
+        "Joshua 10:7",
+        "Joshua 10:15",
+        "Joshua 11:1-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and all Israel return to Gilgal, the camp from which they set out when Gibeon called for help. The repeated notice completes the chapter’s outer movement. Between departure and return, the LORD has rescued Gibeon, broken the five-king alliance, and given Israel a series of southern victories.\n\nThe camp remains a base rather than proof that every captured city is now permanently settled. Later allotments and conflicts will show that possession of the promised land involves further work. The chapter is therefore a major report of victory within an unfinished story, not the end of Israel’s need for faithfulness.\n\nThe return also reorients the reader before chapter 11. The southern fighting is complete in the narrative, but word of it will provoke rulers in the north. Israel’s camp has not become a palace or a permanent throne for Joshua. It remains the place to which a covenant people comes back before the next demand on its trust and obedience.\n\nGilgal also recalls covenant renewal before Jericho: circumcision, Passover, and the end of manna. Israel went into battle as a people sustained by the LORD, and it returns as a people whose victory must be credited to him. The repeated “all Israel with him” places Joshua among the nation he leads, even at the close of a campaign in which he commanded.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שׁוּב (shuv) — to return",
+          "explanation": "The verb closes the expedition by bringing Joshua and Israel back to Gilgal. The same return was noted at verse 15 as the first battle account reached its pause.",
+          "scriptureReferences": [
+            "Joshua 10:15",
+            "Joshua 10:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:16",
+    "Exodus 23:27",
+    "Joshua 9:15-21",
+    "Deuteronomy 21:22-23",
+    "Habakkuk 3:11",
+    "Psalm 44:3"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Joshua 10:6-8",
+      "relatedText": "Joshua 9:15-21",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 10:11-14",
+      "relatedText": "Habakkuk 3:11",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 10:40-42",
+      "relatedText": "Genesis 15:16",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What obligations remain after we discover that a promise was made with poor judgment?",
+    "mainPoint": "The LORD upheld Israel as it honored its oath to Gibeon and carried out his unique judgment in Canaan; victory belonged to him.",
+    "keyVerses": [
+      "Joshua 10:6-8",
+      "Joshua 10:11-14",
+      "Joshua 10:25",
+      "Joshua 10:40-42"
+    ],
+    "importantTerms": [
+      "Gibeon",
+      "Amorites",
+      "hailstones",
+      "book of Jasher",
+      "devoted destruction",
+      "Gilgal"
+    ],
+    "discussionQuestions": [
+      "Why did the kings attack Gibeon rather than Israel’s camp?",
+      "How does Joshua’s response to Gibeon test the oath of chapter 9?",
+      "What does the narrative itself say about the extraordinary day and its purpose?",
+      "How do the city reports distinguish defeat in battle from lasting possession?",
+      "How do Rahab and Gibeon shape our reading of judgment in this chapter?"
+    ],
+    "commonMisunderstandings": [
+      "The sun and moon account reports a real divine miracle in ordinary observers’ language; it gives no physical mechanism.",
+      "The defeat of Gezer’s king does not mean that Gezer itself was captured in this campaign.",
+      "The conquest belongs to a unique divine judgment and grants no authority for violence or ethnic hostility today."
+    ],
+    "emphasis": "Keep the rescue of Gibeon, the LORD’s extraordinary aid, and the severity of the southern judgment in the same narrative frame.",
+    "closingAppeal": "Honor the promises you have made, seek the LORD’s help in costly obedience, and receive the mercy he offers in Christ."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The Creator who judged persistent resistance also protected those who sought peace, and in Christ he calls the nations to receive mercy.",
+    "keyBibleTexts": [
+      "Genesis 15:16",
+      "Joshua 10:6-8",
+      "Joshua 10:14",
+      "Ephesians 2:13-18"
+    ],
+    "flow": [
+      "Begin with the danger to Gibeon after its peace agreement with Israel.",
+      "Show Joshua honoring the oath and the LORD answering with decisive help.",
+      "Explain the long patience before Canaan’s judgment and the mercy already shown to Rahab and Gibeon.",
+      "Present Jesus Christ as the one through whom sinners from every nation may seek peace with God.",
+      "Invite a response of trusting faith that follows his word."
+    ],
+    "simpleIllustrations": [
+      "An oath becomes visible when keeping it grows costly; Joshua’s march makes Israel’s promise to Gibeon concrete.",
+      "A city that hides behind walls may feel safe for a time, yet the deeper question is whether its people seek peace with the rightful King."
+    ],
+    "appealQuestion": "Will you turn to Christ for the peace and refuge God offers while his mercy is open?",
+    "cautions": [
+      "Do not turn Joshua’s divinely limited campaign into a pattern for present violence.",
+      "Do not claim a scientific mechanism for the prolonged day that Scripture does not supply.",
+      "Do not minimize the deaths or delight in the judgment described here."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where has keeping my word become costly, and what would faithfulness require now?",
+    "When fear rises, do I act on the LORD’s promise or wait for every obstacle to disappear?",
+    "How does Gibeon’s rescue shape my willingness to protect someone outside my usual circle?",
+    "Do I receive God’s patience as a call to repentance rather than as permission to delay?",
+    "Am I seeking my security in concealment or in the mercy offered through Christ?"
+  ],
+  "sources": []
+}

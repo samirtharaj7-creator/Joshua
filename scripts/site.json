@@ -1,0 +1,75 @@
+{
+  "key": "joshua",
+  "title": "Joshua Study",
+  "domain": "joshua.mybibleexplorer.com",
+  "totalVerses": 658,
+  "totalChapters": 24,
+  "books": [
+    {
+      "slug": "joshua",
+      "name": "Joshua",
+      "verseCounts": [
+        18,
+        24,
+        17,
+        24,
+        15,
+        27,
+        26,
+        35,
+        27,
+        43,
+        23,
+        24,
+        33,
+        15,
+        63,
+        10,
+        18,
+        28,
+        51,
+        9,
+        45,
+        34,
+        16,
+        33
+      ]
+    }
+  ],
+  "backgroundSections": [
+    [
+      "authorship-and-witness",
+      "Authorship and Witness"
+    ],
+    [
+      "date-and-setting",
+      "Date and Setting"
+    ],
+    [
+      "the-conquest-and-gods-judgment",
+      "The Conquest and God’s Judgment"
+    ],
+    [
+      "the-structure-of-joshua",
+      "The Structure of Joshua"
+    ],
+    [
+      "from-jordan-to-shechem",
+      "From the Jordan to Shechem"
+    ],
+    [
+      "the-land-and-gods-rest",
+      "The Land and God’s Rest"
+    ],
+    [
+      "joshua-in-the-new-testament",
+      "Joshua in the New Testament"
+    ],
+    [
+      "the-book-at-a-glance",
+      "The Book at a Glance"
+    ]
+  ],
+  "timelineSection": "from-jordan-to-shechem",
+  "finalSection": "the-book-at-a-glance"
+}

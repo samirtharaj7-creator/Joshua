@@ -1,0 +1,1468 @@
+{
+  "chapterNumber": 9,
+  "title": "Gibeon’s Deception and Israel’s Oath",
+  "summary": "Gibeon secures peace through a false claim of distance; Israel fails to seek the LORD, then keeps its oath and assigns the Gibeonites service.",
+  "historicalContext": "Israel has crossed the Jordan, renewed its covenant signs at Gilgal, and taken Jericho and Ai. Joshua has recently read Moses’ law before the assembly at Ebal. These victories alarm the rulers of Canaan, whose separate cities now have reason to join against Israel. Gibeon, linked with three neighboring towns, chooses submission instead of battle. Moses’ instructions distinguish distant cities, which may receive terms of peace, from the peoples dwelling in the land, with whom Israel was forbidden to make a covenant that could turn it toward other gods. The Gibeonites exploit that distinction by pretending to have traveled far. The account belongs to Israel’s unique entry into the promised land, around 1405 B.C.; its concern is the LORD’s judgment, mercy, and covenant faithfulness in that setting, not a pattern for conquest in later ages.",
+  "literaryContext": "The chapter follows the reading of the law in 8:30–35 and precedes the southern campaign of chapter 10. Its opening notice of united Canaanite resistance contrasts with Gibeon’s diplomatic approach. The story moves through the staging of a journey, an exchange in which Israel suspects the danger but accepts the claim, the narrator’s brief verdict that the LORD was not consulted, and the discovery that the envoys are neighbors. The final scene turns from the people’s anger to the leaders’ obligation under an oath sworn in God’s name. Gibeon’s treaty will prompt the attack of the southern kings and Israel’s defense of the city. Rahab’s earlier preservation supplies a nearby comparison: knowledge of the LORD can move Canaanites to seek life, while this episode also exposes how deceptive means and negligent judgment impose enduring costs.",
+  "themes": [
+    "Hearing the LORD’s acts and choosing a response",
+    "Clever deception and incomplete evidence",
+    "Counsel sought from the LORD",
+    "The weight of an oath in God’s name",
+    "Mercy amid a flawed agreement",
+    "Foreign neighbors near Israel’s worship"
+  ],
+  "outline": [
+    {
+      "range": "9:1-2",
+      "title": "Kings Unite Against Israel",
+      "summary": "Canaanite rulers hear of Israel’s advance and resolve to fight together."
+    },
+    {
+      "range": "9:3-13",
+      "title": "Gibeon Stages a Distant Journey",
+      "summary": "The Gibeonites use worn equipment, selective history, and an invented travel story to seek a treaty."
+    },
+    {
+      "range": "9:14-15",
+      "title": "A Covenant Made Without Counsel",
+      "summary": "Israel inspects the provisions without asking the LORD, and its leaders swear to preserve the visitors’ lives."
+    },
+    {
+      "range": "9:16-21",
+      "title": "The Deceit Exposed, the Oath Kept",
+      "summary": "Israel discovers the nearby cities, protests the agreement, and resolves to honor the oath while imposing service."
+    },
+    {
+      "range": "9:22-27",
+      "title": "Gibeon Preserved for Service",
+      "summary": "Joshua confronts the lie, hears the Gibeonites’ fear, protects their lives, and assigns work for the congregation and altar."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Joshua 9:1",
+      "bibleText": "And it came to pass, when all the kings which were on this side Jordan, in the hills, and in the valleys, and in all the coasts of the great sea over against Lebanon, the Hittite, and the Amorite, the Canaanite, the Perizzite, the Hivite, and the Jebusite, heard thereof;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 5:1",
+        "Joshua 8:30-35",
+        "Joshua 11:1-5",
+        "Exodus 23:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "News of Israel’s advance reaches rulers across the land west of the Jordan. The hill country, western foothills, and Mediterranean coast name distinct regions rather than a single compact kingdom. The six peoples listed represent the varied inhabitants with whom Israel will contend. After Jericho’s fall and the victory at Ai, the public covenant ceremony on Ebal has also placed the LORD’s law before the whole assembly (8:30–35). The kings hear of a people claiming the land under the authority of its God.\n\nThe opening resembles 5:1, where the kings’ hearts melted after the Jordan crossing. Fear has now become a decision to resist. The narrative does not tell precisely which report reached every ruler, so the immediate stress falls on their common response to what they heard. Their kingdoms are scattered and politically distinct, yet Israel’s presence gives them a shared concern.\n\nThis broad introduction prepares the contrast with Gibeon in verse 3. The chapter is interested in what people do with knowledge of the LORD’s acts. Rahab had heard of those acts and sought mercy; these rulers prepare for conflict. Israel, meanwhile, must learn that God’s promise never dispenses with alert dependence on him. A united opposition may appear formidable, but the danger that soon overtakes Joshua’s camp comes through peaceful words and worn clothing.\n\nThe list of peoples echoes Moses’ earlier description of the land’s inhabitants. Its breadth magnifies the promise that Israel’s advance depends on the LORD rather than on the size of any one army. The narrative will soon show that the crucial test is not limited to battlefields. A nation may face visible hostility while missing the danger of a covenant made without prayer. The New Testament directs the church to bear witness to Christ among the nations, without adopting Israel’s ancient campaign as its mission. Joshua’s setting must be read on its own terms before drawing lessons for faithfulness in a different age.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵבֶר הַיַּרְדֵּן (ever hayyarden) — beyond the Jordan",
+          "explanation": "The expression locates the kings on the western side in this context. Its viewpoint can vary with the speaker or narrative setting; the surrounding geographical terms settle the meaning here.",
+          "scriptureReferences": [
+            "Joshua 5:1",
+            "Deuteronomy 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:2",
+      "bibleText": "That they gathered themselves together, to fight with Joshua and with Israel, with one accord.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 5:1",
+        "Joshua 10:3-5",
+        "Joshua 11:1-5",
+        "Psalm 2:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The rulers respond by joining forces to fight Joshua and Israel. Their agreement is striking across separate cities. A shared threat may have supplied a common purpose that ordinary rivalries would not. Their decision contrasts with the report in chapter 5 that the kings had lost courage. The LORD’s power had been made known, but hearing of it did not compel submission. Israel had witnessed that power at the Jordan and at Jericho and was called to trust him as the campaigns widened.\n\nOpposition can unite people who share little else. Such agreement does not make their cause just or give Israel permission to trust its own strength. Joshua has already learned at Ai how quickly confidence can fail when the people move without the LORD’s direction. The chapter will expose that vulnerability again, this time through a delegation seeking peace. The warriors outside the camp are visible; the need to seek God’s counsel within the camp is easier to overlook.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פֶּה אֶחָד (peh echad) — one accord",
+          "explanation": "Literally “one mouth,” the expression pictures a common decision or united purpose. It describes the rulers’ agreement to fight, without requiring that every city be under one permanent command.",
+          "scriptureReferences": [
+            "1 Kings 22:13",
+            "Joshua 10:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:3",
+      "bibleText": "And when the inhabitants of Gibeon heard what Joshua had done unto Jericho and to Ai,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 2:9-11",
+        "Joshua 6:25",
+        "Joshua 9:17",
+        "Joshua 10:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gibeon hears of Jericho and Ai as the other rulers do, yet its inhabitants choose a different path. They do not assemble an army against Joshua. The recent destruction of two cities makes the danger close and concrete, especially for a community within the land. Verse 17 will disclose that Gibeon is linked with three other towns, and 10:2 will describe it as a significant city with capable fighting men. The focus narrows sharply from “all the kings” to one local population. Joshua’s victories are the occasion for both the regional alliance and the Gibeonite plan. The narrator lets the reader know their actual location and motive before their ambassadors speak; Israel will have to judge without that privileged knowledge.\n\nRahab’s response at Jericho provides a useful comparison. She, too, had heard of the LORD’s acts and acted for the preservation of her household. Gibeon seeks life for a wider community, yet it will use false evidence to obtain a treaty. The account permits recognition of a desire to live under Israel’s power while still naming the deceit. It also presses Israel to distinguish welcoming those who turn toward God from accepting a claim solely because it is skillfully presented.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גִּבְעוֹן (Givon) — Gibeon",
+          "explanation": "The name is associated with a hill or height. Here it first names the people who begin the diplomatic approach; the account later shows that several neighboring towns share its fate.",
+          "scriptureReferences": [
+            "Joshua 9:17",
+            "Joshua 10:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:4",
+      "bibleText": "They did work wilily, and went and made as if they had been ambassadors, and took old sacks upon their asses, and wine bottles, old, and rent, and bound up;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:12-14",
+        "Proverbs 12:22",
+        "Proverbs 14:15",
+        "Matthew 10:16",
+        "1 Thessalonians 5:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gibeonites prepare a deliberate disguise. Worn sacks on their donkeys and cracked, repaired wineskins are meant to look like the damage of a long journey. Their action is more than quick improvisation: they arrange several pieces of visible evidence so that Israel will draw the wrong conclusion before asking where they actually live. The delegation presents itself as an embassy, bringing the appearance of formal negotiation into Joshua’s camp.\n\nThe Hebrew word behind “wilily” can describe practical shrewdness, but the ensuing false account gives this shrewdness a deceptive direction. Survival is their motive; fabrication is their chosen means. The narrative does not require treating their ingenuity as faithfulness. Nor does their deceit erase the seriousness with which they take the LORD’s power. Their conduct is morally mixed, as the later conversation makes clear.\n\nWineskins matter because travel and repeated use could leave leather containers worn and leaking. Here the skins are selected or made to appear so, part of a staged history of distance. The physical details draw attention to how persuasive an invented story can become when every object seems to corroborate it. Israel’s leaders will inspect provisions but neglect the one source of guidance able to disclose what appearances cannot. That failure is identified plainly in verse 14.\n\nThe story’s attention to preparation also explains why the deception succeeds without any extraordinary power. The envoys study what Israel is likely to expect and provide it in familiar form. Later Scripture urges believers to test claims and hold fast to what is good. Such testing must be honest about the limits of appearances and attentive to God’s revealed will.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָרְמָה (ormah) — wilily",
+          "explanation": "The noun can denote prudence or craft, depending on its use. In this story the staged equipment and false claim of origin show how the Gibeonites direct their cleverness toward deception.",
+          "scriptureReferences": [
+            "Proverbs 1:4",
+            "Exodus 21:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:5",
+      "bibleText": "And old shoes and clouted upon their feet, and old garments upon them; and all the bread of their provision was dry and mouldy.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:12-14",
+        "Deuteronomy 20:15-18",
+        "Proverbs 3:5-6",
+        "2 Corinthians 5:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The disguise extends from the animals’ loads to the envoys’ bodies. Patched footwear and worn garments make the alleged journey visible on the people who claim to have made it. The details invite Israel to believe a story before hearing it. A worn shoe seems an ordinary object, and a stale loaf seems harmless; together they become evidence for a false legal claim. The Gibeonites know that origin matters because Israel’s instructions distinguish distant towns from the inhabitants of Canaan.\n\nJoshua’s question in verse 8 shows that the leaders do not accept the appearance without any inquiry. Their error lies deeper than simple lack of observation. They will look closely at the very objects designed to mislead them while failing to ask the LORD. In Scripture, discernment is more than an accumulation of visible clues. The heart can attach unwarranted certainty to what the eyes and hands confirm, especially when the proposed agreement appears to resolve a difficult problem quickly.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צֵידָם (tsedam) — their provision",
+          "explanation": "The word refers here to the food the envoys carried. A related word describes their “victuals” in verse 11 and the provisions Joseph gave his brothers for their journey. The dry bread becomes a prop in the claim that the travelers have come from far away.",
+          "scriptureReferences": [
+            "Joshua 9:11",
+            "Genesis 42:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:6",
+      "bibleText": "And they went to Joshua unto the camp at Gilgal, and said unto him, and to the men of Israel, We be come from a far country: now therefore make ye a league with us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 5:10",
+        "Deuteronomy 7:2",
+        "Deuteronomy 20:10-15",
+        "Joshua 9:14-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The delegation comes to the Israelite camp at Gilgal, where Joshua and the men of Israel can hear its request. Their first claim is geographical: they have come from “a far country.” Their requested league is therefore no incidental friendship. It is the protection they need if Israel treats them according to the rules for distant towns rather than the commands concerning the peoples already dwelling in Canaan.\n\nGilgal had been the place of circumcision and Passover after the Jordan crossing (5:2–12). The people who there acknowledged the LORD’s covenant now face a decision about a covenant with strangers. The wording of the appeal is direct, but the asserted distance is false. The reader already knows what Joshua does not: these people live nearby. The contrast between the two kinds of knowledge drives the scene.\n\nA league would be a binding agreement affecting lives, territory, and Israel’s faithfulness to God’s command. Such a decision calls for more than a plausible diplomatic story. Mercy for people of the land was possible, as Rahab’s rescue had already shown. Yet a claim to come from elsewhere cannot itself establish the LORD’s will. The later verdict on Israel’s failure to seek counsel is therefore central to understanding why the treaty became a snare for the leaders.\n\nThe request for a league is also a turning point in the wider narrative. Once Gibeon comes under Israel’s protection, surrounding rulers will attack it, and Joshua will have to defend the people who secured his pledge. The decision at Gilgal thus reaches beyond this meeting. A covenant changes how a community must act when pressure comes from others. The next chapter shows the force of that bond when Gibeon is besieged and sends for Joshua. Israel must then act for those whose first approach it had mishandled.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּרִית (berit) — league",
+          "explanation": "This word denotes a binding covenant or agreement. The Gibeonites seek a formal pledge of peace, which the leaders will later confirm by oath in the LORD’s name.",
+          "scriptureReferences": [
+            "Joshua 9:15",
+            "Exodus 23:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:7",
+      "bibleText": "And the men of Israel said unto the Hivites, Peradventure ye dwell among us; and how shall we make a league with you?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:1-4",
+        "Deuteronomy 20:15-18",
+        "Exodus 23:32-33",
+        "Joshua 6:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s representatives immediately identify the crucial weakness in the visitors’ story. “Peradventure ye dwell among us” asks whether these alleged foreigners actually belong to the land Israel is entering. The narrator calls them Hivites, confirming the readers’ knowledge that the concern is well founded. Deuteronomy permits peace terms for cities far away but forbids a covenant with the peoples whose practices threaten to turn Israel from the LORD. The reason is covenant faithfulness, not contempt for foreign blood. Rahab has already found shelter among Israel through faith.\n\nThe representatives ask “how” a league could be made if the visitors live nearby. That question should have opened a fuller search for the LORD’s direction. Instead, the inquiry remains within the evidence the Gibeonites have carefully supplied. The passage urges a sober form of discernment: acknowledge a legitimate concern, examine claims honestly, and seek wisdom before a promise places others under its consequences.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַחִוִּי (hachivvi) — the Hivites",
+          "explanation": "The narrator identifies the visitors as belonging to a people of Canaan. Israel’s question about living nearby is therefore precisely the question their fabricated travel story is designed to evade.",
+          "scriptureReferences": [
+            "Joshua 9:1",
+            "Deuteronomy 7:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:8",
+      "bibleText": "And they said unto Joshua, We are thy servants. And Joshua said unto them, Who are ye? and from whence come ye?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:6-7",
+        "Joshua 9:14-16",
+        "Proverbs 18:17",
+        "1 Samuel 16:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gibeonites answer the concern about their origin by calling themselves Joshua’s servants. The phrase signals willingness to accept a subordinate position, but it does not supply the missing location. Joshua therefore presses with two direct questions: who are they, and where do they come from? The exchange shows his attention to the issue, even though his final judgment will still be made without divine counsel.\n\nTheir reply is artful. A profession of service may soften suspicion by making the visitors appear harmless and cooperative. It also anticipates the outcome: after the deception is found, they will indeed be assigned lasting service. At this moment, however, the phrase is a diplomatic offer, and the nature of that service has not been settled. Joshua’s questions require facts that the delegation is determined to conceal.\n\nIn the larger story, the interaction exposes the limits of human interrogation. A leader can ask sensible questions and still be misled by answers framed to protect a prior falsehood. The need to seek the LORD does not cancel ordinary investigation; it places investigation within dependence on the God who sees beyond appearances. Joshua’s question remains unanswered in substance until a report reaches Israel three days after the league is made. By then the oath has already been spoken.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲבָדֶיךָ (avadekha) — thy servants",
+          "explanation": "The plural form is a deferential way of addressing Joshua and offers submission in the negotiations. Its force becomes concrete only when the Gibeonites are assigned labor after the treaty.",
+          "scriptureReferences": [
+            "Joshua 9:11",
+            "Joshua 9:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:9",
+      "bibleText": "And they said unto him, From a very far country thy servants are come because of the name of the LORD thy God: for we have heard the fame of him, and all that he did in Egypt,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:21-31",
+        "Joshua 2:10-11",
+        "Joshua 9:3",
+        "Psalm 106:8",
+        "Luke 13:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The envoys repeat their claim of extreme distance and attach it to “the name of the LORD thy God.” They have heard of what he did in Egypt. This report resembles Rahab’s earlier knowledge of the exodus, showing that the LORD’s reputation has traveled beyond Israel’s camp. Their words speak truly of divine power even while concealing a falsehood about their own journey.\n\nThe selection of events is calculated. Jericho and Ai are the victories that prompted Gibeon’s decision, yet the ambassadors do not mention them. Egypt belongs to an older story that a distant people could plausibly have heard. Their religious language therefore serves both a real recognition of the LORD’s strength and the practical design of the deception. The text does not let us determine from this speech alone the depth of their worship. Their fuller answer in verse 24 centers on fear for their lives.\n\nThe name of the LORD is more than a reputation useful in diplomacy. Israel has been brought through the sea, wilderness, and Jordan by the God who keeps covenant. Those who know something of his acts may respond by fighting, seeking safety, or openly trusting him. The Gibeonites seek safety through Israel, while Israel must decide in a way worthy of the God whose name the strangers invoke. A true statement about God can still be embedded in a misleading appeal.\n\nJesus later speaks of people coming from every direction to share in God’s kingdom. The Gibeonites are not presented here as a finished picture of that promise; their speech is too guarded for such a claim. Their approach does show that news of the LORD reaches beyond Israel and that outsiders can seek life among his people. Israel’s task is to answer that approach with both mercy and truth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֵׁם יְהוָה (shem YHWH) — name of the LORD",
+          "explanation": "God’s name here refers to his known identity and reputation, disclosed in his acts for Israel. The envoys invoke that reputation as their stated reason for coming.",
+          "scriptureReferences": [
+            "Joshua 2:10",
+            "Exodus 9:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:10",
+      "bibleText": "And all that he did to the two kings of the Amorites, that were beyond Jordan, to Sihon king of Heshbon, and to Og king of Bashan, which was at Ashtaroth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:23-35",
+        "Deuteronomy 3:1-7",
+        "Joshua 2:10",
+        "Psalm 135:10-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The ambassadors add the defeats of Sihon and Og to the account of Egypt. Both kings ruled east of the Jordan and were overcome before Israel entered Canaan. Their names are specific enough to sound informed, yet old enough to support the story of a long journey. Sihon’s realm centered on Heshbon, while Og ruled in Bashan; Ashtaroth is associated with Og’s kingdom. Moses had rehearsed these victories to teach Israel that the LORD was already giving the land promised to his people. For the Gibeonites, the same history made resistance seem perilous.\n\nThe reference to victories beyond Jordan also heightens Israel’s responsibility. The people have firsthand knowledge of the LORD’s guidance in those battles. If distant strangers can speak of his power, Joshua and the leaders should be especially ready to ask him about a new covenant. The omission of Jericho and Ai is a clue to the reader and a test of the leaders’ judgment. The truth can be arranged so that its hearer reaches a false conclusion; discernment must attend to what a persuasive account leaves out.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סִיחוֹן וְעוֹג (Sichon veOg) — Sihon and Og",
+          "explanation": "These two royal names recall victories east of the Jordan. Their appearance in the speech supplies verifiable history while allowing the envoys to avoid mentioning Israel’s more recent battles in Canaan.",
+          "scriptureReferences": [
+            "Deuteronomy 31:4",
+            "Joshua 2:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:11",
+      "bibleText": "Wherefore our elders and all the inhabitants of our country spake to us, saying, Take victuals with you for the journey, and go to meet them, and say unto them, We are your servants: therefore now make ye a league with us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15-17",
+        "Numbers 30:2",
+        "Deuteronomy 20:10-11",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The envoys now place their mission in the mouths of their elders and the inhabitants of their supposed country. This enlarges the request from a few travelers to an entire community. They present the food they carry as provision chosen before departure and the claim of service as a collective instruction. There is truth beneath the fabrication: Gibeon’s community has indeed sent representatives to seek peace. What is false is the picture of a distant country and a lengthy journey. The mixture makes the ruse more effective. Joshua is hearing a plausible account of communal decision-making, while the identity of the community remains concealed.\n\nA covenant made with these speakers will affect people on both sides. The elders they claim to represent want their lives protected; the leaders who will swear in Israel’s name will bind the congregation to an oath. Scripture treats such speech as serious because promises do not end with the person who utters them. The Gibeonites exploit Israel’s law, yet the eventual discovery will not free Israel to treat the LORD’s name lightly. The costly duty created by an ill-judged oath begins with this apparently modest request. The envoys leave the country unnamed, giving Joshua no place to check and no ruler whose identity could be tested. Their appeal gains force from the supposed agreement of all their people while withholding the one detail on which Israel’s law depends.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זְקֵינֵינוּ (zeqenenu) — our elders",
+          "explanation": "The term names the community’s senior representatives. In the envoys’ account it lends public authority to their mission, though it leaves the location of that community hidden.",
+          "scriptureReferences": [
+            "Joshua 20:4",
+            "Deuteronomy 21:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:12",
+      "bibleText": "This our bread we took hot for our provision out of our houses on the day we came forth to go unto you; but now, behold, it is dry, and it is mouldy:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:5",
+        "Joshua 9:14",
+        "Proverbs 14:15",
+        "Deuteronomy 8:3",
+        "Matthew 4:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The bread becomes an exhibit. The delegates claim it was hot when they left home and ask Israel to see how dry it has become. The contrast between a warm departure and stale arrival supplies a timeline that no witness in the camp can verify. Their food really is aged or dry; the falsehood concerns when and where that change occurred. The KJV renders the bread “mouldy,” though the rare Hebrew term is not entirely certain. The point does not depend on deciding whether the loaves were mold-covered or crumbly. They looked like provisions worn by time. The envoys direct the leaders’ eyes to an ordinary physical fact and attach an invented explanation to it.\n\nThe episode recalls how easily people confuse evidence with interpretation. A dry loaf can be seen and touched; the alleged distance cannot. Israel will take the visible object as proof of the unseen story while neglecting the LORD’s counsel. The danger is especially strong when a proposed agreement seems merciful and orderly. Wisdom asks what the evidence actually establishes, and then seeks God’s direction before turning an uncertain inference into a binding promise. Moses had taught that life depends on the word from the LORD’s mouth. Jesus later drew on that teaching when tempted to treat immediate need as the whole measure of obedience. Israel’s leaders face a different temptation here: to let bread settle a question that calls for God’s counsel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִקֻּדִים (niqqudim) — mouldy",
+          "explanation": "This uncommon term describes the bread’s stale condition. Its exact appearance is uncertain; in the narrative its visible deterioration is offered as proof of a journey the envoys did not make.",
+          "scriptureReferences": [
+            "Joshua 9:5",
+            "1 Kings 14:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:13",
+      "bibleText": "And these bottles of wine, which we filled, were new; and, behold, they be rent: and these our garments and our shoes are become old by reason of the very long journey.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:4-5",
+        "Joshua 9:14",
+        "Proverbs 3:5-6",
+        "Psalm 32:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Wineskins, garments, and shoes complete the display. The envoys say the containers were new when filled and became torn during the journey, just as clothing and footwear supposedly wore out along the way. Every item carries the same proposed explanation. This verse completes the account begun with old sacks in verse 4. The reader sees a reversal: what Israel receives as evidence of travel was chosen in advance to create that impression. The envoys have moved from verbal assertion to a sequence of material witnesses. Their claim remains false even if the objects themselves are really worn.\n\nThe accumulation of detail explains the leaders’ confidence without excusing it. They have reason to question the visitors and have already done so; now they are being invited to close the inquiry on the strength of familiar, everyday signs. The next verse identifies the missing act. In matters that bind a community, wise leadership needs a humility deeper than confidence in its own skill at reading appearances. The LORD’s word had guided Israel through obstacles no human eye could assess; it should guide the making of peace as well.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּלוּ (balu) — become old",
+          "explanation": "The verb describes wearing out. The Gibeonites apply it to clothing and footwear to claim a long journey, although the narrative has already disclosed their planned use of old materials.",
+          "scriptureReferences": [
+            "Joshua 9:5",
+            "Deuteronomy 8:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:14",
+      "bibleText": "And the men took of their victuals, and asked not counsel at the mouth of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:18-21",
+        "Deuteronomy 8:3",
+        "Joshua 8:34-35",
+        "Proverbs 3:5-6",
+        "James 1:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s men take or examine some of the Gibeonites’ food. The act suggests an attempt to test the claim by the evidence available to them. The narrator immediately sets the decisive omission beside it: they “asked not counsel at the mouth of the LORD.” Human investigation had a place, but the leaders treated it as enough for a covenant decision. Joshua’s agreement in the following verse implicates him as well as the men who handled the provisions.\n\nThe phrase “mouth of the LORD” recalls the divine word by which Israel was to live. Joshua had a way to seek God’s direction through the priestly ministry appointed in Numbers 27:21. The text does not tell us what answer the LORD would have given about the Gibeonites. His mercy to Rahab shows that a Canaanite seeking life was not beyond his care. What is explicit is that Israel took the decision into its own hands without asking him.\n\nThe contrast between bread and divine counsel is sharp. Bread could demonstrate that it was dry; it could not reveal the visitors’ residence or settle the moral terms of a treaty. Israel had just heard the law read at Ebal, yet failed to seek its Author in a new circumstance. Obedient faith is not satisfied with having the right rule stored in memory. It asks for wisdom in applying that rule, especially when the visible facts seem to favor a convenient answer.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּי יְהוָה (pi YHWH) — mouth of the LORD",
+          "explanation": "The phrase points to the LORD’s own direction. It makes the failure more pointed: the men considered the travelers’ food but did not seek God’s word for their decision.",
+          "scriptureReferences": [
+            "Numbers 27:21",
+            "Deuteronomy 8:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:15",
+      "bibleText": "And Joshua made peace with them, and made a league with them, to let them live: and the princes of the congregation sware unto them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 6:25",
+        "Joshua 9:14",
+        "Joshua 9:18-20",
+        "Numbers 30:2",
+        "Matthew 5:33-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua now makes peace and enters a league that protects the visitors’ lives. The princes of the congregation add an oath, binding Israel publicly to the agreement. Three actions are brought together: the leader makes peace, a covenant is made, and the representatives swear. What began as a question about a few worn possessions has become a solemn commitment involving the LORD’s name.\n\nThe treaty’s stated purpose is “to let them live.” That phrase connects the scene with Rahab, whose household was preserved when Jericho fell. Yet Rahab made no secret of where she lived and openly confessed the LORD’s sovereignty. The Gibeonites have hidden their residence. Their survival is real, but the narrative has already judged Israel’s process by noting its failure to ask counsel. Peace is a good end; the means of reaching this particular agreement were unsound.\n\nAn oath is no provisional statement to be withdrawn when better information arrives. Once spoken in God’s name, it creates a new moral obligation. The leaders will soon discover that they have promised what they would not have promised with full knowledge. The chapter therefore distinguishes the original error from the later duty to keep faith. God’s people are called to speak carefully before binding themselves, and to honor rightful promises even when keeping them becomes costly.\n\nJesus teaches that a person’s word should be reliable without elaborate guarantees. The princes’ oath is an ancient public form of assurance, and its breach would dishonor the God they named. Their error warns against the haste that produces regrettable promises; their later restraint shows that a regrettable promise can still call for costly fidelity when keeping it does no wrong.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּשָּׁבְעוּ (vayyishaveu) — sware",
+          "explanation": "The verb describes taking an oath. The princes’ public invocation of the LORD gives the promise a seriousness that remains after the Gibeonites’ false story is exposed.",
+          "scriptureReferences": [
+            "Joshua 9:18-19",
+            "Numbers 30:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:16",
+      "bibleText": "And it came to pass at the end of three days after they had made a league with them, that they heard that they were their neighbours, and that they dwelt among them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:7",
+        "Joshua 9:14-15",
+        "Proverbs 19:2",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The truth arrives after three days: the supposed travelers are Israel’s neighbors, living within the land it is entering. The report overturns the central premise on which Joshua and the princes made peace. The narrative does not identify the informant or explain how the discovery was made. The speed of the revelation exposes the deception’s weakness. A little more time or inquiry might have shown what the worn bread could not. Yet the fault already named is more fundamental than impatience. Israel acted without asking the LORD.\n\nThe words “their neighbours” and “they dwelt among them” answer the very question Israel raised in verse 7. Their concern had been right; they failed to carry it through to a reliable conclusion. The episode is a warning about decisions that close inquiry while crucial facts remain uncertain. It also prepares a harder test than the first: will Israel now break a sworn word to escape embarrassment, or face the consequences of its own error? The next verses show that correction of a mistake begins with accepting responsibility for it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּקִרְבּוֹ (beqirbo) — among them",
+          "explanation": "The phrase places the Gibeonites within Israel’s immediate sphere, not in a distant country. It confirms that the visitors evaded the exact issue raised during the first questioning.",
+          "scriptureReferences": [
+            "Joshua 9:7",
+            "Joshua 9:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:17",
+      "bibleText": "And the children of Israel journeyed, and came unto their cities on the third day. Now their cities were Gibeon, and Chephirah, and Beeroth, and Kirjath-jearim.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 18:25-26",
+        "Joshua 15:60",
+        "1 Samuel 7:1-2",
+        "Joshua 10:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel travels to verify the report and reaches the Gibeonite cities. The four names—Gibeon, Chephirah, Beeroth, and Kirjath-jearim—show that the agreement involves a cluster of communities rather than one isolated settlement. Their proximity explains why the envoys had to manufacture the look of a long journey. The text says the cities were reached on the third day of the journey; it does not demand a precise modern route or distance. The important point is that the alleged far country proves to be within the land Israel is entering. Later allotments place three of the towns in Benjamin’s territory, while Kirjath-jearim appears in Judah’s allotment.\n\nAn official visit to the cities also prevents the matter from resting on rumor. Israel now sees the people whom its leaders have promised to spare. The next action is therefore morally weighty: they must decide how to handle a treaty obtained by deception and sworn in the LORD’s name. The four towns remain in the story as concrete neighbors with households and future lives, rather than as an abstract legal problem.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קִרְיַת יְעָרִים (Qiryat Yearim) — Kirjath-jearim",
+          "explanation": "The name means “town of forests.” Here it is one of the four towns protected by the treaty; later Scripture associates it with the ark’s stay before David moved it.",
+          "scriptureReferences": [
+            "Joshua 15:60",
+            "1 Samuel 7:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:18",
+      "bibleText": "And the children of Israel smote them not, because the princes of the congregation had sworn unto them by the LORD God of Israel. And all the congregation murmured against the princes.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:2",
+        "Psalm 15:4",
+        "Joshua 9:14-15",
+        "2 Samuel 21:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people do not strike the Gibeonites. The reason is explicit: the princes have sworn to them by the LORD God of Israel. The congregation objects to the leaders, and its murmuring is understandable in light of the deception and the commands concerning Canaan. Yet the oath has introduced a duty that the leaders cannot simply erase by admitting their poor judgment.\n\nThe verse holds several truths together. The Gibeonites lied about their origin. Israel’s leaders failed to ask God and involved the community in an unwanted pledge. The people are now restrained from killing those protected by that pledge. The narrator neither hides the leaders’ mistake nor presents an assault on Gibeon as the remedy. Later, when Saul violates this covenant, the LORD calls Israel to account for the bloodshed (2 Samuel 21:1–2).\n\nInvoking God’s name gives speech a public and sacred weight. A leader may make an error that others must bear; that is why the congregation’s complaint matters. The answer, however, cannot be another act of unfaithfulness. This episode teaches caution before promises and integrity afterward. It also shows that foreigners who seek life can come under Israel’s protection, even when the path by which this happened exposes faults on both sides.\n\nThe congregation’s murmuring deserves attention because it reveals a fracture between those who decide and those who bear the decision. The princes cannot answer by pretending the people have no reason to protest. They must explain why fidelity to the LORD’s name now rules out the action some want. Public trust is damaged by careless leadership and repaired, in part, by clear responsibility.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּלֹּנוּ (vayyillonu) — murmured",
+          "explanation": "The verb describes the congregation’s complaint against its leaders. Their protest follows the discovery of deception, while the oath explains why the leaders refuse to attack the Gibeonites.",
+          "scriptureReferences": [
+            "Numbers 14:2",
+            "Exodus 16:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:19",
+      "bibleText": "But all the princes said unto all the congregation, We have sworn unto them by the LORD God of Israel: now therefore we may not touch them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15",
+        "Psalm 15:4",
+        "Numbers 30:2",
+        "2 Samuel 21:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The princes answer the congregation with the oath itself: “We have sworn unto them by the LORD God of Israel.” They speak as those responsible for the promise, rather than blaming the visitors alone for the situation. The conclusion, “we may not touch them,” protects the Gibeonites from violence even though their story has been exposed. The leaders recognize that invoking the LORD bound their own conduct.\n\nThis restraint does not turn the original treaty into a model of wise decision-making. Verse 14 has already supplied the judgment on how it was made. The princes now face a different question: whether to add oath-breaking to their failure of counsel. Leviticus 19:12 had forbidden Israel to swear falsely by that name, because doing so profaned it. Psalm 15 commends the person who keeps a sworn word even when it proves costly.\n\nThe narrative’s emphasis on “all the princes” also makes this a public act of responsibility. They must stand before the displeased congregation and explain a choice that limits Israel’s action. Faithful leadership includes owning a mistaken commitment and bearing its consequences rather than transferring the cost to vulnerable people. The Gibeonites’ deception remains wrong; Israel’s oath remains its own to honor.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִשְׁבַּעְנוּ (nishbanu) — we have sworn",
+          "explanation": "The princes use the first person to accept responsibility for the oath. They cannot make the Gibeonites’ deception remove their own sworn invocation of the LORD.",
+          "scriptureReferences": [
+            "Joshua 9:15",
+            "Leviticus 19:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:20",
+      "bibleText": "This we will do to them; we will even let them live, lest wrath be upon us, because of the oath which we sware unto them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:15",
+        "Psalm 15:4",
+        "Ecclesiastes 5:4-5",
+        "2 Samuel 21:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The leaders state their course: the Gibeonites will live. Their stated concern is wrath arising from violation of the oath they swore. The promise was obtained through a false account, but breaking it would misuse the LORD’s name and shed the blood of people whom Israel had pledged to protect. The verse presents oath keeping as a response to God’s holiness after an earlier failure to seek his direction.\n\nThe fear of wrath is not an empty calculation. Centuries later, a famine in David’s reign is linked to Saul’s violence against the Gibeonites in breach of this agreement. That later event shows the enduring seriousness of Israel’s word. Even so, an oath could never require someone to commit a sinful act; here keeping the pledge means refraining from killing and allowing life, so the leaders can fulfill it.\n\nThe decision narrows the crisis without removing every consequence. The Gibeonites survive, while their status will be shaped by the deceit. Israel also carries the burden of a treaty it should not have made without counsel. God’s mercy appears amid human failure, but it does not make careless speech harmless. Those who speak in his name are called to weigh their promises before they make them and to honor what they have rightly bound themselves to do.\n\nA promise to preserve life is especially serious because the recipient may act on it. The Gibeonites have relied on Israel’s word, and now that their cities are known, Joshua’s army can reach them. To strike them now would make Israel’s sworn peace a trap. The leaders’ fear of wrath recognizes that the LORD sees how his name is used by those who claim to represent him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֶצֶף (qetsef) — wrath",
+          "explanation": "The leaders fear divine displeasure if they violate the oath made in the LORD’s name. Later events show that this concern about the Gibeonite covenant was serious.",
+          "scriptureReferences": [
+            "Numbers 1:53",
+            "2 Samuel 21:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:21",
+      "bibleText": "And the princes said unto them, Let them live; but let them be hewers of wood and drawers of water unto all the congregation; as the princes had promised them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:8",
+        "Joshua 9:23",
+        "Joshua 9:27",
+        "Deuteronomy 29:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The princes repeat the life-preserving decision and assign the Gibeonites a servant role: cutting wood and carrying water for the congregation. These are ordinary, demanding tasks that support the daily needs of a large people. The solution preserves the oath’s central term while marking the cost of the visitors’ deceit. Wood and water are also needed for worship, and verses 23 and 27 will connect the service with the house and altar of the LORD. The present verse emphasizes the whole congregation. The assignment should not be romanticized: it is compulsory, and verse 23 will describe it as a curse.\n\nThe outcome differs from both the destruction feared by Gibeon and the uncomplicated freedom its envoys might have desired. Israel’s leaders cannot undo the oath, and the Gibeonites cannot undo the falsehood that shaped it. The chapter refuses an easy resolution. It leaves a community alive within Israel, under a lasting obligation, where the truth about God can be heard. Their presence will matter again when Israel’s covenant loyalty is tested in later generations. The tasks also show that sparing a community and granting it equal standing are different outcomes in this account. Later readers should see the burden clearly even while recognizing the life that the oath protects. Before Israel crossed the Jordan, Moses had already named woodcutters and water carriers among those standing before the LORD with the congregation (Deuteronomy 29:10–11). The work marks low status, yet the workers are present within the covenant community’s hearing. This tension should remain visible rather than being dissolved into either simple privilege or simple exclusion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֹטְבֵי עֵצִים (chotvei etsim) — hewers of wood",
+          "explanation": "The phrase names work assigned to the Gibeonites after the treaty. Together with drawing water, it denotes practical labor for the congregation and, later in the account, the altar.",
+          "scriptureReferences": [
+            "Deuteronomy 29:11",
+            "Joshua 9:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:22",
+      "bibleText": "And Joshua called for them, and he spake unto them, saying, Wherefore have ye beguiled us, saying, We are very far from you; when ye dwell among us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:7-8",
+        "Joshua 9:16",
+        "Proverbs 12:22",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua summons the Gibeonites and names the offense directly. They said they were far away while living close at hand. His question reaches the precise fact their costume was designed to conceal. The disclosure comes after the congregation’s anger and the princes’ decision to keep the oath; Joshua’s inquiry will determine how these people are to live under the treaty, not whether the oath can be ignored.\n\nThe question also reveals a failure on Israel’s side. Joshua had asked where they came from before the agreement, but he accepted their evasive account without seeking the LORD. Naming their deceit is right, yet it cannot erase his responsibility for the decision. The narrative lets both sides face the truth. The Gibeonites have gained safety through falsehood; the leaders have promised safety without proper counsel.\n\nA faithful response to deception need not pretend that the lie was harmless. Joshua calls it by name while still honoring the protection Israel swore. That balance matters in conflicts where a wrong has created binding obligations. Truthfulness requires acknowledgment of the wrong; covenant integrity requires care for the persons now covered by one’s promise. The Gibeonites’ answer will make clear the fear that drove their action, though fear does not turn the false claim into truth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רִמִּיתֶם (rimmitem) — ye have beguiled",
+          "explanation": "The verb names the visitors’ deception. Joshua focuses on their false claim of distance, the fact that had governed Israel’s willingness to make a covenant.",
+          "scriptureReferences": [
+            "Genesis 29:25",
+            "1 Samuel 19:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:23",
+      "bibleText": "Now therefore ye are cursed, and there shall none of you be freed from being bondmen, and hewers of wood and drawers of water for the house of my God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:21",
+        "Joshua 9:27",
+        "Deuteronomy 29:10-11",
+        "Joshua 11:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua declares a curse of continuing servitude. The Gibeonites will cut wood and draw water for “the house of my God.” Their deception has not brought the easy treaty they sought. It has secured their lives at the cost of a lasting subordinate place among Israel. The phrase “none of you be freed” gives the judgment a communal and enduring force; the account does not treat the lie as a harmless expedient.\n\nThe house of God points to worship, where fuel and water were needed for the altar and its service. Verse 27 will connect their work explicitly with the LORD’s altar at the place he chooses. Joshua’s assignment may also limit the danger that the Gibeonites would draw Israel toward other worship. The text, however, does not state their later personal convictions, and service at the sanctuary should not be confused with a full confession of faith.\n\nThe judgment must be read alongside their preservation. Joshua does not withdraw the oath or kill them. A foreign community survives and lives near the worship of the God whose power it feared. This is neither an endorsement of forced labor as a general Christian practice nor a denial of the burden imposed here. It is the particular outcome of an ancient covenant crisis, showing how mercy, truth, and consequences can meet in a settlement that leaves human wrongdoing visible.\n\nThere is a difference between assigning service and claiming that the assignment itself changes the heart. Joshua can place the Gibeonites beside the altar; he cannot produce trust in the LORD by decree. The same distinction guards later readers from confusing outward proximity to worship with saving faith. God’s grace calls for a personal response even while community life provides the place where his word is heard.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲרוּרִים (arurim) — cursed",
+          "explanation": "The term marks the penalty Joshua pronounces for deceit. In this passage the curse takes the form of continuing labor, while the sworn protection of the Gibeonites’ lives remains in force.",
+          "scriptureReferences": [
+            "Genesis 3:17",
+            "Joshua 9:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:24",
+      "bibleText": "And they answered Joshua, and said, Because it was certainly told thy servants, how that the LORD thy God commanded his servant Moses to give you all the land, and to destroy all the inhabitants of the land from before you, therefore we were sore afraid of our lives because of you, and have done this thing.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Deuteronomy 7:1-4",
+        "Joshua 2:10-11",
+        "Joshua 11:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gibeonites finally state the fear beneath their plan. They had been told that the LORD commanded Moses to give Israel the land and to destroy its inhabitants. They therefore feared for their lives and devised the deception. Their earlier speech about Egypt and the Amorite kings was selective; now they acknowledge that they knew the threat concerned their own homes in Canaan.\n\nTheir words recognize the LORD’s command as effective and Israel’s future possession of the land as serious. They do not give the full confession Rahab gave when she called him God in heaven above and earth beneath. Their motive is expressly survival. Yet they choose submission rather than the armed resistance of the kings at the chapter’s opening. The text allows a distinction between their flawed means and their willingness to come under Israel rather than fight.\n\nThe conquest belongs to this unique moment of divine judgment after long patience with the peoples of Canaan. Its presence in the Gibeonites’ speech explains their terror; it gives no later reader permission for conquest or violence in God’s name. Rahab and now Gibeon also show that the judgment was not a matter of ethnicity without any opening for mercy. The LORD who had promised the land could receive those who turned toward him, while Israel needed to seek his direction instead of making its own uncertain assessment.\n\nThe Gibeonites had heard a divine command that threatened them, yet the story does not end with their destruction. Their survival belongs beside Rahab’s as evidence that the LORD’s judgment did not arise from contempt for any people. The moral difficulty of the conquest remains, and the narrative asks its readers to attend to both judgment and the openings of mercy it actually records.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַשְׁמִיד (hashmid) — to destroy",
+          "explanation": "The Gibeonites use this strong verb to explain why they feared for their lives. Their report concerns the command given for Canaan’s inhabitants in Israel’s particular conquest setting.",
+          "scriptureReferences": [
+            "Deuteronomy 7:4",
+            "Deuteronomy 9:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:25",
+      "bibleText": "And now, behold, we are in thine hand: as it seemeth good and right unto thee to do unto us, do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 2:12-13",
+        "Joshua 9:8",
+        "Joshua 9:26-27",
+        "Psalm 86:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having explained their fear, the Gibeonites place themselves in Joshua’s hand. They ask him to do what seems good and right. The appeal is more open than their first request for a league, because their deception has been exposed and they can no longer control the terms by pretending to be distant travelers. The submission is real, though the text does not disclose all that lies within each Gibeonite heart. They have already accepted the prospect of servant status to live. Their words acknowledge Joshua’s authority over their future, and the following verses show that he preserves them while assigning labor.\n\nThis moment stands beside Rahab’s request for mercy without becoming an exact copy of it. Both are Canaanite appeals for life amid Israel’s advance; one is marked by an open confession and the other by a false claim followed by admission. God’s mercy is not restricted to a flawless first response. Nor is the deception made good simply because the people live. The narrative leaves room for repentance, instruction, and a changed life under the LORD’s name, without claiming more about their future faith than it tells us. Joshua’s answer will not be a private favor detached from the LORD’s name. It must take account of the public oath, the congregation’s anger, and the Gibeonites’ submission. The scene therefore makes mercy a matter of accountable action rather than sentiment alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְיָדֶךָ (veyadekha) — in thine hand",
+          "explanation": "The idiom expresses submission to another’s power or decision. Here the Gibeonites yield to Joshua after admitting the fear that led them to deceive Israel.",
+          "scriptureReferences": [
+            "Genesis 16:6",
+            "2 Samuel 24:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:26",
+      "bibleText": "And so did he unto them, and delivered them out of the hand of the children of Israel, that they slew them not.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 9:18-20",
+        "Joshua 10:6-8",
+        "2 Samuel 21:1-2",
+        "Psalm 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua acts to protect the Gibeonites from Israelites who might kill them. The verse translates the leaders’ declaration into concrete restraint: the people whose cities have been found nearby remain alive. Joshua’s deliverance does not erase the wrong by which the treaty was obtained. It fulfills the sworn protection that Israel has accepted as binding.\n\nThe phrasing makes clear that the threat now comes from within Israel’s own congregation. Earlier the Gibeonites feared the advancing army; after the ruse is exposed, anger over the deception could still lead to violence. Joshua stands between that anger and the protected community. His role as leader requires him to prevent the people from breaking a covenant made in the LORD’s name, even though he himself should have sought counsel before making it.\n\nThis preservation also prepares the next chapter. When the southern kings attack Gibeon, its people will appeal to Joshua for help, and Israel will defend them under the new bond. The treaty has lasting consequences, military as well as moral. Scripture treats the protection of vulnerable neighbors and the keeping of sworn words as matters before God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּצֵּל (vayyatsel) — delivered",
+          "explanation": "The verb describes Joshua’s active rescue of the Gibeonites from Israelite violence. The oath becomes effective protection when he prevents the congregation from killing them.",
+          "scriptureReferences": [
+            "Exodus 3:8",
+            "Joshua 10:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 9:27",
+      "bibleText": "And Joshua made them that day hewers of wood and drawers of water for the congregation, and for the altar of the LORD, even unto this day, in the place which he should choose.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 12:5-7",
+        "Joshua 9:21-23",
+        "2 Samuel 21:1",
+        "Nehemiah 3:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends with a settled assignment: the Gibeonites cut wood and draw water for the congregation and for the LORD’s altar. “Even unto this day” looks back on a continuing arrangement from the narrator’s standpoint. The work is menial and compulsory, as Joshua’s curse in verse 23 has made clear. Yet the people remain alive within Israel and are brought into the orbit of its worship.\n\nThe altar is to be at “the place which he should choose,” language drawn from Moses’ instruction that worship be centered where the LORD appoints. The verse does not identify that place as Jerusalem in Joshua’s day or attach the service permanently to one known site. It follows God’s choice as Israel’s worship setting develops. Wood and water are practical needs for worship, and the Gibeonites’ assigned tasks will serve those needs.\n\nThe ending holds together the chapter’s difficult threads. A false story wins a treaty; failure to seek counsel compromises Israel’s leaders; an oath prevents bloodshed; a curse imposes enduring labor. The narrative does not call deceit good, nor does it treat foreigners as beyond God’s reach. Through this flawed encounter, the LORD’s name is honored when the oath is kept, and people who feared destruction are left close to the place where his mercy and holiness are proclaimed. Israel’s later history will test whether it remembers that promise.\n\nThe later history of Gibeon shows why this ending is more than a note about chores. Israel will defend the town against attacking kings, and Saul’s later assault on the Gibeonites will be judged as a breach of covenant. A community that once used deception remains protected by a word spoken in God’s name. The LORD’s people must not forget those placed under their care. Christ’s people likewise live by a word of promise, and their own speech should reflect his faithfulness. The application rests in truthful covenant keeping, not in treating the Gibeonites’ compelled labor as a model for the church.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִזְבַּח יְהוָה (mizbach YHWH) — altar of the LORD",
+          "explanation": "The altar marks the worship setting for part of the Gibeonites’ labor. Its location is left under the LORD’s choice rather than specified here as one permanent city.",
+          "scriptureReferences": [
+            "Deuteronomy 12:5",
+            "Joshua 8:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Deuteronomy 7:1-4",
+    "Deuteronomy 20:10-18",
+    "Numbers 27:18-21",
+    "Joshua 2:9-13",
+    "Joshua 10:6-8",
+    "2 Samuel 21:1-2"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Joshua 9:9-10",
+      "relatedText": "Joshua 2:9-11",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 9:14",
+      "relatedText": "Numbers 27:18-21",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 9:18-20",
+      "relatedText": "2 Samuel 21:1-2",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What can make a claim seem certain when its most important fact remains unverified?",
+    "mainPoint": "Israel’s leaders knew the relevant law but failed to seek the LORD; once they swore in his name, faithfulness required them to protect the Gibeonites.",
+    "keyVerses": [
+      "Joshua 9:7",
+      "Joshua 9:14-15",
+      "Joshua 9:19-20",
+      "Joshua 9:27"
+    ],
+    "importantTerms": [
+      "Gibeon",
+      "Hivites",
+      "league",
+      "mouth of the LORD",
+      "oath",
+      "altar service"
+    ],
+    "discussionQuestions": [
+      "How do the first two verses prepare for Gibeon’s different response?",
+      "Which parts of the envoys’ speech were true, and what fact did they hide?",
+      "Why does the narrator single out Israel’s failure to ask the LORD?",
+      "Why do the princes keep their oath after discovering the lie?",
+      "How does the chapter show both mercy and consequences for the Gibeonites?"
+    ],
+    "commonMisunderstandings": [
+      "The Gibeonites’ desire to survive does not make their false claim truthful.",
+      "Israel’s keeping of the oath does not excuse making it without divine counsel.",
+      "Compulsory service at the altar does not by itself prove every Gibeonite’s inward faith.",
+      "The conquest belongs to a unique setting of divine judgment and gives no license for violence today."
+    ],
+    "emphasis": "Keep the narrator’s judgment in verse 14 central, then trace the distinct obligation created by an oath sworn in the LORD’s name.",
+    "closingAppeal": "Seek the LORD before making promises, speak truthfully, and keep faith with those whose lives depend on your word."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The LORD receives those who seek life under his mercy and calls his people to truthful, dependent, covenant faithfulness.",
+    "keyBibleTexts": [
+      "Joshua 9:9-10",
+      "Joshua 9:14-15",
+      "Joshua 9:24-27",
+      "Romans 10:12-13"
+    ],
+    "flow": [
+      "The LORD’s acts become known beyond the people who first witness them.",
+      "Gibeon fears judgment and seeks life, though its chosen means are deceptive.",
+      "Israel’s leaders fail to seek God and then bear responsibility for their sworn word.",
+      "The Gibeonites live near the LORD’s worship, where his name and mercy are known.",
+      "Christ welcomes all who call on him in faith and forms a people whose words can be trusted."
+    ],
+    "simpleIllustrations": [
+      "A worn travel bag can be real while the story attached to it is false; visible clues still require wise judgment.",
+      "A signed promise affects the person who relies on it even when the signer later regrets the decision."
+    ],
+    "appealQuestion": "Will you come openly to the LORD for mercy and ask him to make your speech and decisions faithful?",
+    "cautions": [
+      "Do not commend the Gibeonites’ false story as an example of truthful faith.",
+      "Do not imply that seeking the LORD guarantees a painless decision or erases responsibilities already undertaken.",
+      "Do not turn Israel’s ancient conquest into a warrant for modern coercion or violence."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where do I mistake a convincing appearance for a fact I have not verified?",
+    "Have I asked the LORD for wisdom in a decision that will bind other people?",
+    "What promise have I made that I need to honor despite its cost?",
+    "Do I come to God openly for mercy, or do I hide behind a carefully managed story?",
+    "How can my words make room for a vulnerable neighbor to trust me?"
+  ],
+  "sources": []
+}

@@ -1,0 +1,1856 @@
+{
+  "chapterNumber": 8,
+  "title": "Ai Taken, Covenant Heard",
+  "summary": "Restored after defeat, Israel takes Ai under God’s direction, then gathers at Ebal to offer sacrifice and hear the covenant law.",
+  "historicalContext": "Israel has crossed the Jordan, renewed its covenant identity at Gilgal, and taken Jericho. The first attack on Ai failed because Achan had taken what was devoted to the LORD, and the whole community suffered the consequences. After his sin was exposed and judged, Joshua receives a fresh command to advance. The campaign belongs to Israel’s distinctive entry into Canaan, after the long period of patience anticipated in the promise to Abraham. The precise identification of ancient Ai remains uncertain, so the chapter’s topography is best read from its own descriptions: a city near Beth-el, a northern approach, and a western ambush. The later gathering at Ebal and Gerizim fulfills instructions Moses gave for life within the land. It places the people under the covenant law as they begin to receive the promised inheritance.",
+  "literaryContext": "Chapter 8 completes the movement begun by Israel’s defeat in chapter 7. The LORD’s renewed promise reverses the earlier fear, while the command to use the full fighting force contrasts with the spies’ confidence that a small detachment would suffice. Joshua’s plan is announced before its execution, allowing the reader to see how Ai’s defenders misunderstand the staged retreat and leave their city open. The spear signal and rising smoke mark the turn in the battle. The account then gives a sober report of Ai’s destruction and the king’s end. A new scene follows at Mount Ebal: altar, sacrifices, written law, and public reading. That sequence prevents the conquest from becoming the chapter’s final word. Israel’s future is defined by the LORD’s covenant, heard by the entire assembly, including strangers, women, and children.",
+  "themes": [
+    "Restoration after covenant failure",
+    "Trust expressed through obedient action",
+    "God’s judgment after long patience",
+    "Provision received within God’s command",
+    "Sacrifice and covenant renewal",
+    "The whole assembly hearing the law"
+  ],
+  "outline": [
+    {
+      "range": "8:1-2",
+      "title": "The LORD Recommissions Joshua",
+      "summary": "God renews his promise concerning Ai, commands the full force to go, and permits the taking of spoil."
+    },
+    {
+      "range": "8:3-13",
+      "title": "The Ambush Is Prepared",
+      "summary": "Joshua positions hidden and visible forces, instructing them to draw the city’s defenders away."
+    },
+    {
+      "range": "8:14-23",
+      "title": "Ai Falls to the Ambush",
+      "summary": "The king pursues Israel’s staged retreat; the ambush takes the city, and the pursuers are trapped."
+    },
+    {
+      "range": "8:24-29",
+      "title": "Judgment and the Ruined City",
+      "summary": "Israel completes the commanded judgment, takes permitted spoil, and leaves Ai and its king under memorial heaps."
+    },
+    {
+      "range": "8:30-35",
+      "title": "The Covenant Read at Ebal",
+      "summary": "Joshua offers sacrifice, records the law, and reads blessing and curse before the whole assembly."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Joshua 8:1",
+      "bibleText": "And the LORD said unto Joshua, Fear not, neither be thou dismayed: take all the people of war with thee, and arise, go up to Ai: see, I have given into thy hand the king of Ai, and his people, and his city, and his land:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:9",
+        "Joshua 7:3-5",
+        "Deuteronomy 31:8",
+        "2 Corinthians 7:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the exposure of Achan’s trespass, the LORD speaks to Joshua again. The command to be neither afraid nor dismayed recalls the charge given when Joshua first succeeded Moses. Israel’s defeat had not canceled God’s promise, yet the return to Ai begins with a fresh word from him. The leader who had fallen on his face in grief now receives an order to rise and move. Courage rests on the LORD’s renewed assurance, not on a claim that the earlier loss was insignificant.\n\n“All the people of war” sharply reverses the spies’ proposal to send only a few thousand against Ai. The account does not tell us that numbers themselves will win. God names the king, people, city, and land as objects of his gift before describing the means of victory. Joshua must take the danger seriously and bring the full fighting force. Faith here listens carefully enough to change its plan.\n\nThe words “I have given” place the coming campaign under divine authority. Israel cannot create the promise by its effort; it must act within the promise it has received. After failure, the LORD’s address opens a way forward through repentance and obedient trust. That pattern finds its deepest ground in Christ, who restores sinners to fellowship and calls them into a life shaped by his word.\n\nThe new commission also restores Joshua’s public role. The people who had seen him grieve after the first defeat must now see him receive direction and lead again. Restoration here is communal: it affects the leader, the army, and the shared confidence that the LORD has not abandoned his promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־תִּירָא (al-tira) — fear not",
+          "explanation": "The prohibition addresses Joshua after the defeat and judgment of chapter 7. It is joined to a command to advance, so courage means obeying the LORD’s renewed direction amid real danger rather than pretending the danger is absent.",
+          "scriptureReferences": [
+            "Joshua 1:9",
+            "Deuteronomy 31:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:2",
+      "bibleText": "And thou shalt do to Ai and her king as thou didst unto Jericho and her king: only the spoil thereof, and the cattle thereof, shall ye take for a prey unto yourselves: lay thee an ambush for the city behind it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 6:17-19",
+        "Joshua 7:20-21",
+        "Genesis 15:16",
+        "Joshua 6:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ai and its king will meet the fate of Jericho, but the treatment of its goods differs. Israel may take the livestock and spoil here. The distinction makes the divine command decisive: possessions forbidden at Jericho cannot be seized on the assumption that a later victory will make them legitimate. Achan had taken from what was devoted to the LORD; the same community is now permitted to receive material provision under a different command. Desire had demanded its own timing, while faith waits for God’s word.\n\nThe LORD also orders an ambush behind the city. Jericho fell in an extraordinary way after an ordered march, whereas this battle will require concealed movement, discipline, and coordinated action. Both victories depend on God. His power does not rule out wise planning; the strategy is given within his promise and cannot be detached from his authority.\n\nThe command to destroy Ai belongs to a particular judgment in Israel’s unique life as a nation under direct divine rule. Genesis had spoken of a long period before the iniquity of the land’s inhabitants reached its measure. The mercy shown to Rahab demonstrates that turning toward the LORD was possible. This history gives no permission for believers today to wage religious war or claim another people’s land. The text demands sobriety before the judgment it records.\n\nThe difference between Jericho and Ai also guards against turning one divine instruction into a rule invented by human habit. Israel must learn what the LORD says in each case. Achan’s act could not be justified by pointing to a future permission; obedience is bound to the word actually given at the time.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלָל (shalal) — spoil",
+          "explanation": "The term refers to goods taken after battle. Ai’s goods are expressly permitted to Israel, unlike the devoted things at Jericho. The difference belongs to the LORD’s specific instructions and exposes the presumption behind Achan’s earlier taking.",
+          "scriptureReferences": [
+            "Joshua 7:21",
+            "Joshua 8:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:3",
+      "bibleText": "So Joshua arose, and all the people of war, to go up against Ai: and Joshua chose out thirty thousand mighty men of valour, and sent them away by night.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:3-4",
+        "Joshua 8:1",
+        "Joshua 8:12",
+        "Exodus 17:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua responds by setting the army in motion. The narrative names “all the people of war” and then singles out thirty thousand strong men whom he sends by night. This is a substantial operation in contrast to the small detachment previously sent against Ai. Nothing in the text suggests that a larger force could overcome the LORD’s absence; the change matters because Joshua is following the command just received.\n\nThe night movement begins the concealed part of the plan. The selected men must reach their position without alerting the city, while Joshua will lead the visible force. The later mention of five thousand men on the west side raises a question about the relation of the two numbers. They may describe separate deployments or a later, narrower account of the ambush. The account does not supply enough detail to settle every movement. Its clear point is that the forces are deliberately arranged around Ai.\n\nJoshua had once been sent to fight Amalek while Moses held up the staff of God. He now bears responsibility for giving orders to others while trusting the same LORD. Courage is expressed in careful preparation. The people who were humbled by defeat are engaged again in a common task, and the leader’s obedience turns a renewed promise into concrete action.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גִּבּוֹרֵי הַחַיִל (gibbore hachayil) — mighty men of valour",
+          "explanation": "The phrase identifies capable fighting men chosen for the difficult night assignment. Their skill matters within an operation ordered by God; the story gives no independent power to military strength.",
+          "scriptureReferences": [
+            "Joshua 6:2",
+            "Judges 6:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:4",
+      "bibleText": "And he commanded them, saying, Behold, ye shall lie in wait against the city, even behind the city: go not very far from the city, but be ye all ready:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:2",
+        "Joshua 8:9",
+        "Joshua 8:19",
+        "Proverbs 21:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua instructs the hidden force to stay near enough to act at the required moment. “Behind the city” will be defined more precisely as the west side of Ai, between it and Beth-el. Their task requires restraint before speed: if they move too soon, the city will be defended; if too late, the visible force remains exposed. Readiness is therefore more than willingness to fight. It is attention to the appointed signal and the place assigned. The command also shows the shape of Joshua’s leadership. He does not leave the chosen men to guess how the promise will be fulfilled. The LORD has ordered the ambush, and Joshua communicates a practical role within it.\n\nIsrael’s earlier assault was marked by confidence in a quick, small victory. Here the people are asked to wait unseen while another group appears to retreat. Such service offers little public glory. Obedience may require a hidden station and a patient readiness before the outcome becomes visible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֹרֵב (orev) — lying in wait",
+          "explanation": "This term describes the concealed force positioned outside the city. The concealment is an assigned military action in the Ai campaign; its place and timing are essential to the narrative’s account of the battle.",
+          "scriptureReferences": [
+            "Joshua 8:9",
+            "Judges 20:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:5",
+      "bibleText": "And I, and all the people that are with me, will approach unto the city: and it shall come to pass, when they come out against us, as at the first, that we will flee before them,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:4-5",
+        "Joshua 8:14-15",
+        "Joshua 8:1-2",
+        "Proverbs 3:5-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua now describes the visible movement. He and the people with him will approach Ai openly, drawing the city’s defenders toward a familiar confrontation. The plan depends on the memory of Israel’s first defeat. When the men of Ai come out, Joshua’s group will appear to flee, repeating what the defenders believe they have already seen. The narrator reports the design in advance so that the reader can later recognize both its execution and the king’s mistake.\n\nJoshua includes himself among those who will bear the risk. The hidden force has a precise assignment, but the leader will stand with the troops who seem most vulnerable at the beginning. Their withdrawal is feigned; it serves the larger command and is unlike the real rout of the first attack.\n\nA change in outward movement can have a different moral meaning according to its purpose and authority. At Ai, Israel’s apparent retreat is part of the LORD’s directed strategy. The chapter never presents deception as a general rule for God’s people; it narrates a specific judgment carried out in a unique setting. The larger contrast is between acting on human presumption in chapter 7 and receiving instruction before acting in chapter 8.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנַסְנוּ (venasnu) — we will flee",
+          "explanation": "The verb ordinarily describes flight. Here Joshua announces a planned withdrawal meant to draw Ai’s defenders away from the city. The same outward action occurred in the earlier defeat, but this time its place in the narrative is different.",
+          "scriptureReferences": [
+            "Joshua 7:4",
+            "Joshua 8:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:6",
+      "bibleText": "(For they will come out after us) till we have drawn them from the city; for they will say, They flee before us, as at the first: therefore we will flee before them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:5",
+        "Joshua 8:5",
+        "Joshua 8:16-17",
+        "Proverbs 16:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The proposed retreat uses the defenders’ expectation against them. Joshua predicts their words: they will think Israel is fleeing “as at the first.” Ai’s earlier success has become a reason for overconfidence. Pursuit appears to promise a second easy victory, yet each step will draw the fighting men farther from the city they are meant to protect.\n\nThe phrase “till we have drawn them from the city” identifies the aim of the maneuver. The visible troops must continue long enough for the hidden group to enter behind the pursuers. Those who seem to be losing will have to keep their formation and trust that the others are ready.\n\nThe narrative does not invite triumph over the defenders’ suffering. It exposes the limits of judgment based on one previous encounter. Israel had learned that lesson painfully after Jericho: success there did not make the first Ai campaign safe. Now the men of Ai draw a mistaken conclusion from Israel’s defeat.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּאֲשֶׁר בָּרִאשֹׁנָה (ka’asher barishonah) — as at the first",
+          "explanation": "The phrase recalls the earlier encounter in which Israel really fled. Joshua expects the defenders to interpret the new movement through that memory, though this withdrawal has been planned.",
+          "scriptureReferences": [
+            "Joshua 8:5",
+            "Judges 20:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:7",
+      "bibleText": "Then ye shall rise up from the ambush, and seize upon the city: for the LORD your God will deliver it into your hand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:1",
+        "Joshua 8:19",
+        "Deuteronomy 20:4",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "When Ai has been emptied by pursuit, the concealed men are to rise and seize it. The order moves from patient waiting to swift action. No one group can claim the victory as its private achievement: the visible troops expose themselves, the ambush takes the city, and the LORD grants the outcome. Joshua states the last point plainly: “the LORD your God will deliver it into your hand.”\n\nThe repeated language of giving binds the operation to the promise in verse 1. The men are given real responsibilities, yet their effort takes place within God’s prior word. The contrast with the previous assault is striking. That campaign began with an estimate of how few men would be needed. This one begins with what the LORD has said and orders each force accordingly.\n\nChrist calls his people to trust and obey amid tasks assigned by his word, while the New Testament forbids making an earthly kingdom through force. Israel’s particular commission here cannot become a warrant for conquest now. Its testimony is that the LORD remained faithful after Israel had dealt with the sin in its camp, and summoned the nation to act on his renewed assurance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהוֹרַשְׁתֶּם (vehorashtem) — seize",
+          "explanation": "Elsewhere in Joshua this form of the verb describes driving out the peoples of the land. Here it directs the ambush to take control of Ai once the defenders have been drawn away. The next clause gives the victory to the LORD.",
+          "scriptureReferences": [
+            "Joshua 13:6",
+            "Joshua 17:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:8",
+      "bibleText": "And it shall be, when ye have taken the city, that ye shall set the city on fire: according to the commandment of the LORD shall ye do. See, I have commanded you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:2",
+        "Joshua 8:19",
+        "Joshua 8:28",
+        "Deuteronomy 20:16-18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua’s final instruction concerns what the hidden force must do after entering Ai. The city is to be set on fire. This action will make their success visible to the troops who have drawn the defenders away, and the subsequent smoke will become the turning point in the battle. The city’s destruction also completes the judgment announced for Ai. The order is therefore both tactical and judicial in this particular campaign.\n\n“According to the commandment of the LORD” keeps the human orders under divine authority. Joshua is not authorizing the men to take whatever they want or to improvise a harsher fate. The permission concerning spoil has already been stated, and the command concerning the city is now repeated. In a chapter following Achan’s violation, the exact terms of God’s word matter. Obedience includes receiving what is allowed and refusing what is not.\n\nThe close of the speech, “See, I have commanded you,” gives the men a clear responsibility. The LORD’s promise is no excuse for passivity. Each person must know the assigned action and carry it out at the proper time. The church receives no commission to burn cities; the passage speaks of a distinctive act of judgment in Israel’s historical calling. Its lasting witness is that faith attends to the actual word of God rather than making a private desire sound like his command.\n\nFire in the account has a visible practical role before it has a final memorial role. The rising smoke will tell Joshua’s troops that the ambush is inside. Later, the ruined city will remain as evidence that the judgment was carried through. These two moments should be kept distinct when reading verses 19 and 28.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּצִּיתוּ (tatsitu) — ye shall set on fire",
+          "explanation": "The command directs the ambush to kindle a fire once the city is taken. Verse 19 reports the initial burning, and verse 28 describes Joshua’s later destruction of Ai. The two notices mark stages within the account.",
+          "scriptureReferences": [
+            "Joshua 8:19",
+            "Joshua 8:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:9",
+      "bibleText": "Joshua therefore sent them forth: and they went to lie in ambush, and abode between Beth-el and Ai, on the west side of Ai: but Joshua lodged that night among the people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:4",
+        "Joshua 8:12",
+        "Joshua 8:17",
+        "Joshua 12:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The order is put into effect before the main assault. Joshua sends the men to wait west of Ai, between that city and Beth-el. The location explains why the defenders, when drawn away from the city, will leave an opening behind them. Beth-el’s proximity also matters because its men appear among the pursuers in verse 17. The narrative gives a geographic frame without mapping every movement or settling the precise site of ancient Ai.\n\nThe ambush remains in place while Joshua lodges among the people. His position is with the larger body that will approach openly. Night provides cover for one group and a pause for the other. The next morning’s movements will turn these separate forces into a single operation. The repeated notices about west and north help the reader follow the later reversal when the city burns behind the pursuers.\n\nAfter Joshua has spoken, the account describes no speech from the hidden men. They go and remain where they have been sent. God’s gift has already been promised; those assigned to take part still have to occupy their posts. The story portrays leadership and common service held together under the LORD’s command.\n\nThe mention of Beth-el also shows that Ai had a near neighbor, and the coming pursuit includes men from that town. The hidden party has to be placed with that wider setting in view.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַאֲרָב (ma’arav) — ambush",
+          "explanation": "The noun denotes the concealed force or its place of waiting. Its westward position is repeated in verse 12, placing it behind Ai relative to the visible approach from the north.",
+          "scriptureReferences": [
+            "Joshua 8:12",
+            "2 Chronicles 13:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:10",
+      "bibleText": "And Joshua rose up early in the morning, and numbered the people, and went up, he and the elders of Israel, before the people to Ai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:6",
+        "Joshua 8:1",
+        "Joshua 8:11",
+        "Joshua 6:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua rises early and musters the people before going up toward Ai. The early start recalls the energy with which he has acted at other decisive moments, but here diligence follows a word from the LORD rather than replacing one. The army is being gathered for a renewed attempt after an earlier retreat. The narrative gives no speech of alarm or hesitation; preparation now proceeds in ordered stages.\n\nThe elders of Israel accompany Joshua before the people. Their presence is significant after the corporate crisis of chapter 7, where the leaders fell with Joshua before the ark. They now share the public movement toward the city. The decision and its risk belong to the covenant community, even though different groups will carry out different parts of the plan.\n\n“Numbered” may describe a review or muster rather than a census of the whole nation. The following verse speaks specifically of the fighting people with Joshua. The emphasis falls on readiness and leadership. God’s promise in verse 1 has not made organization unnecessary. A faithful response to him can include ordinary tasks of accounting for people, moving together, and ensuring that instructions have reached those who must act.\n\nJoshua’s early rising also bridges night preparation and daylight action. The concealed men have already taken their place; the main force must now appear openly. The verse has a quiet tempo, but its muster gathers the force whose open advance will draw out the defenders.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּפְקֹד (vayyifqod) — numbered",
+          "explanation": "The verb can mean to attend to or muster a group. In this setting Joshua reviews the force before its advance; the context concerns deployment for battle rather than a general population count.",
+          "scriptureReferences": [
+            "Numbers 1:3",
+            "Joshua 8:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:11",
+      "bibleText": "And all the people, even the people of war that were with him, went up, and drew nigh, and came before the city, and pitched on the north side of Ai: now there was a valley between them and Ai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:1",
+        "Joshua 8:9",
+        "Joshua 8:13",
+        "Joshua 7:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The visible force comes to the north of Ai and camps with a valley between it and the city. This placement lets the defenders see an approaching army while separating them from the Israelites at first. The narrative holds the two positions in view: the main body stands openly to the north, and the waiting group remains concealed to the west. The king’s response in verse 14 will show that the visible movement has done its work.\n\n“All the people, even the people of war” carries forward the command of verse 1. Israel does not repeat its earlier calculation that a small force will be enough. Yet the text does not invite admiration of sheer size. The army has come under a promise and a plan received from God. The valley itself is part of that plan, shaping when the two forces can meet and how the retreat will appear.\n\nScripture often narrates divine help alongside the ordinary features of place and movement. Here no walls collapse and no river opens. Israel must walk, camp, wait, and face a city that has already defeated them once. The LORD’s faithfulness is no less present because the means are less spectacular. Joshua’s people are learning to act with disciplined trust in the terrain before them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גַּיְא (gay) — valley",
+          "explanation": "The term denotes the depression separating the northern camp from Ai. Verse 13 uses another word for the lower ground Joshua enters, so the account need not be read as giving a single precise topographic label for every position.",
+          "scriptureReferences": [
+            "Joshua 8:13",
+            "1 Samuel 17:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:12",
+      "bibleText": "And he took about five thousand men, and set them to lie in ambush between Beth-el and Ai, on the west side of the city.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:3",
+        "Joshua 8:9",
+        "Joshua 8:17",
+        "Judges 1:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A further notice identifies about five thousand men placed in ambush to the west, between Beth-el and Ai. The verse repeats the location named in verse 9 while giving a different number from the thirty thousand selected in verse 3. The account may describe an additional group, or it may narrow the earlier account to the force that actually took this position. The text does not state clearly how the two figures relate, and it does not set out a complete order of battle.\n\nWhat is certain is the ambush’s westward position and its role in the coming attack. Beth-el is named as the other landmark; its men will join the chase when Ai’s defenders leave. The city of Beth-el itself is not said to fall in this chapter. The repeated geography helps explain how Joshua can stage a visible threat on one side while leaving an unseen force ready on another.\n\nThe measured phrase “about five thousand” reminds us that the narrator’s concern is the operation rather than a complete roster. The result will depend on whether these men hold their place and move together when summoned. God’s promise does not dissolve the particularity of human service; it gives direction to people stationed in real places with limited knowledge of the whole.\n\nThe uncertainty over how the numbers fit together gives no reason to doubt the account. A brief battle narrative can return to an action and add another detail without supplying a modern diagram. Here both notices serve the reader’s understanding of a concealed force west of Ai.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּחֲמֵשֶׁת אֲלָפִים (kachameshet alafim) — about five thousand",
+          "explanation": "The number identifies the men placed in ambush here. Its relation to the thirty thousand of verse 3 is unstated; both notices belong to the account of Joshua’s preparations.",
+          "scriptureReferences": [
+            "Joshua 8:3",
+            "Joshua 8:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:13",
+      "bibleText": "And when they had set the people, even all the host that was on the north of the city, and their liers in wait on the west of the city, Joshua went that night into the midst of the valley.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:9",
+        "Joshua 8:11",
+        "Joshua 8:14",
+        "Joshua 8:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The deployments are now complete: the main host lies north of Ai and the waiting force west of it. Joshua then goes into the valley by night. The narrator records the movement without explaining its purpose. It may have helped him inspect or occupy the ground from which the next day’s encounter would develop, but the text does not say. The significant point is that Joshua is present near the area where the visible force will draw out the defenders.\n\nThe lower ground differs in wording from the valley mentioned in verse 11. The author is interested in positions and timing, not in a surveyor’s map. The night visit also brings the preparations to their closest point before the king of Ai sees the Israelite presence.\n\nJoshua’s movement marks the leader’s direct participation in the danger. He has given orders to men who wait unseen, reviewed the troops, and now stands in the area from which the enemy will be engaged. A renewed divine promise has produced careful action across the whole force. The next scene will reveal how the king interprets what he sees.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵמֶק (‘emeq) — valley",
+          "explanation": "This word commonly indicates a low, broad tract of land. It differs from the word used in verse 11, though the narrative does not provide enough detail to reconstruct Joshua’s exact route through the terrain.",
+          "scriptureReferences": [
+            "Joshua 8:11",
+            "1 Samuel 17:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:14",
+      "bibleText": "And it came to pass, when the king of Ai saw it, that they hasted and rose up early, and the men of the city went out against Israel to battle, he and all his people, at a time appointed, before the plain; but he wist not that there were liers in ambush against him behind the city.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:5",
+        "Joshua 8:5-6",
+        "Joshua 8:17",
+        "Joshua 8:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king of Ai sees the Israelite position and moves quickly to meet it. He and his people come out at the appointed time toward the open ground. His haste fits the confidence gained from the earlier victory: an Israelite force has appeared again, and a direct encounter seems advantageous. The last clause reveals what the king cannot see. An ambush is waiting behind the city.\n\nThe narrative lets the reader know more than the king. His decision is understandable from the visible evidence, yet it is fatally incomplete. This is the moment when the plan described in Joshua’s speech begins to govern the action. The men of Ai act freely within what they know; the concealed force makes their chosen pursuit dangerous.\n\nThe expression translated “at a time appointed” is difficult to locate precisely in the scene, and the text does not identify a calendar occasion. The word may point to an agreed time or to an agreed place for the battle. The theological weight lies elsewhere: the LORD had promised to give Ai into Israel’s hand, and the king’s own initiative starts the sequence leading to that outcome. Scripture does not present him as a puppet, nor does it reduce the battle to superior tactics alone.\n\nThe report also shows how quickly the plan moves from preparation to crisis. Night deployments and early rising have left little time for correction once the king comes out. His choice to bring the city’s men forward creates the opening Joshua’s hidden force needs.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מוֹעֵד (mo‘ed) — appointed time",
+          "explanation": "The Hebrew word usually denotes an appointed occasion. Here the phrase is difficult in context; it may mark the time or the meeting place of the king’s advance, and no festival is in view.",
+          "scriptureReferences": [
+            "Genesis 18:14",
+            "Joshua 8:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:15",
+      "bibleText": "And Joshua and all Israel made as if they were beaten before them, and fled by the way of the wilderness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:4-5",
+        "Joshua 8:5-6",
+        "Joshua 8:16",
+        "Psalm 37:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and the visible force now act out the retreat he had described. They appear to be beaten and flee toward the wilderness. The direction takes the pursuers away from the western ambush and leaves Ai exposed behind them. Because the reader has heard the plan, the flight is understood as deliberate even while the defenders interpret it as another Israelite collapse.\n\nThe wording recalls the actual defeat in chapter 7. There, the men of Ai struck Israel and drove it down; here Israel uses that painful memory as part of the maneuver. God’s renewed command has changed what Joshua and the army are to do at the same place.\n\nThe moment requires courage from troops who must look defeated in view of a dangerous enemy. Their restraint serves a purpose that cannot yet be seen by the king of Ai. The narrative does not turn the pretense into a broad rule for ordinary conduct. It records an ambush commanded for a particular act of divine judgment. Its wider spiritual force lies in the possibility of renewed obedience after failure, when people receive the LORD’s direction rather than remain captive to shame.\n\nThe route into the wilderness matters to the appearance of defeat. Joshua’s men seem to be withdrawing toward the less settled ground away from the city. To the defenders, this likely confirms the reading of events they already prefer; to the reader, it shows the visible force holding to its assigned course.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּנֻסוּ (vayyanusu) — fled",
+          "explanation": "The verb describes withdrawal from danger, but the preceding instructions show that this flight is staged. Its direction toward the wilderness draws Ai’s force away from the concealed men west of the city.",
+          "scriptureReferences": [
+            "Joshua 7:4",
+            "Joshua 8:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:16",
+      "bibleText": "And all the people that were in Ai were called together to pursue after them: and they pursued after Joshua, and were drawn away from the city.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:6",
+        "Joshua 8:17",
+        "Joshua 8:19",
+        "Proverbs 27:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The pursuit spreads beyond the king’s initial sortie. “All the people that were in Ai” are summoned to chase Joshua’s force, and their movement draws them away from the city. The wording emphasizes collective momentum. A decision to follow the apparent retreat becomes a citywide action, leaving fewer defenders behind and opening the path for the hidden Israelites.\n\nJoshua had anticipated precisely this response in verse 6. The narrator now repeats the idea of being drawn away, showing the plan’s effect. Ai’s people seem to have the initiative because they are moving forward while Israel runs. Yet the direction of movement is the critical fact: each step of pursuit takes them farther from what they must defend.\n\nThe scene is tragic as well as strategic. The people of Ai are pursuing an army they believe has broken, unaware that their city is being abandoned to the ambush. The LORD’s judgment in this historical setting is neither an occasion for amusement nor a license to imitate it. Readers are meant to see the reliability of God’s word to Joshua and the peril of a confidence built on limited sight. The defenders know only the force before them; they cannot see what has been prepared behind them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּזָּעֲקוּ (vayyizza‘aqu) — were called together",
+          "explanation": "The verb conveys being summoned by a cry. The pursuit grows beyond those who first met Israel; the wider force is gathered into it, increasing the city’s exposure.",
+          "scriptureReferences": [
+            "Joshua 8:17",
+            "Judges 6:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:17",
+      "bibleText": "And there was not a man left in Ai or Beth-el, that went not out after Israel: and they left the city open, and pursued after Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 7:3",
+        "Joshua 8:9",
+        "Joshua 8:12",
+        "Judges 1:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The description reaches its sharpest point: no man of Ai or Beth-el remains behind from the pursuit, and the city is left open. Beth-el’s inclusion shows that the action has involved more than Ai’s immediate defenders. The exposed city in the final clause is Ai, the target of the ambush.\n\n“Open” is the reversal the plan required. The force Joshua sent west can now enter without fighting through a guarded gate. The men who ran out in apparent strength have left their own position vulnerable. The narrative’s focus on an unprotected city prepares for the LORD’s command in the next verse, when Joshua will signal the waiting troops.\n\nA reader should resist turning this event into a simple rule that aggressive action is always foolish. The king’s fatal error is specific to what he cannot see and to a divine judgment already announced. For Israel, the scene also recalls the danger of relying on a single visible fact. Earlier, the spies had seen a small city and presumed a small attack sufficient. In this campaign, Joshua has learned to receive a fuller word before acting.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּתוּחָה (petuchah) — open",
+          "explanation": "This passive participle describes Ai left without its defenders as the men pursue Israel. It prepares for the ambush’s entry in verse 19; the text does not say Beth-el itself was captured in this episode.",
+          "scriptureReferences": [
+            "Joshua 8:19",
+            "Judges 1:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:18",
+      "bibleText": "And the LORD said unto Joshua, Stretch out the spear that is in thy hand toward Ai; for I will give it into thine hand. And Joshua stretched out the spear that he had in his hand toward the city.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:9-13",
+        "Exodus 14:16",
+        "Joshua 8:1",
+        "Joshua 8:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At the decisive moment the LORD speaks directly to Joshua. He commands him to extend the spear in his hand toward Ai and repeats the promise, “I will give it into thine hand.” The command identifies the timing of the concealed force’s action. Joshua obeys at once, and the next verse reports that the ambush rises as his hand is extended. The weapon becomes a visible sign of divine instruction, not a charm with power of its own.\n\nThe raised spear recalls earlier scenes in which Moses extended a hand or staff while God acted for Israel. Joshua himself fought Amalek while Moses’ raised hands marked Israel’s dependence on the LORD. The narratives are related by gesture and divine help, yet the objects and circumstances differ. The text does not explain the physical mechanics of the signal or require a more elaborate symbolism.\n\nGod’s speech interrupts a carefully planned operation. Human skill has a place, but the crucial turn still comes at his word. Joshua is a leader who both devises orders for others and listens when the LORD directs him. In Christ, God’s people are called to similar dependence in their own lawful work, though Joshua’s spear belongs to this singular moment of judgment and gives the church no military commission.\n\nThe promise is repeated in the future tense even after the LORD had already said, “I have given” in verse 1. The two statements frame the action from preparation to execution. What God announced as certain still becomes reality through a chosen moment in history, marked by Joshua’s obedience.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּידוֹן (kidon) — spear",
+          "explanation": "The Hebrew identifies the weapon Joshua stretches toward Ai; its exact form is uncertain. The significant action is the directed extension of his hand at the LORD’s command, followed immediately by the ambush’s movement.",
+          "scriptureReferences": [
+            "Joshua 8:26",
+            "Jeremiah 6:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:19",
+      "bibleText": "And the ambush arose quickly out of their place, and they ran as soon as he had stretched out his hand: and they entered into the city, and took it, and hasted and set the city on fire.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:4",
+        "Joshua 8:8",
+        "Joshua 8:18",
+        "Genesis 15:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The hidden men respond quickly when Joshua stretches out his hand. They leave their place, run into Ai, take it, and kindle the fire Joshua had ordered. The sequence is rapid because their opportunity depends on the pursuers remaining away from the city.\n\nThe fire is the first visible evidence to the other Israelites that the city has been taken. Verse 28 will later describe the burning that leaves Ai a ruin. Here the emphasis lies on the immediate action of the ambush and the smoke it produces. The narrator reports the men’s obedience without giving a speech or naming individual heroes.\n\nThe speed of the entry does not make it an independent human victory. The LORD had said he would give Ai into Joshua’s hand, and Joshua had relayed the precise action required. The account combines promise, signal, and disciplined execution. In the wider story, this is a grave act within God’s judgment on a city, following the long delay spoken of to Abraham. It cannot authorize private revenge or violence in Christ’s name.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּרוּצוּ (vayyarutsu) — they ran",
+          "explanation": "The verb marks the speed with which the waiting force moved after Joshua’s signal. The quick entry matters because Ai’s men are still away in pursuit of the visible Israelite army.",
+          "scriptureReferences": [
+            "Joshua 8:18",
+            "Joshua 8:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:20",
+      "bibleText": "And when the men of Ai looked behind them, they saw, and, behold, the smoke of the city ascended up to heaven, and they had no power to flee this way or that way: and the people that fled to the wilderness turned back upon the pursuers.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:8",
+        "Joshua 8:19",
+        "Joshua 8:21",
+        "Joshua 6:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The men of Ai finally look back. Smoke rises from their city, and the sight reveals the danger that their pursuit concealed. The land offered no safe direction: the city behind them has been taken, while the Israelites who seemed to flee now face them again. The verse pauses over their loss of power to escape before reporting the counterattack in detail.\n\nThe smoke links the two parts of Joshua’s plan. For the ambush it is the result of taking Ai; for Joshua’s visible force it shows that the retreat can end; for the pursuers it announces their disaster. One event is seen from different positions and understood differently by each group. The narrative’s careful geography now pays off.\n\nNo one should read the scene with delight in panic. The account presents a severe judgment in the setting of Israel’s conquest, after a long period of divine patience and amid the possibility of mercy shown by Rahab’s rescue. The loss of Ai’s defenders is real and terrible. Yet the turning point confirms the LORD’s promise to restore Israel’s campaign after its sin was addressed. The smoke is a sign of that fulfillment, not a timeless symbol to be freely allegorized.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָשָׁן (‘ashan) — smoke",
+          "explanation": "The rising smoke reveals that the hidden force has entered the city. It serves different narrative roles for the pursuers and for Joshua’s troops, who turn back once they see the sign.",
+          "scriptureReferences": [
+            "Joshua 8:19",
+            "Joshua 8:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:21",
+      "bibleText": "And when Joshua and all Israel saw that the ambush had taken the city, and that the smoke of the city ascended, then they turned again, and slew the men of Ai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:18-20",
+        "Genesis 15:16",
+        "Joshua 6:25",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and the men with him see the city’s smoke and turn on those who had been pursuing them. The verse gives the same turning point from Israel’s side after verse 20 described the defenders’ alarm. The plan has worked because the two forces have acted at the right moments: one took the city, while the other drew its defenders away and then reversed course.\n\nThe account states plainly that Israel killed the men of Ai. It does not ask readers to celebrate the deaths. The judgment belongs to the distinctive circumstances of the conquest, where the LORD gave Joshua direct orders concerning a people whose iniquity had been long endured. Rahab’s place among Israel bears witness that the conflict was not a command for ethnic hatred. No church or nation may claim this campaign as permission to kill in God’s name today.\n\nWhat Joshua sees confirms what he has already been told. He had stretched out the spear at the LORD’s word (8:18), and when the smoke rises he turns to fight. The battle narrative traces a promised outcome through accountable human action.\n\nThe writer has delayed this reversal until the smoke appears. The order of events shows how closely the separated groups acted together under the LORD’s direction. Verse 22 will add the ambush’s return from the city, completing this counterattack from both sides.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּשֻׁבוּ (vayyashuvu) — they turned again",
+          "explanation": "The verb marks the reversal of Israel’s staged retreat. Joshua’s troops respond to the smoke and face the pursuers, completing their part of the plan.",
+          "scriptureReferences": [
+            "Joshua 8:15",
+            "Joshua 8:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:22",
+      "bibleText": "And the other issued out of the city against them; so they were in the midst of Israel, some on this side, and some on that side: and they smote them, so that they let none of them remain or escape.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:7",
+        "Joshua 8:20-21",
+        "Genesis 15:16",
+        "Joshua 6:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The men who seized Ai come out against the pursuers while Joshua’s force presses from the other side. The defenders are caught between the two Israelite groups. What had begun as their confident chase has become an encirclement, and the account says that none were allowed to remain or escape. The details complete the military sequence announced in verses 4–8.\n\nThe wording records a comprehensive slaughter. Its severity must remain visible. The LORD had ordered judgment in the unique setting of Israel’s entry into Canaan, after the long period indicated in Genesis 15:16. Rahab’s deliverance had already shown that mercy was available to those who turned to him. The outcome at Ai was not grounded in the value of one ethnicity over another, and it gives no permission for conquest or religious violence today.\n\nThe order of the narrative also matters: Israel did not win by repeating the overconfident assault of chapter 7. The army moved under a renewed promise, occupied assigned positions, and acted on the LORD’s signal. Human coordination was real, yet the chapter repeatedly names God as the giver of the city. The violence is not made less terrible by that claim; the text places responsibility for this particular judgment within God’s dealings with the land.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בַּתָּוֶךְ (battavekh) — in the midst",
+          "explanation": "The word locates Ai’s men between the two Israelite forces. The ambush has left the city and the visible army has turned back, closing the route of escape described in verse 20.",
+          "scriptureReferences": [
+            "Joshua 8:20",
+            "Joshua 8:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:23",
+      "bibleText": "And the king of Ai they took alive, and brought him to Joshua.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:1",
+        "Joshua 8:14",
+        "Joshua 8:29",
+        "Joshua 10:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king of Ai is taken alive and brought to Joshua. His capture fulfills the opening promise, which named the king before the people, city, and land. He is no longer directing the pursuit or protecting the city; the leader who led his people out is now held for judgment. His fate will be described after the account of Ai’s destruction and the permitted spoil. Taking the king alive does not imply that he will be spared. Verse 29 records his execution and the public exposure of his body until evening. He is brought specifically to Joshua, the leader to whom the LORD gave the campaign and its responsibility.\n\nThe contrast with the king’s earlier perception is stark. In verse 14 he saw the visible Israelite force but did not know of the ambush. Now he has seen the consequences of what he missed. The scene records the collapse of a ruler who resisted Israel in this particular divine judgment, while directing the reader to the LORD’s fulfilled promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַי (chay) — alive",
+          "explanation": "The word distinguishes the king’s capture from his later death. The narrative brings him before Joshua while the remaining account of the city is still being told.",
+          "scriptureReferences": [
+            "Joshua 8:29",
+            "1 Samuel 15:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:24",
+      "bibleText": "And it came to pass, when Israel had made an end of slaying all the inhabitants of Ai in the field, in the wilderness wherein they chased them, and when they were all fallen on the edge of the sword, until they were consumed, that all the Israelites returned unto Ai, and smote it with the edge of the sword.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:21-22",
+        "Joshua 8:26",
+        "Genesis 15:16",
+        "Joshua 8:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The account moves from the field back into Ai. Israel first kills those pursued into the wilderness, then returns to strike the people remaining in the city. The text is explicit about the killing and should not be softened into a vague statement of military success.\n\nThis action belongs to the judgment commanded for Ai, within Israel’s unique national commission. The promise to Abraham had included a long delay before such judgment; in the same conquest narrative, Rahab and her household received mercy when she acknowledged the LORD. Neither fact erases the suffering reported here. Together they prevent the account from being used as an endorsement of ethnic hatred or a mandate for violence by believers today.\n\nThe order of pursuit and return also shows that Israel carried the campaign through to its stated conclusion. Joshua’s stretched spear remains part of the narrative until the task is complete. The later altar and reading of the law will place this victory within covenant responsibility. Israel is not free to define its conduct by victory alone; the same LORD who judged Ai will summon his people to hear blessing and curse.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְפִי־חָרֶב (lefi-cherev) — with the edge of the sword",
+          "explanation": "This Hebrew idiom describes death by the sword. In verse 24 it applies both to those pursued in the field and to those struck after Israel returned to Ai.",
+          "scriptureReferences": [
+            "Joshua 6:21",
+            "Joshua 8:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:25",
+      "bibleText": "And so it was, that all that fell that day, both of men and women, were twelve thousand, even all the men of Ai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:1-2",
+        "Joshua 8:24",
+        "Genesis 15:16",
+        "Joshua 8:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator gives the total killed that day: twelve thousand, including men and women, the people of Ai. The number underlines the scale of the event and prevents any reading that confines the outcome to the armed men who pursued Joshua. The text does not treat the women as a separate detail to omit. Its report is severe and should be received with moral seriousness.\n\nThe total also helps set the earlier preparations in perspective. Joshua had assembled a much larger force than the few thousand initially sent in chapter 7. Yet the narrative attributes the reversal to the LORD’s command and gift rather than to a numerical advantage alone. The king’s mistaken pursuit, the ambush, and Joshua’s signal all serve the promised result.\n\nThis death toll belongs to a particular divine judgment after long probation, not to a continuing command for God’s people to destroy opponents. Rahab’s rescue in chapter 6 and the stranger’s inclusion in this chapter’s covenant assembly show that Israel’s covenant was open to those who turned to the LORD. The victims at Ai remain real people in the story; their destruction is never a reason for delight or a pattern for modern violence.\n\nThe total is given after the description of both the field and the city. It gathers the separate scenes into one dreadful accounting. That literary placement keeps the reader from treating the ambush alone as the whole outcome; the people remaining inside Ai were also caught in the judgment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כֹּל אַנְשֵׁי הָעָי (kol anshei ha‘ay) — all the men of Ai",
+          "explanation": "The noun usually means “men,” but it can include people more broadly. Here the expression closes the numerical report by identifying the whole population counted in the chapter’s judgment. The preceding words expressly include both men and women.",
+          "scriptureReferences": [
+            "Joshua 8:24",
+            "Joshua 8:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:26",
+      "bibleText": "For Joshua drew not his hand back, wherewith he stretched out the spear, until he had utterly destroyed all the inhabitants of Ai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:18",
+        "Exodus 17:11-12",
+        "Genesis 15:16",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua does not draw back the hand that holds the spear until the destruction of Ai’s inhabitants is complete. The gesture began at the LORD’s command in verse 18 and remained associated with the battle’s course. The wording may describe a sustained raised position, or it may summarize his continuing commitment to the commanded action. The narrative does not specify how long his arm was physically held motionless.\n\nThe scene recalls Moses holding the staff during Joshua’s earlier battle with Amalek. Then, too, the visible gesture accompanied dependence on divine help while Israel fought. The parallel is suggestive, but Joshua’s spear is not an object with power in itself. The LORD’s promise and direction frame the whole event.\n\n“Utterly destroyed” names a grave judgment in the unique theocratic setting of Israel’s conquest. God had allowed long probation before this point, and Rahab’s deliverance showed mercy to those who turned toward him. This command gives no license for violence, conquest, or hatred today; Christ’s kingdom is not advanced by the sword. The verse calls for sober attention to divine judgment and to the leader’s responsibility to obey exactly what God had commanded, without delighting in the deaths it reports.\n\nThe verse closes the spear’s role in the account. Joshua’s hand had been stretched toward a city promised by God; the narrative now marks the completion of that command before turning to the authorized spoil and the ruin left behind.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֶחֱרִים (hecherim) — utterly destroyed",
+          "explanation": "The verb describes the complete destruction imposed on Ai’s inhabitants in this particular judgment. It should be read with the LORD’s specific instruction to Joshua, while the spoil and cattle are separately permitted in verse 27.",
+          "scriptureReferences": [
+            "Joshua 8:2",
+            "Joshua 8:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:27",
+      "bibleText": "Only the cattle and the spoil of that city Israel took for a prey unto themselves, according unto the word of the LORD which he commanded Joshua.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:2",
+        "Joshua 7:20-21",
+        "Deuteronomy 2:35",
+        "Joshua 11:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The livestock and other spoil are taken by Israel, exactly as the LORD had authorized before the battle. This is the deliberate exception to the treatment of Jericho’s goods. In chapter 7 Achan saw desirable items and took what God had reserved; in chapter 8 the people receive what God has explicitly allowed. The difference lies in the word given for each occasion, not in the power of desire to justify itself.\n\nThe verse draws attention to God’s command after the account of slaughter. It says nothing about any particular division of the goods or about private acts of generosity afterward. Victory did not make all conduct permissible; the people were still accountable for the boundaries set by the LORD.\n\nMaterial gain was not the reason for the campaign. Israel’s life under the covenant required restraint when goods were forbidden and gratitude when they were given. For believers, the principle is discernment under God’s word, while the conquest itself remains a unique event that offers no authorization for taking another people’s possessions.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּזְזוּ (bazezu) — took for a prey",
+          "explanation": "The verb describes Israel’s taking of goods from Ai under the express permission of verse 2. It is the authorized action contrasted with Achan’s seizure of devoted things at Jericho.",
+          "scriptureReferences": [
+            "Joshua 8:2",
+            "Joshua 7:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:28",
+      "bibleText": "And Joshua burnt Ai, and made it an heap for ever, even a desolation unto this day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:8",
+        "Joshua 8:19",
+        "Joshua 8:30-35",
+        "Genesis 12:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua burns Ai and leaves it a heap. Verse 19 had reported that the ambush set the fire; this notice describes the final condition of the city after the battle. “Unto this day” connects the narrator’s present with the ruin left by the campaign. It does not give a precise date for the narrator or settle the modern identification of the site.\n\nThe word translated “heap” is associated with a mound of ruins, fitting the name Ai. The account’s point is the city’s devastation, not a proof from present archaeology. Ancient place names and occupation layers can be difficult to match with confidence. The text’s own testimony is that Ai ceased to function as the defended city that had once repelled Israel.\n\nThe ruin stands as a memorial of judgment. Its presence is troubling because the chapter has described the deaths of the inhabitants; it should never be turned into a picturesque symbol detached from them. Yet the narrative also moves beyond the ruined city. Israel will soon gather between Ebal and Gerizim to hear the law and worship the LORD. Possessing land will require more than defeating cities; it will require living under the covenant word.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תֵּל (tel) — heap",
+          "explanation": "The noun denotes a mound or ruin left after destruction. In the narrative it describes Ai’s condition after Joshua’s burning of the city; the wording does not by itself identify a modern archaeological site.",
+          "scriptureReferences": [
+            "Joshua 8:28",
+            "Deuteronomy 13:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:29",
+      "bibleText": "And the king of Ai he hanged on a tree until eventide: and as soon as the sun was down, Joshua commanded that they should take his carcase down from the tree, and cast it at the entering of the gate of the city, and raise thereon a great heap of stones, that remaineth unto this day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 21:22-23",
+        "Joshua 7:26",
+        "Joshua 10:26-27",
+        "Galatians 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king who was captured alive is now exposed on a tree until evening. The verse does not describe the exact manner of his death, but its sequence joins the public display to the judgment on Ai. The five kings of chapter 10 were put to death before they were hanged (10:26), and the same may have happened here. Joshua orders the body removed at sunset. This follows the concern in the law of Moses that an exposed corpse should not remain overnight and defile the land.\n\nThe body is placed at the city gate beneath a large stone heap. Gates were public places of decision and authority, so the location makes the end of Ai’s rule visible. “Unto this day” reports that the heap remained as a witness when the account was told.\n\nDeuteronomy associates a body hung on a tree with a curse. The New Testament turns to that law when it speaks of Christ, who bore the curse for others though he was innocent. The king of Ai is not a type of Jesus in his guilt or deeds; the connection lies in the legal language of the tree and the profound difference between a judged ruler and the sinless Redeemer. The sober scene closes a particular act of divine judgment and offers no pattern for punishment by the church today.\n\nA stone heap at the gate is a durable marker within the story, like the stones at Gilgal and the heap over Achan. Yet the meanings differ. Gilgal recalls passage through the Jordan; Achan’s heap recalls Israel’s sin; this one marks the fall of Ai’s ruler. The book uses public memory to teach through both mercy and judgment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תָּלָה (talah) — he hanged",
+          "explanation": "The verb describes the king’s public suspension on a tree. The text does not specify whether death occurred before or by the hanging. Joshua’s removal of the body by evening corresponds to the rule in Deuteronomy.",
+          "scriptureReferences": [
+            "Deuteronomy 21:22-23",
+            "Joshua 10:26-27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:30",
+      "bibleText": "Then Joshua built an altar unto the LORD God of Israel in mount Ebal,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 11:29",
+        "Deuteronomy 27:4-6",
+        "Joshua 7:11",
+        "Hebrews 10:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the account of Ai, Joshua builds an altar to the LORD on Mount Ebal. The movement interrupts the military narrative with worship. Ebal stands opposite Gerizim in the region where Moses had commanded Israel to proclaim blessing and curse after entering the land. Joshua’s action is therefore a response to an earlier word, not a new religious idea devised after victory.\n\nThe chapter does not describe every stage of the journey from Ai or tell us how surrounding communities reacted as Israel assembled. Its focus is the altar and the covenant ceremony. A nation that had recently suffered the consequences of hidden disobedience now gathers to hear the law openly. The geographical move places worship at the heart of Israel’s life in the promised land.\n\nEbal is associated with the covenant curse, yet the altar stands there. Sacrifice proclaims the need for God’s mercy among people who hear his righteous requirements. The offerings will be named in the next verse. Their deepest hope is fulfilled in Christ’s sacrifice, which addresses sin without treating the law as disposable. Israel’s victory gives way to worship because the LORD, not military success, defines the people’s future.\n\nThe ceremony also places a limit on what the battle report can say about success. Israel has taken a city, yet the land remains a gift to be inhabited under God’s instruction. By gathering at Ebal, Joshua treats worship and hearing as urgent national business amid an unfinished campaign.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִזְבֵּחַ (mizbeach) — altar",
+          "explanation": "The altar is built for offerings to the LORD at the place Moses had specified. Its placement on Ebal brings sacrifice into the covenant ceremony where blessing and curse will be heard.",
+          "scriptureReferences": [
+            "Deuteronomy 27:4-6",
+            "Joshua 8:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:31",
+      "bibleText": "As Moses the servant of the LORD commanded the children of Israel, as it is written in the book of the law of Moses, an altar of whole stones, over which no man hath lift up any iron: and they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:25",
+        "Deuteronomy 27:5-7",
+        "Leviticus 1:4",
+        "Hebrews 10:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua builds with whole stones untouched by iron, following the written command of Moses. The altar’s plain materials also keep attention on the sacrifice offered there. Israel’s first task at Ebal is to approach God as he instructed.\n\nBurnt offerings and peace offerings are both presented. The burnt offering is given wholly to God and is associated with atonement and consecration; the peace offering expresses fellowship and thanksgiving, with a shared meal in its prescribed use. Together they fit a people restored after covenant failure and grateful for the LORD’s faithfulness.\n\nMoses had commanded this ceremony before Israel crossed the Jordan. Joshua now acts within the land, showing that the promise is being received under the same covenant. The sacrifices do not purchase God’s favor by human achievement. They point to the provision of grace that sinful people need before they can enjoy peace with him. Christ’s once for all offering brings the reality toward which Israel’s sacrificial worship looked.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲבָנִים שְׁלֵמוֹת (avanim shelemot) — whole stones",
+          "explanation": "The phrase describes stones left uncut for the altar. It recalls the instruction in the law and makes Joshua’s construction an act of obedience to Moses’ written command.",
+          "scriptureReferences": [
+            "Deuteronomy 27:6",
+            "Exodus 20:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:32",
+      "bibleText": "And he wrote there upon the stones a copy of the law of Moses, which he wrote in the presence of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 27:2-3",
+        "Deuteronomy 27:8",
+        "Joshua 1:8",
+        "Jeremiah 31:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua writes a copy of the law on stones before the people. The action makes the covenant instruction public and lasting. Deuteronomy had directed Israel to set up stones and write the law plainly after crossing the Jordan. The account does not list every sentence inscribed or describe the writing surface in detail here; its emphasis is that Joshua follows the command in the nation’s sight.\n\nWriting comes alongside sacrifice. Israel is not gathered to celebrate victory while leaving the terms of life with God unspoken. The law names the shape of its calling in the land, and the altar has already acknowledged its need for mercy. These are companions in the covenant ceremony: divine grace receives sinners, and divine instruction guides the people he has redeemed.\n\nThe public copy also prevents the law from becoming the private property of a leader. Joshua has been commanded to meditate on it, but all Israel must hear and live under it. Later, the law was to be written in the heart by God himself. That promise does not erase its moral claim; it speaks of a deeper obedience made possible by grace. The stones at Ebal are an outward witness to a word meant to govern a living people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁנֵה תּוֹרַת מֹשֶׁה (mishneh torat Mosheh) — a copy of the law of Moses",
+          "explanation": "The phrase identifies a written copy of Moses’ instruction. Its public inscription at Ebal follows the command in Deuteronomy and prepares for Joshua’s reading to the assembled nation.",
+          "scriptureReferences": [
+            "Deuteronomy 27:8",
+            "Joshua 8:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:33",
+      "bibleText": "And all Israel, and their elders, and officers, and their judges, stood on this side the ark and on that side before the priests the Levites, which bare the ark of the covenant of the LORD, as well the stranger, as he that was born among them; half of them over against mount Gerizim, and half of them over against mount Ebal; as Moses the servant of the LORD had commanded before, that they should bless the people of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 11:29",
+        "Deuteronomy 27:12-13",
+        "Exodus 12:49",
+        "Joshua 6:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The assembly stands on both sides of the ark before the priests who bear it. Elders, officers, and judges are named, yet the gathering is wider than Israel’s leaders. The text expressly includes the stranger along with the native born. Covenant instruction is heard in a community shaped by the LORD’s presence, represented by the ark at its center.\n\nHalf the people stand toward Gerizim and half toward Ebal, in accordance with Moses’ earlier directions. Deuteronomy associates Gerizim with blessing and Ebal with curse. The arrangement turns the landscape into a setting for public hearing and response. The narrative does not describe the exact position of every individual on the slopes, and no such reconstruction is necessary to understand the ceremony.\n\nThe stranger’s presence matters after the conquest account. Rahab had confessed the LORD and was preserved among Israel; others living with the nation could likewise hear its covenant word. Belonging is not reduced to ancestry. The ark and the law are placed before the whole assembly, calling all who dwell among God’s people to receive his blessing through faith and to take his commands seriously. This inclusive gathering prepares for the closing verse’s mention of women and children.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּגֵּר (kagger) — as well the stranger",
+          "explanation": "The term denotes a resident outsider living among Israel. Such a person is explicitly included in the covenant gathering with those born among the people.",
+          "scriptureReferences": [
+            "Exodus 12:49",
+            "Numbers 15:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:34",
+      "bibleText": "And afterward he read all the words of the law, the blessings and cursings, according to all that is written in the book of the law.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 11:26-28",
+        "Deuteronomy 27:12-13",
+        "Deuteronomy 30:19",
+        "Galatians 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua reads the law aloud after the people have taken their places. The account names both blessing and curse, refusing to present the covenant as promise without responsibility. Israel has seen the cost of disobedience in chapter 7 and the LORD’s renewed help in chapter 8. Hearing the law now places both experiences under the word God gave through Moses.\n\nThe reading is described comprehensively: “all the words of the law.” Verse 35 will make the scope even clearer by naming the whole audience. The gathering is not asked to infer God’s will from the recent battle. It receives direct instruction. Military victory cannot replace the public hearing of Scripture, nor can hardship be interpreted safely without it.\n\nBlessing and curse belong to Israel’s covenant life in the land. They speak to the consequences of faithfulness and rebellion, not to a way of earning the rescue God had already begun. The New Testament presents Christ as bearing the curse of the law for sinners and giving the Spirit who writes God’s will within. Such grace calls forth obedient faith rather than indifference. At Ebal and Gerizim, the people hear both the seriousness of sin and the goodness of living under the LORD’s rule.\n\nThe reading fulfills Moses’ instruction at a moment when Israel has learned that the covenant’s warnings are real. Achan’s offense had affected the whole camp; the LORD’s renewed help had carried the nation forward. The assembly now hears the written terms rather than relying on its own interpretation of those events.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַבְּרָכָה וְהַקְּלָלָה (habberakhah vehaqqelalah) — the blessing and the curse",
+          "explanation": "The paired terms summarize the covenant outcomes announced in Moses’ law. Joshua reads both to the assembly, maintaining the full moral seriousness of life with the LORD.",
+          "scriptureReferences": [
+            "Deuteronomy 11:26-28",
+            "Deuteronomy 30:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Joshua 8:35",
+      "bibleText": "There was not a word of all that Moses commanded, which Joshua read not before all the congregation of Israel, with the women, and the little ones, and the strangers that were conversant among them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 31:11-13",
+        "Joshua 8:33-34",
+        "Exodus 12:49",
+        "Matthew 28:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The closing sentence stresses the completeness of Joshua’s reading: no word commanded by Moses was withheld from the gathered people. Women, little ones, and resident strangers are named alongside the congregation. Hearing the law is not reserved for warriors or rulers; everyone who shares the life of the community must hear the LORD’s instruction.\n\nChildren may not have grasped every detail, yet their presence shows that Israel’s covenant life includes the next generation from the beginning. Strangers likewise are not kept at the edge of the assembly. The same word that orders Israel’s worship is heard by those who have joined or live among them. The preceding mention of the ark places the whole gathering before the LORD rather than before Joshua alone.\n\nThe chapter began with God speaking to one leader after a painful failure. It ends with that leader speaking God’s earlier word to the whole people. The movement from command to public hearing is crucial: Israel’s future cannot rest only on a successful ambush. It needs continuing faith, mercy, and obedience. Christ gathers people from every nation around his word and gives the grace to follow him; the inclusive hearing at Ebal anticipates that wide invitation without making the violent conquest a model for his church.\n\nThe closing list also expands the meaning of “all Israel.” It is not exhausted by the men who fought or by the officers who stood near the ark. A people’s memory and obedience are formed through households and through those who dwell among them, so the public word reaches the full social body.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְהַל (qehal) — congregation of",
+          "explanation": "The term denotes the assembled community. The verse defines its breadth by naming women, children, and strangers, so the reading of the law reaches beyond the fighting men and officials.",
+          "scriptureReferences": [
+            "Deuteronomy 31:12",
+            "Joshua 8:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:16",
+    "Joshua 7:10-13",
+    "Deuteronomy 11:26-32",
+    "Deuteronomy 27:1-8",
+    "Deuteronomy 31:11-13",
+    "Galatians 3:13",
+    "Hebrews 10:10"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Joshua 8:1-2",
+      "relatedText": "Joshua 7:3-5",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 8:18-26",
+      "relatedText": "Exodus 17:8-13",
+      "sources": []
+    },
+    {
+      "sourceText": "Joshua 8:30-35",
+      "relatedText": "Deuteronomy 27:1-13",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What changes when a person who has failed hears a fresh command and promise from God?",
+    "mainPoint": "The LORD restores Israel to obedient action after failure and gathers the whole people under his covenant word.",
+    "keyVerses": [
+      "Joshua 8:1",
+      "Joshua 8:18",
+      "Joshua 8:31",
+      "Joshua 8:35"
+    ],
+    "importantTerms": [
+      "ambush",
+      "spoil",
+      "spear",
+      "altar",
+      "blessing and curse",
+      "stranger"
+    ],
+    "discussionQuestions": [
+      "How does the second campaign correct the assumptions of the first attack on Ai?",
+      "Why does the spear signal matter in a battle that also requires careful planning?",
+      "How do the permitted spoils clarify Achan’s earlier offense?",
+      "What does the altar on Ebal contribute to the covenant ceremony?",
+      "Why are women, children, and strangers named at the chapter’s end?"
+    ],
+    "commonMisunderstandings": [
+      "Israel’s victory does not make every military campaign a divine mission; Ai’s judgment belongs to a unique theocratic setting.",
+      "The command to destroy Ai gives no permission for religious violence or ethnic hatred today.",
+      "The mention of thirty thousand and five thousand does not supply enough detail to reconstruct every deployment with certainty.",
+      "Hearing the law after sacrifice presents obedience as covenant response, not a price paid to obtain God’s grace."
+    ],
+    "emphasis": "Hold the severe judgment and the open covenant assembly together. God’s promise calls for obedient trust, and the whole people must hear his word.",
+    "closingAppeal": "Receive God’s restoring grace, follow the direction he has given, and make room for every member of the community to hear his word."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God restores those who repent, provides sacrifice for sinners, and calls all people to hear and respond to his word.",
+    "keyBibleTexts": [
+      "Joshua 8:1",
+      "Joshua 8:30-35",
+      "Galatians 3:13",
+      "Hebrews 10:10"
+    ],
+    "flow": [
+      "Israel’s first defeat shows the seriousness of hidden sin and misplaced confidence.",
+      "The LORD renews his promise after sin is addressed and calls Joshua to obey.",
+      "At Ebal, sacrifice stands beside the law’s blessing and curse.",
+      "Christ bears the curse for sinners and opens the way to restored fellowship.",
+      "All who hear his word are invited to respond in faith and obedience."
+    ],
+    "simpleIllustrations": [
+      "A team that has lost its way needs a trustworthy direction and the willingness to follow it, not confidence in its last plan.",
+      "A public reading reaches people whom a private set of instructions would leave outside the conversation."
+    ],
+    "appealQuestion": "Will you bring your failure to Christ, trust his sacrifice, and listen to the word by which he directs your life?",
+    "cautions": [
+      "Do not use Ai’s destruction as a model for present violence or speak lightly of those who died.",
+      "Do not present obedience as a way to earn the restoration God initiates.",
+      "Do not force every battlefield detail into a symbol of Christ."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where have I let a past defeat keep me from hearing God’s present call to obedience?",
+    "Am I asking the LORD to direct my plans before I act on confidence alone?",
+    "How do I respond when God’s word permits less or more than I expected?",
+    "Whom might I leave out when Scripture is read and taught in my community?",
+    "What do the altar and the law together teach me about grace and faithful living?"
+  ],
+  "sources": []
+}
